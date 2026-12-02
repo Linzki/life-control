@@ -426,6 +426,7 @@ var col=function(k){return (CAT[k]||CAT.sonst).c};
 
 /* Profil: wird in der echten App beim ersten Start eingegeben und nur auf dem Gerät gespeichert, nie im Code. */
 var PROFILE=/*P*/{name:'Dein Name',age:25,h:170,w:70,goal:65,route:'',cat:'Haustier',small:'Kleintiere'}/*P*/;
+var LERN=/*L*/{names:['Lernen: Fach 1','Lernen: Fach 2','Lernen: Fach 3'],days:{},exam:''}/*L*/;
 var P=PROFILE, DOG='Hunderunde'+(P.route?' '+P.route:'');
 var ROUTINE=[
  {k:'aufstehen',n:'Aufstehen, Bett machen',d:5,i:1},
@@ -438,12 +439,12 @@ var ROUTINE=[
  {k:'sport',n:'Sport',d:30,i:1},
  {k:'duschen',n:'Duschen, umziehen',d:15,i:0},
  {k:'lernvor',n:'Lernen vorbereiten',d:10,i:0},
- {k:'lernen',n:'Lernen',d:90,i:1},
+ {k:'lernen',n:LERN.names[0],d:50,i:1},
  {k:'hund',n:'Kleine Hunderunde (Lernpause)',d:10,i:1},
- {k:'lernen',n:'Lernen',d:75,i:1},
+ {k:'lernen',n:LERN.names[1],d:35,i:1},
  {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
  {k:'mittag',n:'Mittagessen',d:30,i:1},
- {k:'lernen',n:'Restliches Lernen (falls nötig)',d:60,i:0},
+ {k:'lernen',n:LERN.names[2],d:25,i:0},
  {k:'snack',n:'Snack',d:15,i:0,rid:'skyr',sl:'s'},
  {k:'kochen',n:'Meal Prep kochen (Essen für 3 Tage)',d:90,i:0,wd:[0]},
  {k:'business',n:'Business aufbauen',d:60,i:0},
@@ -672,7 +673,7 @@ function drinkInfo(d){
   return {done:done,total:d.drinks.length,next:nx};
 }
 function viewJetzt(){
-  var c=curInfo(),d=getDay(0),h='<div class="stack">'+streakCard();
+  var c=curInfo(),d=getDay(0),h='<div class="stack">'+streakCard()+examCard();
   var dr=drinkInfo(d);
   if(c.state==='task'){
     var t=c.t,left=t.e*60-S.now,total=Math.max(1,(t.e-t.s)*60),frac=Math.max(0,Math.min(1,left/total)),nx=c.next[0],C=2*Math.PI*112,cc=col(t.k);
@@ -683,7 +684,7 @@ function viewJetzt(){
       '<div class="fin"><div class="fic">'+ic(TIC[t.k]||'dot')+'</div><div class="cd-big'+(left>=3600?' long':'')+'" id="cdBig">'+mmss(left)+'</div><div class="sub">noch</div></div></div>'+
       '<div class="stepper"><button data-act="extend" data-n="-5" aria-label="5 Minuten kürzer">−</button><span>Zeit anpassen<b>5 Min.</b></span><button data-act="extend" data-n="5" aria-label="5 Minuten länger">+</button></div>'+
       (t.k==='lernen'&&nx?'<p class="after">'+(nx.k==='hund'?'Dann kommt die Pause: ':'Danach: ')+esc(nx.n)+'<span>um '+fm(nx.s)+' Uhr · '+(nx.e-nx.s)+' Min.</span></p>':'')+
-      (t.rid?recipeMini(t.rid):'')+
+      (t.rid?recipeMini(t.rid):'')+lernCard(t)+
       (t.k==='freizeit'?'<div class="trainmini"><b>Worauf hast du jetzt Lust?</b><span>Du entscheidest. Tippe, was du machst:</span><div class="tags" style="margin-top:8px">'+['Fernsehen','Serie schauen','Spazieren','Freunde schreiben','Lesen','Zocken','Nichts tun'].map(function(x){return '<button class="tag2" data-act="idea" data-t="'+x+'">'+x+'</button>'}).join('')+'</div></div>':'')+
       (t.k==='sport'?'<div class="trainmini"><b>Heute: '+esc(TRAIN.title)+'</b><span>'+STEPS.length+' Übungen · ca. '+Math.round(STEP_TOTAL/60)+' Min.</span></div><button class="btn" style="margin-bottom:12px" data-act="trainview">'+ic('play')+'Training ansehen und starten</button>':'')+
       '<div class="fdone"><button class="bigchk" data-act="fertig" aria-label="Fertig">'+ic('check')+'</button><span>Fertig</span></div></section>';
@@ -792,6 +793,19 @@ function tickTask(id){
   toast('Schon erledigt: '+t.n+'. Die Zeit wird frei.'+(bs?' Streak: '+S.streak+' Tage!':''));
 }
 function bumpStreak(){if(S.counted)return false;S.counted=true;S.streak++;return true}
+function lernKey(i){var d=dateOf(i);return (d.getMonth()+1)+'-'+d.getDate()}
+function lernCard(t){
+  var ix=LERN.names.indexOf(t.n);if(ix<0)return '';
+  var L=LERN.days[lernKey(0)];
+  if(!L||!L[ix])return '<div class="trainmini"><b>Lernplan</b><span>Für diesen Block ist heute nichts Bestimmtes eingetragen. Frag dich selbst ab, was du am wenigsten weißt.</span></div>';
+  return '<div class="trainmini"><b>Heute dran</b><span>'+esc(L[ix])+'</span>'+(ix===0?'<span style="display:block;margin-top:4px">Fang mit 5 Minuten Karteikarten an.</span>':'')+'</div>';
+}
+function examCard(){
+  if(!LERN.exam)return '';
+  var a=new Date(dateOf(0));a.setHours(0,0,0,0);var e=new Date(LERN.exam+'T00:00:00'),n=Math.round((e-a)/864e5);
+  if(n<0)return '';
+  return '<div class="card fin2">'+ic('book')+'<div><b>'+(n===0?'Heute ist die Prüfung':'Noch '+n+' '+(n===1?'Tag':'Tage')+' bis zur Prüfung')+'</b><br><span class="muted small">'+esc(LERN.examText||'Kleine Schritte jeden Tag reichen.')+'</span></div></div>';
+}
 function recipeMini(rid){var r=RECIPES[rid];return '<div class="trainmini"><b>Rezept: '+esc(r.n)+'</b><span>'+r.t+' Min. · ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</span><br><button class="btn sec mini" style="margin-top:10px" data-act="recipe" data-r="'+rid+'">Rezept ansehen</button></div>'}
 function openRecipe(rid){
   var r=RECIPES[rid];
