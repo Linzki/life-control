@@ -14,16 +14,7 @@
   --font: ui-rounded,"SF Pro Rounded",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;
   --nowc:#e0116b;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#10161e; --surface:#19212b; --surface2:#242f3c; --fg:#eef2f7; --muted:#a2afbf; --line:#2c3846;
-    --ink:#f2f5f9; --on-ink:#10161e; --tint:30%; --shadow:0 6px 24px rgba(0,0,0,.5); --nowc:#ff4d94; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#10161e; --surface:#19212b; --surface2:#242f3c; --fg:#eef2f7; --muted:#a2afbf; --line:#2c3846;
-  --ink:#f2f5f9; --on-ink:#10161e; --tint:30%; --shadow:0 6px 24px rgba(0,0,0,.5); --nowc:#ff4d94; color-scheme:dark;
-}
+:root{color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.4 var(--font);
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
@@ -442,7 +433,7 @@ var ROUTINE=[
  {k:'tiere2',n:P.small+' versorgen',d:10,i:1},
  {k:'zaehne',n:'Zähne putzen, Gesicht waschen',d:10,i:1},
  {k:'umziehen',n:'Umziehen',d:10,i:0},
- {k:'fruehstueck',n:'Frühstück: Iced Coffee Proteinshake',d:20,i:1,rid:'shake'},
+ {k:'fruehstueck',n:'Frühstück: Iced Coffee Proteinshake',d:20,i:1,rid:'shake',sl:'f'},
  {k:'hund',n:DOG,d:75,i:1},
  {k:'sport',n:'Sport',d:30,i:1},
  {k:'duschen',n:'Duschen, umziehen',d:15,i:0},
@@ -450,15 +441,16 @@ var ROUTINE=[
  {k:'lernen',n:'Lernen',d:90,i:1},
  {k:'hund',n:'Kleine Hunderunde (Lernpause)',d:10,i:1},
  {k:'lernen',n:'Lernen',d:75,i:1},
- {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne'},
+ {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
  {k:'mittag',n:'Mittagessen',d:30,i:1},
  {k:'lernen',n:'Restliches Lernen (falls nötig)',d:60,i:0},
- {k:'snack',n:'Snack',d:15,i:0,rid:'skyr'},
+ {k:'snack',n:'Snack',d:15,i:0,rid:'skyr',sl:'s'},
+ {k:'kochen',n:'Meal Prep kochen (Essen für 3 Tage)',d:90,i:0,wd:[0]},
  {k:'business',n:'Business aufbauen',d:60,i:0},
  {k:'einkaufen',n:'Einkaufen gehen (mit Liste)',d:60,i:1,wd:[3,6]},
  {k:'einkauf',n:'Einkauf für morgen checken',d:10,i:0,wd:[0,1,2,4,5]},
- {k:'freizeit',n:'Zeit für mich (Nachmittag)',d:30,i:0,m:.7},
- {k:'kochen',n:'Abendessen kochen',d:30,i:1,rid:'lachs'},
+ {k:'freizeit',n:'Freie Zeit: ich entscheide heute',d:30,i:0,m:.6},
+ {k:'kochen',n:'Abendessen kochen',d:30,i:1,rid:'lachs',sl:'a'},
  {k:'abend',n:'Abendessen',d:30,i:1},
  {k:'hund',n:'Abends Hunderunde',d:45,i:1},
  {k:'katze',n:P.cat+' abends füttern',d:10,i:1},
@@ -501,7 +493,7 @@ function trainSteps(){
   var out=[];
   TRAIN.blocks.forEach(function(b,bi){
     for(var r=1;r<=b.rounds;r++) b.items.forEach(function(e,ii){
-      var last=ii===b.items.length-1,rest=Math.max(15,e.r),rb='';
+      var last=ii===b.items.length-1,rest=Math.max(25,e.r),rb='';
       if(last&&r<b.rounds){rest=60;rb='Rundenpause'}
       else if(last&&r===b.rounds&&bi<TRAIN.blocks.length-1){rest=Math.max(rest,30);rb='Blockwechsel'}
       out.push({blk:b.n,round:r,rounds:b.rounds,n:e.n,w:e.w,r:rest,rb:rb,d:e.d});
@@ -531,22 +523,36 @@ var LADDERS=[
  ['Boxen',['Stellung + Jab','Jab + Cross','+ Haken','Kombis mit Tempo']]
 ];
 var RECIPES={
- shake:{n:'Iced-Coffee-Proteinshake',t:5,kcal:210,p:27,ing:['250 ml kalter Kaffee','200 ml Milch 1,5 %','1 Messlöffel Proteinpulver Vanille (ca. 30 g)','Eiswürfel'],st:['Alles in den Shaker oder Mixer geben.','Kurz mixen, bis es schaumig ist.','Über Eiswürfel gießen und gleich trinken.']},
- pfanne:{n:'Hähnchen-Gemüse-Pfanne mit Reis',t:25,kcal:480,p:42,ing:['150 g Hähnchenbrust','250 g Gemüse (Paprika, Zucchini, Brokkoli)','60 g Reis (ungekocht)','1 TL Öl','Salz, Pfeffer, Paprikapulver'],st:['Reis nach Packung kochen.','Hähnchen in Streifen schneiden, in Öl 6 Minuten anbraten.','Gemüse dazugeben und 8 Minuten mitbraten.','Würzen und mit dem Reis servieren.']},
- skyr:{n:'Skyr-Beeren-Bowl',t:3,kcal:160,p:18,ing:['150 g Skyr natur','80 g Beeren (frisch oder tiefgekühlt)','1 EL Haferflocken'],st:['Skyr in eine Schüssel geben.','Beeren und Haferflocken darauf verteilen.']},
- lachs:{n:'Ofenlachs mit Gemüse und Kartoffeln',t:30,kcal:520,p:36,ing:['120 g Lachsfilet','300 g Gemüse (Brokkoli, Karotten, Paprika)','150 g Kartoffeln','1 TL Öl','Zitrone, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Kartoffeln in Würfel schneiden, mit Öl 10 Minuten vorbacken.','Gemüse und Lachs dazulegen, würzen.','Weitere 15 Minuten backen, mit Zitrone beträufeln.']},
- omelett:{n:'Gemüse-Omelett mit Vollkornbrot',t:15,kcal:400,p:28,ing:['3 Eier','100 g Gemüse (Paprika, Zucchini)','1 Scheibe Vollkornbrot','1 TL Öl'],st:['Gemüse klein schneiden und in Öl 4 Minuten braten.','Eier verquirlen, darübergießen.','Bei mittlerer Hitze stocken lassen, zusammenklappen.','Mit dem Brot essen.']}
+ shake:{n:'Iced-Coffee-Proteinshake',t:5,kcal:210,p:27,dev:'Mixer',sl:'f',ing:['250 ml kalter Kaffee','200 ml Milch 1,5 %','1 Messlöffel Proteinpulver Vanille (ca. 30 g)','Eiswürfel'],st:['Alles in den Shaker oder Mixer geben.','Kurz mixen, bis es schaumig ist.','Über Eiswürfel gießen und gleich trinken.']},
+ oats:{n:'Protein-Overnight-Oats',t:5,kcal:330,p:30,dev:'Ohne Kochen',sl:'f',prep:1,ing:['40 g Haferflocken','150 g Skyr natur','100 ml Milch','1 Messlöffel Proteinpulver','80 g Beeren'],st:['Alles außer den Beeren in ein Glas rühren.','Über Nacht in den Kühlschrank stellen.','Morgens die Beeren darauf geben. Hält 3 Tage, also 3 Gläser auf einmal machen.']},
+ roesti:{n:'Kartoffel-Rösti mit Ei',t:25,kcal:340,p:20,dev:'Airfryer',sl:'f',ing:['200 g Kartoffeln','2 Eier','1 TL Öl','Salz, Pfeffer'],st:['Kartoffeln grob raspeln und gut ausdrücken.','Mit Salz und Öl mischen, zu 2 flachen Talern formen.','Im Airfryer 15 Minuten bei 180 Grad backen, einmal wenden.','Die Eier als Spiegelei oder gekocht dazu essen.']},
+ bake:{n:'Apfel-Zimt-Protein-Haferbake',t:30,kcal:310,p:24,dev:'Ofen',sl:'f',prep:1,ing:['50 g Haferflocken','1 Ei','1 Apfel, gerieben','150 g Skyr','Zimt'],st:['Alles verrühren und in eine Form füllen.','Bei 180 Grad 20 Minuten backen.','In 3 Stücke teilen. Hält 3 Tage im Kühlschrank.']},
+ pfanne:{n:'Hähnchen-Gemüse-Pfanne mit Reis',t:25,kcal:480,p:42,dev:'Pfanne',sl:'m',ing:['150 g Hähnchenbrust','250 g Gemüse (Paprika, Zucchini, Brokkoli)','60 g Reis (ungekocht)','1 TL Öl','Salz, Pfeffer, Paprikapulver'],st:['Reis nach Packung kochen.','Hähnchen in Streifen schneiden, in Öl 6 Minuten anbraten.','Gemüse dazugeben und 8 Minuten mitbraten.','Würzen und mit dem Reis servieren.']},
+ airhuhn:{n:'Airfryer-Hähnchen mit Ofenkartoffeln',t:30,kcal:490,p:44,dev:'Airfryer',sl:'m',prep:1,ing:['150 g Hähnchenbrust','250 g Kartoffeln in Spalten','200 g grüne Bohnen oder Brokkoli','1 TL Öl','Paprikapulver, Knoblauch, Salz'],st:['Kartoffelspalten mit Öl und Gewürzen mischen, 10 Minuten bei 200 Grad im Airfryer vorbacken.','Hähnchen würzen dazulegen, 12 Minuten weiter garen, einmal wenden.','Gemüse dämpfen oder 6 Minuten mitgaren.','Für Meal Prep gleich 3 Portionen machen.']},
+ bimbysuppe:{n:'Bimby-Kürbis-Linsen-Suppe',t:30,kcal:360,p:24,dev:'Bimby',sl:'m',prep:1,ing:['200 g Kürbis oder Karotten','1 Kartoffel (150 g)','50 g rote Linsen','1 Zwiebel','500 ml Gemüsebrühe','100 g Skyr zum Verfeinern'],st:['Zwiebel in den Bimby, 5 Sekunden zerkleinern.','Alles andere dazugeben, 20 Minuten bei 100 Grad auf Stufe 1 kochen.','Fein pürieren, Skyr einrühren.','Hält 3 Tage im Kühlschrank oder lässt sich einfrieren.']},
+ curry:{n:'Bimby-Hähnchen-Curry mit Kartoffeln',t:35,kcal:470,p:40,dev:'Bimby',sl:'m',prep:1,ing:['150 g Hähnchenbrust in Würfeln','200 g Kartoffeln in Würfeln','150 g Gemüse (Paprika, Spinat)','1 EL Currypaste','150 ml Kokosmilch light','1 Zwiebel'],st:['Zwiebel im Bimby 5 Sekunden zerkleinern, mit Currypaste 3 Minuten dünsten.','Kokosmilch und Kartoffeln dazu, 10 Minuten bei 100 Grad auf Stufe 1.','Hähnchen und Gemüse in den Gareinsatz, 15 Minuten weiter garen.','Alles zusammen servieren.']},
+ quarkbowl:{n:'Kartoffel-Quark-Bowl mit Ei',t:25,kcal:380,p:34,dev:'Ofen',sl:'m',ing:['250 g Kartoffeln','150 g Magerquark','2 Eier','1 Gurke','Schnittlauch, Salz, Pfeffer'],st:['Kartoffeln in Spalten bei 200 Grad 25 Minuten im Ofen backen.','Eier 8 Minuten kochen.','Quark mit Kräutern und Salz anrühren.','Alles in einer Schüssel anrichten.']},
+ skyr:{n:'Skyr-Beeren-Bowl',t:3,kcal:160,p:18,dev:'Ohne Kochen',sl:'s',ing:['150 g Skyr natur','80 g Beeren (frisch oder tiefgekühlt)','1 EL Haferflocken'],st:['Skyr in eine Schüssel geben.','Beeren und Haferflocken darauf verteilen.']},
+ kicher:{n:'Knusprige Airfryer-Kichererbsen',t:20,kcal:170,p:9,dev:'Airfryer',sl:'s',prep:1,ing:['120 g Kichererbsen aus der Dose','1 TL Öl','Paprikapulver, Salz'],st:['Kichererbsen abspülen und gut trockentupfen.','Mit Öl und Gewürzen mischen.','12 bis 15 Minuten bei 190 Grad im Airfryer, zwischendurch schütteln.']},
+ huett:{n:'Hüttenkäse mit Gurke und Ei',t:8,kcal:190,p:24,dev:'Ohne Kochen',sl:'s',ing:['150 g Hüttenkäse','1 gekochtes Ei','1/2 Gurke','Pfeffer'],st:['Gurke in Scheiben schneiden.','Mit Hüttenkäse und dem Ei anrichten, pfeffern.']},
+ lachs:{n:'Ofenlachs mit Gemüse und Kartoffeln',t:30,kcal:520,p:36,dev:'Ofen',sl:'a',ing:['120 g Lachsfilet','300 g Gemüse (Brokkoli, Karotten, Paprika)','150 g Kartoffeln','1 TL Öl','Zitrone, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Kartoffeln in Würfel schneiden, mit Öl 10 Minuten vorbacken.','Gemüse und Lachs dazulegen, würzen.','Weitere 15 Minuten backen, mit Zitrone beträufeln.']},
+ omelett:{n:'Gemüse-Omelett mit Vollkornbrot',t:15,kcal:400,p:28,dev:'Pfanne',sl:'a',ing:['3 Eier','100 g Gemüse (Paprika, Zucchini)','1 Scheibe Vollkornbrot','1 TL Öl'],st:['Gemüse klein schneiden und in Öl 4 Minuten braten.','Eier verquirlen, darübergießen.','Bei mittlerer Hitze stocken lassen, zusammenklappen.','Mit dem Brot essen.']},
+ spiess:{n:'Airfryer-Putenspieße mit Kartoffelspalten',t:25,kcal:460,p:42,dev:'Airfryer',sl:'a',ing:['150 g Putenbrust in Würfeln','1 Paprika','200 g Kartoffeln in Spalten','1 TL Öl','Paprikapulver, Salz'],st:['Kartoffelspalten mit Öl würzen, 8 Minuten bei 200 Grad vorbacken.','Pute und Paprika abwechselnd auf Spieße stecken, würzen.','Spieße dazulegen, 12 Minuten garen, einmal wenden.','Dazu passt ein Löffel Magerquark als Dip.']},
+ blech:{n:'Ofen-Blech: Hähnchen, Gemüse, Kartoffeln',t:40,kcal:480,p:42,dev:'Ofen',sl:'a',prep:1,ing:['150 g Hähnchenschenkel ohne Haut oder Brust','250 g Kartoffeln','250 g Gemüse (Zucchini, Karotten, Zwiebel)','1 TL Öl','Rosmarin, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Alles auf ein Blech legen, mit Öl und Gewürzen mischen.','30 Minuten backen, einmal wenden.','Für Meal Prep Blech mit 3 Portionen machen.']},
+ bimbygemuese:{n:'Bimby-Gemüsesuppe mit Hähnchen',t:30,kcal:340,p:36,dev:'Bimby',sl:'a',prep:1,ing:['120 g Hähnchenbrust in Würfeln','300 g Gemüse (Karotten, Lauch, Sellerie)','1 Kartoffel','500 ml Brühe'],st:['Gemüse im Bimby 5 Sekunden zerkleinern.','Brühe und Kartoffel dazu, 15 Minuten bei 100 Grad auf Stufe 1.','Hähnchen in den Gareinsatz, 12 Minuten mitgaren.','Alles zusammen essen.']}
 };
-var MEALS=[{r:'shake',l:'Frühstück',tm:'7:35',k:'fruehstueck'},{r:'pfanne',l:'Mittagessen',tm:'13:10',k:'kochen'},{r:'skyr',l:'Snack',tm:'15:05',k:'snack'},{r:'lachs',l:'Abendessen',tm:'18:20',k:'kochen'}];
-var SHOP=[['Frisch',[['hae','Hähnchenbrust, 600 g'],['lac','Lachsfilet, 2 Stück'],['eie','Eier, 6 Stück'],['sky','Skyr natur, 4 Becher'],['mil','Milch 1,5 %, 1 Liter'],['gem','Gemüse: Paprika, Zucchini, Brokkoli, 1 kg'],['kar','Kartoffeln, 600 g'],['bee','Beeren tiefgekühlt, 1 Packung'],['bro','Vollkornbrot, 1 Laib']]],['Zu Hause prüfen',[['rei','Reis'],['pro','Proteinpulver Vanille'],['haf','Haferflocken'],['oel','Öl'],['kaf','Kaffee']]]];
-var WEEKM=[['Mo','Gemüse-Omelett','Ofenlachs'],['Di','Hähnchen-Pfanne','Gemüse-Omelett'],['Mi','Hähnchen-Pfanne','Ofenlachs'],['Do','Gemüse-Omelett','Hähnchen-Pfanne'],['Fr','Hähnchen-Pfanne','Ofenlachs'],['Sa','Gemüse-Omelett','Hähnchen-Pfanne'],['So','Ofenlachs','Gemüse-Omelett']];
+var SLOTS=[['f','Frühstück','7:35','fruehstueck'],['m','Mittagessen','13:10','kochen'],['s','Snack','15:05','snack'],['a','Abendessen','18:20','kochen']];
+var DEVS=['Alle','Bimby','Airfryer','Ofen','Pfanne','Ohne Kochen'];
+function meals(){return SLOTS.map(function(x){return {r:S.meal[x[0]],sl:x[0],l:x[1],tm:x[2],k:x[3]}})}
+var SHOP=[['Frisch',[['hae','Hähnchenbrust, 600 g'],['lac','Lachsfilet, 2 Stück'],['eie','Eier, 6 Stück'],['sky','Skyr natur, 4 Becher'],['mil','Milch 1,5 %, 1 Liter'],['gem','Gemüse: Paprika, Zucchini, Brokkoli, 1 kg'],['kar','Kartoffeln, 1,5 kg'],['qua','Magerquark, 500 g'],['hue','Hüttenkäse, 1 Becher'],['put','Putenbrust oder Hähnchen, 500 g'],['lin','Rote Linsen und Kichererbsen (Dose)'],['bee','Beeren tiefgekühlt, 1 Packung'],['bro','Vollkornbrot, 1 Laib']]],['Zu Hause prüfen',[['rei','Reis'],['pro','Proteinpulver Vanille'],['haf','Haferflocken'],['oel','Öl'],['kaf','Kaffee']]]];
+var WEEKM=[['Mo','quarkbowl','spiess'],['Di','airhuhn','omelett'],['Mi','curry','lachs'],['Do','pfanne','blech'],['Fr','bimbysuppe','spiess'],['Sa','quarkbowl','bimbygemuese'],['So','airhuhn','lachs']];
 function calc(){var bmr=10*P.w+6.25*P.h-5*P.age-161,tdee=Math.round(bmr*1.4/10)*10,goal=Math.max(1500,tdee-550);return {bmr:Math.round(bmr),tdee:tdee,goal:goal}}
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 
 /* ---------- Zustand ---------- */
-var S={streak:12,counted:false,eaten:{shake:true},shop:{},notif:{warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:9*3600+25*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
+var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:12,counted:false,eaten:{shake:true},shop:{},notif:{warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:9*3600+25*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
-function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,minF:r.m||.5}}
+function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,sl:r.sl||null,minF:r.m||.5}}
 function mkDay(i){var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]};d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});return d}
 function getDay(i){if(!S.days[i]){S.days[i]=mkDay(i);fit(S.days[i])}return S.days[i]}
 
@@ -678,6 +684,7 @@ function viewJetzt(){
       '<div class="stepper"><button data-act="extend" data-n="-5" aria-label="5 Minuten kürzer">−</button><span>Zeit anpassen<b>5 Min.</b></span><button data-act="extend" data-n="5" aria-label="5 Minuten länger">+</button></div>'+
       (t.k==='lernen'&&nx?'<p class="after">'+(nx.k==='hund'?'Dann kommt die Pause: ':'Danach: ')+esc(nx.n)+'<span>um '+fm(nx.s)+' Uhr · '+(nx.e-nx.s)+' Min.</span></p>':'')+
       (t.rid?recipeMini(t.rid):'')+
+      (t.k==='freizeit'?'<div class="trainmini"><b>Worauf hast du jetzt Lust?</b><span>Du entscheidest. Tippe, was du machst:</span><div class="tags" style="margin-top:8px">'+['Fernsehen','Serie schauen','Spazieren','Freunde schreiben','Lesen','Zocken','Nichts tun'].map(function(x){return '<button class="tag2" data-act="idea" data-t="'+x+'">'+x+'</button>'}).join('')+'</div></div>':'')+
       (t.k==='sport'?'<div class="trainmini"><b>Heute: '+esc(TRAIN.title)+'</b><span>'+STEPS.length+' Übungen · ca. '+Math.round(STEP_TOTAL/60)+' Min.</span></div><button class="btn" style="margin-bottom:12px" data-act="trainview">'+ic('play')+'Training ansehen und starten</button>':'')+
       '<div class="fdone"><button class="bigchk" data-act="fertig" aria-label="Fertig">'+ic('check')+'</button><span>Fertig</span></div></section>';
     c.next.slice(0,2).forEach(function(n,i){
@@ -788,24 +795,39 @@ function bumpStreak(){if(S.counted)return false;S.counted=true;S.streak++;return
 function recipeMini(rid){var r=RECIPES[rid];return '<div class="trainmini"><b>Rezept: '+esc(r.n)+'</b><span>'+r.t+' Min. · ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</span><br><button class="btn sec mini" style="margin-top:10px" data-act="recipe" data-r="'+rid+'">Rezept ansehen</button></div>'}
 function openRecipe(rid){
   var r=RECIPES[rid];
-  openSheet('<h2>'+esc(r.n)+'</h2><div class="tags" style="margin-bottom:14px"><span class="tag2">'+r.t+' Min.</span><span class="tag2">ca. '+r.kcal+' kcal</span><span class="tag2">'+r.p+' g Eiweiß</span><span class="tag2">1 Portion</span></div>'+
+  openSheet('<h2>'+esc(r.n)+'</h2><div class="tags" style="margin-bottom:14px"><span class="tag2">'+r.t+' Min.</span><span class="tag2">ca. '+r.kcal+' kcal</span><span class="tag2">'+r.p+' g Eiweiß</span><span class="tag2">'+r.dev+'</span>'+(r.prep?'<span class="tag2">Meal Prep</span>':'')+'<span class="tag2">1 Portion</span></div>'+
    '<div class="lbl" style="margin-bottom:6px">Zutaten</div><ul class="rl">'+r.ing.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+
    '<div class="lbl" style="margin-bottom:6px">So geht’s</div><ol class="rl">'+r.st.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><button class="btn" data-act="close">Schließen</button>');
 }
+function openSwap(){
+  var sl=S.swap.sl,dv=S.swap.dev,nm={f:'Frühstück',m:'Mittagessen',s:'Snack',a:'Abendessen'}[sl];
+  var h='<h2>'+nm+' tauschen</h2><div class="tags" style="margin-bottom:12px">'+DEVS.map(function(d){return '<button class="tag2" data-act="swapdev" data-d="'+d+'" style="border:2px solid '+(d===dv?'var(--ink)':'transparent')+'">'+d+'</button>'}).join('')+'</div>';
+  Object.keys(RECIPES).filter(function(k){var r=RECIPES[k];return r.sl===sl&&(dv==='Alle'||r.dev===dv)}).forEach(function(k){var r=RECIPES[k],on=S.meal[sl]===k;
+    h+='<div class="row2"><div class="tt"><b>'+esc(r.n)+(on?' (jetzt)':'')+'</b><span class="muted small">'+r.dev+' · '+r.t+' Min. · '+r.kcal+' kcal · '+r.p+' g Eiweiß'+(r.prep?' · Meal Prep':'')+'</span></div><button class="btn'+(on?' sec':'')+' mini" data-act="pick" data-r="'+k+'">'+(on?'Gewählt':'Nehmen')+'</button></div>'});
+  h+='<button class="btn sec" style="margin-top:10px" data-act="swaprand">Überrasch mich</button><button class="btn" style="margin-top:8px" data-act="close">Fertig</button>';
+  openSheet(h);
+}
+function setMeal(sl,k){
+  var r=RECIPES[k],pre={f:'Frühstück: ',m:'Kochen: ',s:'Snack: ',a:'Kochen: '}[sl];S.meal[sl]=k;S.eaten={};
+  S.tpl.forEach(function(t){if(t.sl===sl){t.rid=k;t.n=pre+r.n}});
+  Object.keys(S.days).forEach(function(i){S.days[i].tasks.forEach(function(t){if(t.sl===sl&&!t.done){t.rid=k;t.n=pre+r.n}})});
+}
 function viewEssen(){
   var c=calc(),eaten=0,prot=0,planned=0;
-  MEALS.forEach(function(m){var r=RECIPES[m.r];planned+=r.kcal;if(S.eaten[m.r]){eaten+=r.kcal;prot+=r.p}});
+  meals().forEach(function(m){var r=RECIPES[m.r];planned+=r.kcal;if(S.eaten[m.r]){eaten+=r.kcal;prot+=r.p}});
   var h='<div class="stack"><div class="card"><div class="lbl">Heute gegessen</div><div style="display:flex;align-items:baseline;gap:8px;margin:2px 0 8px"><span class="cd-big num" style="font-size:46px">'+eaten+'</span><span class="muted" style="font-weight:700">von '+c.goal+' kcal</span></div><div class="bar" style="--cb:#d97706"><i style="width:'+Math.min(100,eaten/c.goal*100).toFixed(0)+'%"></i></div><p class="muted small" style="margin:10px 0 0">Eiweiß: '+prot+' g von ca. '+Math.round(P.w*1.4)+' g. Geplant sind '+planned+' kcal. Die restlichen '+(c.goal-planned)+' kcal sind Reserve für Getränke und Kleinigkeiten.</p></div>';
-  MEALS.forEach(function(m){
+  meals().forEach(function(m){
     var r=RECIPES[m.r],on=S.eaten[m.r];
-    h+='<div class="meal frame imp" style="--c:'+col(m.k)+'"><div class="tt"><div class="lbl" style="margin-bottom:2px">'+m.l+' · '+m.tm+'</div><div class="nm">'+esc(r.n)+'</div><div class="tm">ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</div></div><div class="mb"><button class="btn sec mini" data-act="recipe" data-r="'+m.r+'">Rezept</button><button class="btn mini'+(on?' sec':'')+'" data-act="eat" data-r="'+m.r+'">'+(on?'Gegessen ✓':'Gegessen')+'</button></div></div>';
+    h+='<div class="meal frame imp" style="--c:'+col(m.k)+'"><div class="tt"><div class="lbl" style="margin-bottom:2px">'+m.l+' · '+m.tm+'</div><div class="nm">'+esc(r.n)+'</div><div class="tm">'+r.dev+' · ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß'+(r.prep?' · Meal Prep':'')+'</div></div><div class="mb"><button class="btn sec mini" data-act="recipe" data-r="'+m.r+'">Rezept</button><button class="btn sec mini" data-act="swap" data-sl="'+m.sl+'">Tauschen</button><button class="btn mini'+(on?' sec':'')+'" data-act="eat" data-r="'+m.r+'">'+(on?'Gegessen ✓':'Gegessen')+'</button></div></div>';
   });
   var weeks=Math.round((P.w-P.goal)/.5),end=dateOf(weeks*7).toLocaleDateString('de-DE',{month:'long',year:'numeric'});
   h+='<div class="card"><h3>Gewicht</h3><p style="margin:0 0 6px"><b class="num">'+P.w.toLocaleString('de-DE',{minimumFractionDigits:1})+' kg</b> jetzt, Ziel <b class="num">'+P.goal+' kg</b></p><div class="bar" style="--cb:var(--ink)"><i style="width:0%"></i></div><p class="muted small" style="margin:10px 0 12px">Tempo: 0,5 kg pro Woche. Bei '+(P.w-P.goal)+' kg sind das etwa '+weeks+' Wochen, also bis ca. '+end+'.</p><button class="btn sec" data-act="weigh">Gewicht eintragen</button></div>';
   h+='<div class="card"><h3>Einkaufsliste bis Samstag</h3><p class="muted small" style="margin:0 0 6px">Einkaufen gehen steht heute in deinem Plan (nächster Einkauf wieder am Samstag). Die Liste kommt automatisch aus deinen Rezepten.</p>';
   SHOP.forEach(function(g){h+='<div class="lbl" style="margin:12px 0 2px">'+g[0]+'</div>';g[1].forEach(function(it){var on=S.shop[it[0]];h+='<button class="chk'+(on?' on':'')+'" data-act="shopchk" data-i="'+it[0]+'"><span class="bx">'+(on?ic('check'):'')+'</span><span>'+esc(it[1])+'</span></button>'})});
-  h+='</div><div class="card"><h3>Rezepte diese Woche</h3>';
-  WEEKM.forEach(function(w){h+='<div class="wk"><div class="d">'+w[0]+'</div><div><b>Mittag: '+w[1]+'</b><span class="muted small">Abend: '+w[2]+'</span></div></div>'});
+  h+='</div><div class="card"><h3>Meal Prep am Sonntag</h3><p class="muted small" style="margin:0 0 8px">Einmal 90 Minuten kochen, dann ist das Essen für 3 Tage fertig. Diese Rezepte eignen sich:</p>';
+  Object.keys(RECIPES).filter(function(k){return RECIPES[k].prep}).forEach(function(k){var r=RECIPES[k];h+='<div class="row2"><div class="tt"><b>'+esc(r.n)+'</b><span class="muted small">'+r.dev+' · '+r.kcal+' kcal · '+r.p+' g Eiweiß</span></div><button class="btn sec mini" data-act="recipe" data-r="'+k+'">Rezept</button></div>'});
+  h+='</div><div class="card"><h3>Rezepte diese Woche</h3><p class="muted small" style="margin:0 0 6px">Jeden Tag etwas anderes. Tippe auf ein Gericht, um das Rezept zu sehen. Tauschen kannst du oben bei jeder Mahlzeit.</p>';
+  WEEKM.forEach(function(w){h+='<div class="wk"><div class="d">'+w[0]+'</div><div><b>Mittag: '+esc(RECIPES[w[1]].n)+'</b><span class="muted small">Abend: '+esc(RECIPES[w[2]].n)+'</span></div></div>'});
   h+='</div></div>';
   return h;
 }
@@ -818,6 +840,7 @@ function viewIch(){
   h+='<div class="card"><h3>Mitteilungen</h3>'+
    [['warn','Vorwarnung','5 Minuten vor dem Ende einer Aufgabe'],['task','Aufgabe beginnt','Jede Aufgabe meldet sich zum Start'],['drink','Trinken','Alle 90 Minuten'],['eat','Essen & Rezept','Kochen und Mahlzeiten'],['train','Training','Zu Beginn des Sport-Blocks'],['shop','Einkauf','Wenn Einkaufen dran ist'],['evening','Abend','Morgen ansehen, Einkauf checken']].map(function(x){var on=S.notif[x[0]];return '<div class="row2"><div class="tt"><b>'+x[1]+'</b><span class="muted small">'+x[2]+'</span></div><span class="swt">'+(on?'An':'Aus')+'</span><button class="sw'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" data-act="notif" data-k="'+x[0]+'" aria-label="'+x[1]+'"><i></i></button></div>'}).join('')+
    '<div class="info">Die Mitteilungen kommen auch bei geschlossener App. Sie kosten nichts. Dafür braucht es iOS 16.4 oder neuer, die App auf dem Homebildschirm und einen kostenlosen Dienst im Internet, der sie zur richtigen Zeit losschickt. Das richten wir beim Bau gemeinsam ein.</div></div>';
+  h+='<div class="card"><h3>Sanft zu mir</h3><p class="muted small" style="margin:0">Nichts ist Pflicht. Verpasstes rutscht ohne Meckern auf später, ein Gnadentag pro Woche hält die Streak, und keine Mitteilung schimpft. An schlechten Tagen reichen die wichtigen Dinge, den Rest schiebst du mit einem Tipp weg.</p></div>';
   h+='<button class="btn line" data-act="tab" data-v="routine">'+ic('right')+'Meine Routine bearbeiten</button>';
   h+='<div class="card"><h3>Datenschutz</h3><p class="muted small" style="margin:0">Deine Angaben bleiben auf deinem Handy und in deinem eigenen kostenlosen Konto. Im Programmcode auf GitHub steht nichts über dich.</p></div></div>';
   return h;
@@ -1065,7 +1088,7 @@ function openDemo(){
 
 /* ---------- Training: Ablauf ---------- */
 function trainStart(){
-  S.tr={i:0,phase:'ready',left:5,total:5,paused:false,done:false};beep(520,.1);renderRun();
+  S.tr={i:0,phase:'ready',left:10,total:10,paused:false,done:false};beep(520,.1);renderRun();
 }
 function stepOf(){return STEPS[S.tr.i]}
 function runTick(){
@@ -1087,7 +1110,7 @@ function nextPhase(){
 function runNext(){
   var T=S.tr;
   if(T.i>=STEPS.length-1){T.done=true;beep(990,.4);renderRun();return}
-  T.i++;T.phase='work';T.left=T.total=STEPS[T.i].w;beep(880,.2);renderRun();
+  T.i++;T.phase='ready';T.left=T.total=10;beep(660,.15);renderRun();
 }
 function runLive(){
   var T=S.tr,t=$('#runT'),r=$('#runRing');if(!t)return;
@@ -1102,11 +1125,11 @@ function renderRun(){
     return;
   }
   var st=stepOf(),nx=STEPS[T.i+1],rest=T.phase==='rest',C=2*Math.PI*104;
-  var ph=T.phase==='work'?'ÜBUNG':rest?(st.rb?st.rb.toUpperCase():'PAUSE'):'GLEICH GEHT’S LOS';
+  var ph=T.phase==='work'?'ÜBUNG':rest?(st.rb?st.rb.toUpperCase():'PAUSE'):'MACH DICH BEREIT';
   var c=T.phase==='work'?col('sport'):rest?'#2f7de1':'#6b7a90';
   el.style.setProperty('--c',c);el.style.setProperty('--cb','color-mix(in srgb,'+c+' 80%,var(--fg))');
   var title=rest?(st.rb==='Rundenpause'?'Runde geschafft. Trink einen Schluck.':'Kurz durchatmen'):st.n;
-  var sub=rest?'Danach geht es automatisch weiter':esc(st.blk)+(st.rounds>1?' · Runde '+st.round+' von '+st.rounds:'');
+  var sub=rest?'Danach geht es automatisch weiter':T.phase==='ready'?'Stell dich hin, die Übung startet gleich':esc(st.blk)+(st.rounds>1?' · Runde '+st.round+' von '+st.rounds:'');
   var showEx=rest&&nx?nx:st;
   el.innerHTML='<div class="rt"><button class="pill-btn" data-act="runx">'+ic('x')+' Beenden</button><span class="num">Übung '+(T.i+1+(rest?1:0))+' von '+STEPS.length+'</span></div>'+
    '<div class="ph">'+ph+'</div><h2>'+esc(title)+'</h2><div class="muted" style="text-align:center;font-weight:700;margin-top:4px">'+sub+'</div>'+
@@ -1128,7 +1151,7 @@ document.addEventListener('click',function(ev){
     case 'jump':resetTo(+el.dataset.s);break;
     case 'lapse':S.lapse=!S.lapse;closeAll();toast(S.lapse?'Zeitraffer an: 1 Sekunde = 1 Minute.':'Zeitraffer aus.');break;
     case 'demonotify':closeAll();notify('Jetzt dran: Lernen','10:05–11:35 Uhr · wichtig','bell');break;
-    case 'reset':S.streak=12;S.counted=false;S.eaten={shake:true};S.shop={};resetTo(9*3600+25*60);S.lapse=false;S.view='jetzt';renderView();break;
+    case 'reset':S.meal={f:'shake',m:'pfanne',s:'skyr',a:'lachs'};S.streak=12;S.counted=false;S.eaten={shake:true};S.shop={};resetTo(9*3600+25*60);S.lapse=false;S.view='jetzt';renderView();break;
     case 'fertig':doneCurrent();break;
     case 'extend':closeAll();extend(+el.dataset.n);break;
     case 'drink':drink(+el.dataset.i);break;
@@ -1166,6 +1189,11 @@ document.addEventListener('click',function(ev){
       if(S.proposal)S.declined[S.proposal.id]=true;S.proposal=null;closeAll();toast('Okay, es wird nichts verschoben.');break;
     case 'tick':tickTask(el.dataset.id);break;
     case 'recipe':openRecipe(el.dataset.r);break;
+    case 'swap':S.swap.sl=el.dataset.sl;S.swap.dev='Alle';openSwap();break;
+    case 'swapdev':S.swap.dev=el.dataset.d;openSwap();break;
+    case 'pick':setMeal(S.swap.sl,el.dataset.r);openSwap();renderView();toast('Getauscht: '+RECIPES[el.dataset.r].n);break;
+    case 'swaprand':var ks=Object.keys(RECIPES).filter(function(k){return RECIPES[k].sl===S.swap.sl&&k!==S.meal[S.swap.sl]});if(ks.length){var pk=ks[Math.floor(Math.random()*ks.length)];setMeal(S.swap.sl,pk);openSwap();renderView();toast('Neu: '+RECIPES[pk].n)}break;
+    case 'idea':var ct=curInfo().t;if(ct){ct.n='Freie Zeit: '+el.dataset.t;renderView();toast('Viel Spaß: '+el.dataset.t)}break;
     case 'eat':S.eaten[el.dataset.r]=!S.eaten[el.dataset.r];renderView();break;
     case 'shopchk':S.shop[el.dataset.i]=!S.shop[el.dataset.i];renderView();break;
     case 'notif':S.notif[el.dataset.k]=!S.notif[el.dataset.k];renderView();break;
