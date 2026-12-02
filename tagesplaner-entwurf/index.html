@@ -225,6 +225,40 @@ button{font:inherit;color:inherit;cursor:pointer}
 .toast{position:fixed;left:16px;right:16px;bottom:calc(110px + env(safe-area-inset-bottom,0px));z-index:40;max-width:520px;margin:0 auto;background:var(--ink);color:var(--on-ink);border-radius:18px;padding:14px 18px;font-weight:700;font-size:17px;line-height:1.3;box-shadow:var(--shadow)}
 .demogrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .demogrid .btn{min-height:50px;font-size:16px;border-radius:14px}
+
+.streak{display:flex;gap:14px;align-items:center;padding:12px 16px}
+.streak .fl{width:52px;height:52px;border-radius:50%;background:#ff7a1a;color:#fff;display:grid;place-items:center;flex:none}
+.streak .fl .ic{width:28px;height:28px;stroke-width:2.3}
+.streak .tx{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.streak .tx b{font-size:22px}
+.sdots{display:flex;gap:6px;margin-top:6px}
+.sdots i{width:16px;height:16px;border-radius:50%;border:2.5px solid var(--muted)}
+.sdots i.on{background:#ff7a1a;border-color:#ff7a1a}
+.sdots i.td{outline:2.5px solid var(--fg);outline-offset:2px}
+.meal{display:flex;gap:10px;align-items:center;border-radius:18px;padding:12px 12px 12px 20px;margin-bottom:10px}
+.meal .tt{flex:1;min-width:0}
+.meal .nm{font-weight:800;font-size:18px;line-height:1.2}
+.meal .tm{font-size:14px;color:var(--muted);font-weight:600}
+.meal .mb{display:flex;flex-direction:column;gap:6px}
+.meal .mb .btn.mini{min-height:42px;font-size:15px;padding:0 14px}
+.chk{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;text-align:left;padding:10px 2px;border-bottom:1px solid var(--line);font-size:18px;min-height:52px}
+.chk .bx{width:28px;height:28px;border-radius:9px;border:2.5px solid var(--muted);display:grid;place-items:center;flex:none}
+.chk.on .bx{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
+.chk.on span{text-decoration:line-through;color:var(--muted)}
+.chk .bx .ic{width:18px;height:18px;stroke-width:3.5}
+.rl{margin:0 0 14px;padding-left:22px;line-height:1.5}
+.rl li{margin-bottom:6px}
+.row2{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row2:last-child{border-bottom:0}
+.row2 .tt{flex:1;min-width:0;line-height:1.25}
+.row2 .tt b{display:block}
+.sw{width:58px;height:34px;border-radius:99px;background:var(--surface2);border:2px solid var(--muted);position:relative;flex:none;padding:0}
+.sw i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--muted);transition:left .15s}
+.sw.on{background:var(--ink);border-color:var(--ink)}
+.sw.on i{left:27px;background:var(--on-ink)}
+.swt{font-size:13px;font-weight:800;width:30px;text-align:right;color:var(--muted)}
+.info{background:var(--surface2);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.4;margin-top:10px}
+.back{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;font-weight:800;font-size:18px;padding:8px 0;min-height:44px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (max-width:370px){.clock{font-size:44px}.hero h1{font-size:28px}.cd-big{font-size:52px}}
@@ -249,13 +283,16 @@ button{font:inherit;color:inherit;cursor:pointer}
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
     <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
     <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 01-10 0c0-2.2 1-3.6 2.2-4.6.1 2 1 3 2 3 .6-3-.6-5.6.8-8.4z"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 006 0V3M7 11v10M17 21V3c-2.5 1.5-4 4.5-4 8h4"/></symbol>
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></symbol>
   </defs>
 </svg>
 
 <div class="wrap">
   <header class="top">
-    <div class="r1"><div class="dow" id="hDate"></div><div style="display:flex;align-items:center;flex:none"><span class="badge">ENTWURF</span><button class="pill-btn" data-act="demo">Demo-Uhr</button></div></div>
+    <div class="r1"><div class="dow" id="hDate"></div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="pill-btn" data-act="tab" data-v="ich" style="display:inline-flex;align-items:center;gap:6px"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><span id="hName"></span></button><button class="pill-btn" data-act="demo">Demo</button></div></div>
     <div class="r2"><div class="clock" id="hClock"></div><div class="endleft" id="hEnd"></div></div>
   </header>
   <main id="view"></main>
@@ -266,7 +303,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <button class="tb" data-act="tab" data-v="plan"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span>Plan</span></button>
   <button class="plus" data-act="add" aria-label="Aufgabe hinzufügen"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
   <button class="tb" data-act="tab" data-v="training"><svg class="ic" aria-hidden="true"><use href="#i-dumb"/></svg><span>Training</span></button>
-  <button class="tb" data-act="tab" data-v="routine"><svg class="ic" aria-hidden="true"><use href="#i-repeat"/></svg><span>Routine</span></button>
+  <button class="tb" data-act="tab" data-v="essen"><svg class="ic" aria-hidden="true"><use href="#i-food"/></svg><span>Essen</span></button>
 </nav>
 
 <div class="scrim" id="scrim" hidden data-act="close"></div>
@@ -294,32 +331,40 @@ var CAT={
   lernvor:{c:'#bba6f3',g:'Lernen & Business'}, lernen:{c:'#7a47d9',g:'Lernen & Business'}, business:{c:'#b23fc4',g:'Lernen & Business'},
   sport:{c:'#e03a3e',g:'Sport'},
   freizeit:{c:'#e8b90c',g:'Freizeit'}, einkauf:{c:'#f4de5c',g:'Freizeit'},
-  termin:{c:'#0d9488',g:'Termine'}, sonst:{c:'#6b7a90',g:'Sonstiges'}
+  tiere2:{c:'#a9d96c',g:'Tiere'}, kochen:{c:'#d97706',g:'Essen & Trinken'}, einkaufen:{c:'#c9a000',g:'Freizeit'}, termin:{c:'#0d9488',g:'Termine'}, sonst:{c:'#6b7a90',g:'Sonstiges'}
 };
 var col=function(k){return (CAT[k]||CAT.sonst).c};
 
+/* Profil: wird in der echten App beim ersten Start eingegeben und nur auf dem Gerät gespeichert, nie im Code. */
+var PROFILE=/*P*/{name:'Dein Name',age:25,h:170,w:70,goal:65,route:'',cat:'Haustier',small:'Kleintiere'}/*P*/;
+var P=PROFILE, DOG='Hunderunde'+(P.route?' '+P.route:'');
 var ROUTINE=[
  {k:'aufstehen',n:'Aufstehen, Bett machen',d:5,i:1},
- {k:'katze',n:'Katze füttern',d:10,i:1},
+ {k:'katze',n:P.cat+' füttern',d:10,i:1},
+ {k:'tiere2',n:P.small+' versorgen',d:10,i:1},
  {k:'zaehne',n:'Zähne putzen, Gesicht waschen',d:10,i:1},
  {k:'umziehen',n:'Umziehen',d:10,i:0},
- {k:'fruehstueck',n:'Frühstück: Iced Coffee Proteinshake',d:20,i:1},
- {k:'hund',n:'Hunderunde Rehpromenade',d:75,i:1},
+ {k:'fruehstueck',n:'Frühstück: Iced Coffee Proteinshake',d:20,i:1,rid:'shake'},
+ {k:'hund',n:DOG,d:75,i:1},
  {k:'sport',n:'Sport',d:30,i:1},
  {k:'duschen',n:'Duschen, umziehen',d:15,i:0},
  {k:'lernvor',n:'Lernen vorbereiten',d:10,i:0},
  {k:'lernen',n:'Lernen',d:90,i:1},
  {k:'hund',n:'Kleine Hunderunde (Lernpause)',d:10,i:1},
  {k:'lernen',n:'Lernen',d:75,i:1},
- {k:'mittag',n:'Mittagessen',d:45,i:1},
+ {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne'},
+ {k:'mittag',n:'Mittagessen',d:30,i:1},
  {k:'lernen',n:'Restliches Lernen (falls nötig)',d:60,i:0},
- {k:'snack',n:'Snack',d:15,i:0},
+ {k:'snack',n:'Snack',d:15,i:0,rid:'skyr'},
  {k:'business',n:'Business aufbauen',d:60,i:0},
- {k:'einkauf',n:'Einkauf für morgen checken',d:15,i:0},
- {k:'freizeit',n:'Ruhiger Nachmittag / Freizeit',d:105,i:0},
- {k:'abend',n:'Abendessen',d:45,i:1},
+ {k:'einkaufen',n:'Einkaufen gehen (mit Liste)',d:60,i:1,wd:[3,6]},
+ {k:'einkauf',n:'Einkauf für morgen checken',d:10,i:0,wd:[0,1,2,4,5]},
+ {k:'freizeit',n:'Zeit für mich (Nachmittag)',d:30,i:0,m:.7},
+ {k:'kochen',n:'Abendessen kochen',d:30,i:1,rid:'lachs'},
+ {k:'abend',n:'Abendessen',d:30,i:1},
  {k:'hund',n:'Abends Hunderunde',d:45,i:1},
- {k:'katze',n:'Abends Katze füttern',d:10,i:1}
+ {k:'katze',n:P.cat+' abends füttern',d:10,i:1},
+ {k:'freizeit',n:'Fernsehen / Zeit für mich',d:60,i:0,m:.7}
 ];
 var DRINK_T=[510,600,690,780,870,960,1050,1140,1230];
 var DAY0=420, DAYEND=1260, MAXDAY=13;
@@ -329,62 +374,79 @@ var UID=1;
 /* ---------- Training ---------- */
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 var TRAIN={
-  title:'Oberkörper: Liegestütze & Klimmzug-Vorübungen',
-  ziel:'Kraft in Brust, Armen und Rücken aufbauen. Heute lernst du Liegestütze von einer erhöhten Position und den ersten Schritt zum Klimmzug: den aktiven Hang.',
-  geraete:['Klimmzugstange (tief)','Bauchroller','Matte'],
+  title:'Core & Gleichgewicht: Start bei null',
+  ziel:'Die Mitte deines Körpers aufbauen und das Gleichgewicht trainieren. Alles ist bewusst leicht und langsam. Du startest bei null, deshalb zählt die saubere Technik mehr als die Anzahl. Das ist die Basis für Fußball, Boxen und später Liegestütze und Klimmzüge.',
+  geraete:['Matte','Balancierbrett','Wand oder Stuhl zum Festhalten'],
   blocks:[
    {n:'Aufwärmen',rounds:1,items:[
-     ex('Hampelmänner',45,15,'Spring mit gegrätschten Beinen, die Arme gehen gleichzeitig über den Kopf. Locker atmen, weich landen.'),
-     ex('Armkreise',30,10,'Arme seitlich ausstrecken und kleine Kreise machen. Nach der Hälfte die Richtung wechseln.'),
-     ex('Hüftkreisen',30,10,'Hände an die Hüfte, mit dem Becken große Kreise ziehen. Nach der Hälfte die Richtung wechseln.'),
-     ex('Hohe Knie',45,15,'Auf der Stelle laufen und die Knie bis auf Hüfthöhe heben. Oberkörper bleibt aufrecht.')]},
-   {n:'Hauptteil',rounds:4,items:[
-     ex('Schräge Liegestütze',40,20,'Hände auf eine feste Kante (Tisch oder Sofa), Körper gerade wie ein Brett. Brust langsam zur Kante senken, dann kräftig wegdrücken.'),
-     ex('Aktiver Hang',20,40,'Stange greifen und mit angewinkelten Knien hängen. Schultern aktiv nach unten ziehen, nicht in die Ohren hängen lassen. Halten.'),
-     ex('Rudern an der tiefen Stange',30,30,'Unter die tiefe Stange legen, schulterbreit greifen, Fersen am Boden. Körper bleibt gerade, Brust zur Stange ziehen.'),
-     ex('Stütz halten',20,40,'Mit gestreckten Armen auf die Stange stützen, Schultern weg von den Ohren, Füße am Boden. Halten. Später kommt das Absenken (Dips).'),
-     ex('Knie anziehen im Hang',30,30,'Im Hang die Knie langsam zur Brust ziehen und kontrolliert wieder absenken. Nicht schwingen.')]},
-   {n:'Bauch',rounds:1,items:[
-     ex('Bauchroller auf den Knien',30,30,'Auf die Knie, Roller vor den Knien. Langsam nach vorn rollen, Rücken gerade, nur so weit, wie du es kontrollieren kannst. Dann zurückziehen.'),
-     ex('Unterarmstütz',30,30,'Ellenbogen unter den Schultern, Körper bildet eine gerade Linie von Kopf bis Ferse, Bauch fest.')]},
+     ex('Marschieren auf der Stelle',45,15,'Geh auf der Stelle und schwing die Arme locker mit. Die Knie dürfen bis zur Hüfte kommen. Gleichmäßig atmen.'),
+     ex('Armkreise',30,15,'Arme seitlich ausstrecken und kleine Kreise machen. Nach der Hälfte die Richtung wechseln.'),
+     ex('Hüftkreisen',30,15,'Hände an die Hüfte, mit dem Becken große Kreise ziehen. Nach der Hälfte die Richtung wechseln.'),
+     ex('Knie heben, langsam',45,15,'Heb abwechselnd ein Knie und halte kurz. Oberkörper aufrecht. Wenn du wackelst, halt dich an der Wand fest.')]},
+   {n:'Hauptteil',rounds:3,items:[
+     ex('Dead Bug',30,30,'Auf den Rücken, Arme zur Decke, Knie über der Hüfte gebeugt. Der untere Rücken bleibt am Boden. Langsam gegengleich einen Arm und das andere Bein ablegen, dann zurück.'),
+     ex('Vierfüßler-Diagonale',30,30,'Auf Händen und Knien. Rechten Arm und linkes Bein gleichzeitig ausstrecken, kurz halten, zurück. Dann die Seite wechseln. Die Hüfte bleibt ruhig.'),
+     ex('Beckenheben',30,30,'Auf den Rücken, Füße aufgestellt. Po anspannen und das Becken heben, bis Schultern, Hüfte und Knie eine Linie bilden. Kurz halten, langsam senken.'),
+     ex('Stehen auf dem Balancierbrett',30,30,'Mit beiden Füßen aufs Brett, Knie weich. Einen Punkt vor dir anschauen. Stell dich neben eine Wand oder einen Stuhl, damit du dich festhalten kannst.'),
+     ex('Seitstütz auf den Knien',30,30,'Auf die Seite legen, Unterarm unter der Schulter, Knie gebeugt. Becken heben, bis du eine Linie bildest. Nach 15 Sekunden die Seite wechseln.'),
+     ex('Unterarmstütz auf den Knien',20,40,'Unterarme und Knie am Boden. Der Körper bildet eine Linie von den Knien bis zum Kopf. Bauch fest, den Po nicht hochstrecken.')]},
    {n:'Dehnen',rounds:1,items:[
-     ex('Brust dehnen',30,5,'Unterarm an einen Türrahmen legen und den Oberkörper langsam wegdrehen. Nach 15 Sekunden Seite wechseln.'),
-     ex('Kindhaltung',30,5,'Hinknien, Gesäß auf die Fersen, Arme weit nach vorn strecken. Tief in den Rücken atmen.'),
+     ex('Katze und Kuh',40,10,'Auf Händen und Knien: Rücken rund machen wie eine Katze, dann den Bauch senken und nach oben schauen. Langsam im Atem.'),
+     ex('Kindhaltung',30,10,'Hinknien, Po auf die Fersen, Arme weit nach vorn strecken. Tief in den Rücken atmen.'),
+     ex('Tiefer Ausfallschritt',30,10,'Ein Knie am Boden, das andere Bein vorn. Becken sanft nach vorn schieben. Nach 15 Sekunden die Seite wechseln.'),
      ex('Arme ausschütteln',20,0,'Arme locker ausschütteln und tief durchatmen. Geschafft!')]}
   ]
 };
+/* Immer Pause: nach jeder Übung mindestens 15 s, nach jeder Runde 60 s, zwischen Blöcken mindestens 30 s. */
 function trainSteps(){
   var out=[];
-  TRAIN.blocks.forEach(function(b){
-    for(var r=1;r<=b.rounds;r++) b.items.forEach(function(e){
-      out.push({blk:b.n,round:r,rounds:b.rounds,n:e.n,w:e.w,r:e.r,d:e.d});
+  TRAIN.blocks.forEach(function(b,bi){
+    for(var r=1;r<=b.rounds;r++) b.items.forEach(function(e,ii){
+      var last=ii===b.items.length-1,rest=Math.max(15,e.r),rb='';
+      if(last&&r<b.rounds){rest=60;rb='Rundenpause'}
+      else if(last&&r===b.rounds&&bi<TRAIN.blocks.length-1){rest=Math.max(rest,30);rb='Blockwechsel'}
+      out.push({blk:b.n,round:r,rounds:b.rounds,n:e.n,w:e.w,r:rest,rb:rb,d:e.d});
     });
   });
+  out[out.length-1].r=0;
   return out;
 }
 var STEPS=trainSteps();
 var STEP_TOTAL=STEPS.reduce(function(a,s){return a+s.w+s.r},0);
 var WEEK=[
- ['Mo','Boxen 1: Grundlagen','Kampfstellung, Fußarbeit, Jab und Cross am Boxsack'],
- ['Di','Beine & Ausdauer','Laufband mit Gehen und Traben im Wechsel, Kniebeugen, Ausfallschritte'],
- ['Mi','Oberkörper: Liegestütze & Klimmzug-Vorübungen','Schräge Liegestütze, Hang, Rudern an der tiefen Stange, Bauchroller'],
- ['Do','Ausdauer & Balance','Indoor-Fahrrad-Intervalle, Rudermaschine locker, Balancierbrett'],
- ['Fr','Boxen 2: Schnelligkeit','Kurze Kombis am Boxsack, Tempo-Serien, Beinarbeit'],
- ['Sa','Ganzkörper-Kraft','Kurzhanteln 1 bis 2 kg, Bauchroller, Stabilität'],
+ ['Mo','Core-Basis & Stabilität','Dead Bug, Vierfüßler, Seitstütz auf den Knien, Beckenheben'],
+ ['Di','Ausdauer & Beine','Laufband: zügig gehen, dann im Wechsel traben. Kniebeugen am Stuhl'],
+ ['Mi','Core & Gleichgewicht','Core-Übungen und Balancierbrett (das ist das heutige Training)'],
+ ['Do','Oberkörper-Basis','Schräge Liegestütze, Hang an der Stange, Rudern an der tiefen Stange'],
+ ['Fr','Boxen: Grundlagen','Stellung, Fußarbeit, Jab und Cross am Boxsack, locker und kurz'],
+ ['Sa','Fahrrad & Beine','Indoor-Fahrrad locker mit kurzen Intervallen, Rudermaschine ruhig'],
  ['So','Aktive Erholung','Locker dehnen, Balance, Beweglichkeit (15 bis 20 Min.)']
 ];
 var LADDERS=[
- ['Liegestütze',['Schräg, Hände hoch','Schräg, Hände tiefer','Auf den Knien','Voll, langsam']],
- ['Klimmzug',['Aktiver Hang','Hang + Rudern','Langsam ablassen','Mit Hilfe hoch']],
- ['Boxen',['Stellung + Jab','Jab + Cross','+ Haken','Kombis mit Tempo']],
- ['Fußball-Fitness',['Gehen/Traben 1:1','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']]
+ ['Core (Bauch & Rücken)',['Dead Bug, Vierfüßler','Seitstütz, Stütz auf Knien','Unterarmstütz voll','Bauchroller auf Knien']],
+ ['Koordination',['Brett: beidbeinig','Brett: einbeinig','Brett + Armbewegung','Brett + Ball']],
+ ['Fußball-Fitness',['Gehen, kurz traben','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']],
+ ['Liegestütze & Klimmzug',['Schräg, Hände hoch','Hang + Rudern','Auf den Knien','Langsam ablassen']],
+ ['Boxen',['Stellung + Jab','Jab + Cross','+ Haken','Kombis mit Tempo']]
 ];
+var RECIPES={
+ shake:{n:'Iced-Coffee-Proteinshake',t:5,kcal:210,p:27,ing:['250 ml kalter Kaffee','200 ml Milch 1,5 %','1 Messlöffel Proteinpulver Vanille (ca. 30 g)','Eiswürfel'],st:['Alles in den Shaker oder Mixer geben.','Kurz mixen, bis es schaumig ist.','Über Eiswürfel gießen und gleich trinken.']},
+ pfanne:{n:'Hähnchen-Gemüse-Pfanne mit Reis',t:25,kcal:480,p:42,ing:['150 g Hähnchenbrust','250 g Gemüse (Paprika, Zucchini, Brokkoli)','60 g Reis (ungekocht)','1 TL Öl','Salz, Pfeffer, Paprikapulver'],st:['Reis nach Packung kochen.','Hähnchen in Streifen schneiden, in Öl 6 Minuten anbraten.','Gemüse dazugeben und 8 Minuten mitbraten.','Würzen und mit dem Reis servieren.']},
+ skyr:{n:'Skyr-Beeren-Bowl',t:3,kcal:160,p:18,ing:['150 g Skyr natur','80 g Beeren (frisch oder tiefgekühlt)','1 EL Haferflocken'],st:['Skyr in eine Schüssel geben.','Beeren und Haferflocken darauf verteilen.']},
+ lachs:{n:'Ofenlachs mit Gemüse und Kartoffeln',t:30,kcal:520,p:36,ing:['120 g Lachsfilet','300 g Gemüse (Brokkoli, Karotten, Paprika)','150 g Kartoffeln','1 TL Öl','Zitrone, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Kartoffeln in Würfel schneiden, mit Öl 10 Minuten vorbacken.','Gemüse und Lachs dazulegen, würzen.','Weitere 15 Minuten backen, mit Zitrone beträufeln.']},
+ omelett:{n:'Gemüse-Omelett mit Vollkornbrot',t:15,kcal:400,p:28,ing:['3 Eier','100 g Gemüse (Paprika, Zucchini)','1 Scheibe Vollkornbrot','1 TL Öl'],st:['Gemüse klein schneiden und in Öl 4 Minuten braten.','Eier verquirlen, darübergießen.','Bei mittlerer Hitze stocken lassen, zusammenklappen.','Mit dem Brot essen.']}
+};
+var MEALS=[{r:'shake',l:'Frühstück',tm:'7:35',k:'fruehstueck'},{r:'pfanne',l:'Mittagessen',tm:'13:10',k:'kochen'},{r:'skyr',l:'Snack',tm:'15:05',k:'snack'},{r:'lachs',l:'Abendessen',tm:'18:20',k:'kochen'}];
+var SHOP=[['Frisch',[['hae','Hähnchenbrust, 600 g'],['lac','Lachsfilet, 2 Stück'],['eie','Eier, 6 Stück'],['sky','Skyr natur, 4 Becher'],['mil','Milch 1,5 %, 1 Liter'],['gem','Gemüse: Paprika, Zucchini, Brokkoli, 1 kg'],['kar','Kartoffeln, 600 g'],['bee','Beeren tiefgekühlt, 1 Packung'],['bro','Vollkornbrot, 1 Laib']]],['Zu Hause prüfen',[['rei','Reis'],['pro','Proteinpulver Vanille'],['haf','Haferflocken'],['oel','Öl'],['kaf','Kaffee']]]];
+var WEEKM=[['Mo','Gemüse-Omelett','Ofenlachs'],['Di','Hähnchen-Pfanne','Gemüse-Omelett'],['Mi','Hähnchen-Pfanne','Ofenlachs'],['Do','Gemüse-Omelett','Hähnchen-Pfanne'],['Fr','Hähnchen-Pfanne','Ofenlachs'],['Sa','Gemüse-Omelett','Hähnchen-Pfanne'],['So','Ofenlachs','Gemüse-Omelett']];
+function calc(){var bmr=10*P.w+6.25*P.h-5*P.age-161,tdee=Math.round(bmr*1.4/10)*10,goal=Math.max(1500,tdee-550);return {bmr:Math.round(bmr),tdee:tdee,goal:goal}}
+function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 
 /* ---------- Zustand ---------- */
-var S={now:9*3600+12*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
+var S={streak:12,counted:false,eaten:{shake:true},shop:{},notif:{task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:9*3600+25*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
-function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0}}
-function mkDay(i){return {i:i,tasks:S.tpl.map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]}}
+function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,minF:r.m||.5}}
+function mkDay(i){return {i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]}}
 function getDay(i){if(!S.days[i]){S.days[i]=mkDay(i);fit(S.days[i])}return S.days[i]}
 
 function layout(d){
@@ -413,7 +475,7 @@ function fit(d){
   if(S.proposal&&S.proposal.day===d.i)S.proposal=null;
   if(over<=0)return;
   var sh=d.tasks.filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null});
-  var minOf=function(t){return Math.max(5,Math.round(t.base/2))};
+  var minOf=function(t){return Math.max(5,Math.round(t.base*(t.minF||.5)))};
   var total=sh.reduce(function(a,t){return a+t.base-minOf(t)},0);
   if(over<=total){
     var left=over;
@@ -480,7 +542,7 @@ function parse(text){
 function chip(t){return t.imp?'<span class="chip imp">'+ic('star')+'Wichtig</span>':'<span class="chip flex">'+ic('flex')+'flexibel</span>'}
 function frame(t){return 'frame '+(t.imp?'imp':'flex')}
 function setHeader(){
-  $('#hDate').textContent=dLabel(0,2);
+  $('#hDate').textContent=dLabel(0,2);$('#hName').textContent=P.name;
   var s=S.now,h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=Math.floor(s%60);
   $('#hClock').innerHTML=pad(h)+':'+pad(m)+'<small>:'+pad(x)+'</small>';
   var left=Math.max(0,DAYEND*60-S.now),lh=Math.floor(left/3600),lm=Math.floor(left%3600/60);
@@ -488,7 +550,7 @@ function setHeader(){
 }
 function renderView(){
   var v=S.view,h='';
-  if(v==='jetzt')h=viewJetzt();else if(v==='plan')h=viewPlan();else if(v==='training')h=viewTraining();else h=viewRoutine();
+  if(v==='jetzt')h=viewJetzt();else if(v==='plan')h=viewPlan();else if(v==='training')h=viewTraining();else if(v==='essen')h=viewEssen();else if(v==='ich')h=viewIch();else h=viewRoutine();
   $('#view').innerHTML=h;
   document.querySelectorAll('#tabs .tb').forEach(function(b){b.classList.toggle('on',b.dataset.v===v)});
   setHeader();
@@ -503,7 +565,7 @@ function drinkInfo(d){
   return {done:done,total:d.drinks.length,next:nx};
 }
 function viewJetzt(){
-  var c=curInfo(),d=getDay(0),h='<div class="stack">';
+  var c=curInfo(),d=getDay(0),h='<div class="stack">'+streakCard();
   var dr=drinkInfo(d);
   if(c.state==='task'){
     var t=c.t,left=t.e*60-S.now,total=Math.max(1,(t.e-t.s)*60),frac=Math.max(0,Math.min(1,left/total));
@@ -520,7 +582,7 @@ function viewJetzt(){
       h+='<section class="hero '+frame(t)+'" style="--c:'+col(t.k)+'"><div class="tag">JETZT</div><h1>'+esc(t.n)+'</h1><div class="hm">'+fm(t.s)+'–'+fm(t.e)+' · '+(t.e-t.s)+' Min.</div>'+
         '<div class="cdline"><span class="cd-big" id="cdBig">'+mmss(left)+'</span><span class="muted" style="font-weight:700">noch</span></div>'+
         '<div class="bar"><i id="cdBar" style="width:'+(frac*100).toFixed(1)+'%"></i></div>'+
-        '<div class="chips">'+chip(t)+'</div>'+
+        '<div class="chips">'+chip(t)+'</div>'+(t.rid?recipeMini(t.rid):'')+
         (t.k==='sport'?'<div class="trainmini"><b>Heute: '+esc(TRAIN.title)+'</b><span>'+STEPS.length+' Übungen · ca. '+Math.round(STEP_TOTAL/60)+' Min.</span></div>':'')+
         '<div class="btns">'+(t.k==='sport'?'<button class="btn" data-act="trainview">'+ic('play')+'Training ansehen und starten</button><button class="btn sec" data-act="fertig">'+ic('check')+'Fertig</button>':'<button class="btn" data-act="fertig">'+ic('check')+'Fertig</button>')+
         '<button class="btn sec" data-act="extend" data-n="10">+10 Min. brauche ich länger</button></div></section>';
@@ -582,12 +644,56 @@ function viewPlan(){
   h+='</div>';
   return h;
 }
+
+function streakCard(){
+  var done=S.counted,n=S.streak,dots='';
+  for(var i=6;i>=0;i--)dots+='<i class="'+((i>0||done)?'on':'')+(i===0?' td':'')+'"></i>';
+  return '<div class="card streak"><div class="fl">'+ic('flame')+'</div><div class="tx"><b class="num">'+n+' '+(n===1?'Tag':'Tage')+' in Folge</b><span class="muted small">'+(done?'Heute zählt schon. Stark!':'Hake heute etwas ab, dann zählt der Tag.')+'</span><div class="sdots">'+dots+'</div></div></div>';
+}
+function bumpStreak(){if(S.counted)return false;S.counted=true;S.streak++;return true}
+function recipeMini(rid){var r=RECIPES[rid];return '<div class="trainmini"><b>Rezept: '+esc(r.n)+'</b><span>'+r.t+' Min. · ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</span><br><button class="btn sec mini" style="margin-top:10px" data-act="recipe" data-r="'+rid+'">Rezept ansehen</button></div>'}
+function openRecipe(rid){
+  var r=RECIPES[rid];
+  openSheet('<h2>'+esc(r.n)+'</h2><div class="tags" style="margin-bottom:14px"><span class="tag2">'+r.t+' Min.</span><span class="tag2">ca. '+r.kcal+' kcal</span><span class="tag2">'+r.p+' g Eiweiß</span><span class="tag2">1 Portion</span></div>'+
+   '<div class="lbl" style="margin-bottom:6px">Zutaten</div><ul class="rl">'+r.ing.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+
+   '<div class="lbl" style="margin-bottom:6px">So geht’s</div><ol class="rl">'+r.st.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><button class="btn" data-act="close">Schließen</button>');
+}
+function viewEssen(){
+  var c=calc(),eaten=0,prot=0,planned=0;
+  MEALS.forEach(function(m){var r=RECIPES[m.r];planned+=r.kcal;if(S.eaten[m.r]){eaten+=r.kcal;prot+=r.p}});
+  var h='<div class="stack"><div class="card"><div class="lbl">Heute gegessen</div><div style="display:flex;align-items:baseline;gap:8px;margin:2px 0 8px"><span class="cd-big num" style="font-size:46px">'+eaten+'</span><span class="muted" style="font-weight:700">von '+c.goal+' kcal</span></div><div class="bar" style="--cb:#d97706"><i style="width:'+Math.min(100,eaten/c.goal*100).toFixed(0)+'%"></i></div><p class="muted small" style="margin:10px 0 0">Eiweiß: '+prot+' g von ca. '+Math.round(P.w*1.4)+' g. Geplant sind '+planned+' kcal. Die restlichen '+(c.goal-planned)+' kcal sind Reserve für Getränke und Kleinigkeiten.</p></div>';
+  MEALS.forEach(function(m){
+    var r=RECIPES[m.r],on=S.eaten[m.r];
+    h+='<div class="meal frame imp" style="--c:'+col(m.k)+'"><div class="tt"><div class="lbl" style="margin-bottom:2px">'+m.l+' · '+m.tm+'</div><div class="nm">'+esc(r.n)+'</div><div class="tm">ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</div></div><div class="mb"><button class="btn sec mini" data-act="recipe" data-r="'+m.r+'">Rezept</button><button class="btn mini'+(on?' sec':'')+'" data-act="eat" data-r="'+m.r+'">'+(on?'Gegessen ✓':'Gegessen')+'</button></div></div>';
+  });
+  var weeks=Math.round((P.w-P.goal)/.5),end=dateOf(weeks*7).toLocaleDateString('de-DE',{month:'long',year:'numeric'});
+  h+='<div class="card"><h3>Gewicht</h3><p style="margin:0 0 6px"><b class="num">'+P.w.toLocaleString('de-DE',{minimumFractionDigits:1})+' kg</b> jetzt, Ziel <b class="num">'+P.goal+' kg</b></p><div class="bar" style="--cb:var(--ink)"><i style="width:0%"></i></div><p class="muted small" style="margin:10px 0 12px">Tempo: 0,5 kg pro Woche. Bei '+(P.w-P.goal)+' kg sind das etwa '+weeks+' Wochen, also bis ca. '+end+'.</p><button class="btn sec" data-act="weigh">Gewicht eintragen</button></div>';
+  h+='<div class="card"><h3>Einkaufsliste bis Samstag</h3><p class="muted small" style="margin:0 0 6px">Einkaufen gehen steht heute in deinem Plan (nächster Einkauf wieder am Samstag). Die Liste kommt automatisch aus deinen Rezepten.</p>';
+  SHOP.forEach(function(g){h+='<div class="lbl" style="margin:12px 0 2px">'+g[0]+'</div>';g[1].forEach(function(it){var on=S.shop[it[0]];h+='<button class="chk'+(on?' on':'')+'" data-act="shopchk" data-i="'+it[0]+'"><span class="bx">'+(on?ic('check'):'')+'</span><span>'+esc(it[1])+'</span></button>'})});
+  h+='</div><div class="card"><h3>Rezepte diese Woche</h3>';
+  WEEKM.forEach(function(w){h+='<div class="wk"><div class="d">'+w[0]+'</div><div><b>Mittag: '+w[1]+'</b><span class="muted small">Abend: '+w[2]+'</span></div></div>'});
+  h+='</div></div>';
+  return h;
+}
+function viewIch(){
+  var c=calc(),weeks=Math.round((P.w-P.goal)/.5),h='<div class="stack">'+streakCard();
+  h+='<div class="card"><h3>Hallo '+esc(P.name)+'</h3><p class="muted small" style="margin:0 0 8px">'+P.age+' Jahre · '+P.h+' cm · '+P.w+' kg · Ziel '+P.goal+' kg</p><p style="margin:0 0 6px"><b>Kalorienziel: '+c.goal+' kcal pro Tag</b></p><p class="muted small" style="margin:0">So kommt die Zahl zustande: Grundumsatz ca. '+c.bmr+' kcal, mit wenig Bewegung ca. '+c.tdee+' kcal pro Tag. Minus 550 kcal ergibt etwa 0,5 kg Fettverlust pro Woche. Das ist eine Schätzung. Die App passt sie an, sobald sie dein Gewicht und deine Aktivität kennt.</p></div>';
+  h+='<div class="card"><h3>Das hat sich die App gemerkt</h3><p class="muted small" style="margin:0 0 4px">Beispiele, so lernt die App später aus deinen „Fertig“-Zeiten:</p>'+
+   [['hund','Die Hunderunde dauert bei dir im Schnitt 68 statt 75 Minuten.','Übernehmen'],['drink','Du trinkst am häufigsten, wenn die Erinnerung um 10:00 kommt.','Gut so'],['sport','Dead Bug fällt dir leicht. Nächste Woche wird er schwerer.','Okay']].map(function(x){return '<div class="row2"><div class="tt">'+x[1]+'</div><button class="btn sec mini" data-act="apply">'+x[2]+'</button></div>'}).join('')+'</div>';
+  h+='<div class="card"><h3>Verbindungen</h3><div class="row2"><div class="tt"><b>Oura-Ring</b><span class="muted small">Schlaf, Schritte, Bereitschaft. Noch nicht verbunden.</span></div><button class="btn sec mini" data-act="connect">Verbinden</button></div><div class="row2"><div class="tt"><b>Apple Health</b><span class="muted small">Webseiten dürfen Health nicht direkt lesen. Mit einem Kurzbefehl schickt das iPhone Schritte und Gewicht täglich an die App.</span></div><button class="btn sec mini" data-act="connect">Einrichten</button></div><div class="info">Am einfachsten ist der Oura-Ring. Der Ring sendet seine Daten selbst ins Internet, und die App holt sie von dort ab.</div></div>';
+  h+='<div class="card"><h3>Mitteilungen</h3>'+
+   [['task','Aufgabe beginnt','Jede Aufgabe meldet sich zum Start'],['drink','Trinken','Alle 90 Minuten'],['eat','Essen & Rezept','Kochen und Mahlzeiten'],['train','Training','Zu Beginn des Sport-Blocks'],['shop','Einkauf','Wenn Einkaufen dran ist'],['evening','Abend','Morgen ansehen, Einkauf checken']].map(function(x){var on=S.notif[x[0]];return '<div class="row2"><div class="tt"><b>'+x[1]+'</b><span class="muted small">'+x[2]+'</span></div><span class="swt">'+(on?'An':'Aus')+'</span><button class="sw'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" data-act="notif" data-k="'+x[0]+'" aria-label="'+x[1]+'"><i></i></button></div>'}).join('')+
+   '<div class="info">Die Mitteilungen kommen auch bei geschlossener App. Sie kosten nichts. Dafür braucht es iOS 16.4 oder neuer, die App auf dem Homebildschirm und einen kostenlosen Dienst im Internet, der sie zur richtigen Zeit losschickt. Das richten wir beim Bau gemeinsam ein.</div></div>';
+  h+='<button class="btn line" data-act="tab" data-v="routine">'+ic('right')+'Meine Routine bearbeiten</button>';
+  h+='<div class="card"><h3>Datenschutz</h3><p class="muted small" style="margin:0">Deine Angaben bleiben auf deinem Handy und in deinem eigenen kostenlosen Konto. Im Programmcode auf GitHub steht nichts über dich.</p></div></div>';
+  return h;
+}
 function viewRoutine(){
-  var h='<div class="stack"><div class="card"><h3>Meine Routine</h3><p class="muted small" style="margin:0">Diese Vorlage wird für jeden neuen Tag automatisch übernommen. Tippe auf eine Zeile, um Name, Dauer oder Wichtig/flexibel zu ändern.</p></div>';
+  var h='<div class="stack"><button class="back" data-act="tab" data-v="ich">'+ic('left')+'Zurück</button><div class="card"><h3>Meine Routine</h3><p class="muted small" style="margin:0">Diese Vorlage wird für jeden neuen Tag automatisch übernommen. Tippe auf eine Zeile, um Name, Dauer oder Wichtig/flexibel zu ändern.</p></div>';
   var cur=DAY0;
   S.tpl.forEach(function(r,ix){
-    h+='<button class="rrow frame '+(r.i?'imp':'flex')+'" data-act="edittpl" data-ix="'+ix+'" style="--c:'+col(r.k)+'"><span class="nm">'+esc(r.n)+'<br><span class="tm">ca. '+fm(cur)+' · '+r.d+' Min.</span></span>'+chip({imp:r.i})+'</button>';
-    cur+=r.d;
+    h+='<button class="rrow frame '+(r.i?'imp':'flex')+'" data-act="edittpl" data-ix="'+ix+'" style="--c:'+col(r.k)+'"><span class="nm">'+esc(r.n)+'<br><span class="tm">'+(r.wd?'nur '+r.wd.map(function(x){return ['So','Mo','Di','Mi','Do','Fr','Sa'][x]}).join(', ')+' · ':'ca. '+fm(cur)+' · ')+r.d+' Min.</span></span>'+chip({imp:r.i})+'</button>';
+    if(!r.wd)cur+=r.d;
   });
   var groups={};Object.keys(CAT).forEach(function(k){var g=CAT[k].g;(groups[g]=groups[g]||[]).push(k)});
   h+='<div class="card"><h3>Farben</h3><p class="muted small" style="margin:0 0 10px">Gleiche Aufgabe, gleiche Farbe. Ähnliche Aufgaben haben ähnliche Töne.</p><div class="dots">';
@@ -677,7 +783,7 @@ function doneCurrent(){
   var old=T.e;T.e=Math.min(old,Math.max(T.s+1,Math.ceil(S.now/60)));T.done=true;d.custom=true;
   var saved=Math.round(old-T.e);
   fit(d);advance();renderView();
-  toast(saved>0?'Super! '+saved+' Min. früher fertig. Der Plan ist nachgerückt.':'Fertig. Weiter geht es mit der nächsten Aufgabe.');
+  var bs=bumpStreak();if(bs)renderView();toast((saved>0?'Super! '+saved+' Min. früher fertig. Der Plan ist nachgerückt.':'Fertig. Weiter geht es mit der nächsten Aufgabe.')+(bs?' Streak: '+S.streak+' Tage!':''));
 }
 function extend(n){
   var d=getDay(0);layout(d);var T=curTask(d);if(!T){toast('Gerade läuft keine Aufgabe.');return}
@@ -703,7 +809,7 @@ function showProposal(){
 function drink(i){
   var d=getDay(S.view==='plan'?S.planDay:0),x;
   if(i<0)x=d.drinks.find(function(y){return !y.done});else x=d.drinks[i];
-  if(!x)return;x.done=!x.done;renderView();if(x.done)toast('Gut gemacht. Schluck für Schluck.');
+  if(!x)return;x.done=!x.done;var bs=x.done&&bumpStreak();renderView();if(x.done)toast('Gut gemacht. Schluck für Schluck.'+(bs?' Streak: '+S.streak+' Tage!':''));
 }
 
 var toastT;
@@ -799,7 +905,7 @@ function openTpl(ix){
 function openDemo(){
   openSheet('<h2>Demo-Uhr</h2><p class="muted small" style="margin-top:0">Das ist ein Entwurf. Die Uhr ist simuliert, damit du alles ausprobieren kannst, ohne zu warten.</p>'+
    '<div class="lbl" style="margin-bottom:8px">Springe zu</div><div class="demogrid">'+
-   [['7:00 Aufstehen',7*3600],['9:12 Sport',9*3600+12*60],['10:30 Lernen',10*3600+30*60],['14:20 Nachmittag',14*3600+20*60],['18:10 Abendessen',18*3600+10*60],['20:15 Abend',20*3600+15*60]].map(function(a){return '<button class="btn sec" data-act="jump" data-s="'+a[1]+'">'+a[0]+'</button>'}).join('')+'</div>'+
+   [['7:00 Aufstehen',7*3600],['9:25 Sport',9*3600+25*60],['10:30 Lernen',10*3600+30*60],['13:20 Mittag kochen',13*3600+20*60],['16:40 Einkaufen',16*3600+40*60],['18:30 Abend kochen',18*3600+30*60],['20:00 Fernsehen',20*3600],['Alles ab hier',9*3600+25*60]].slice(0,7).map(function(a){return '<button class="btn sec" data-act="jump" data-s="'+a[1]+'">'+a[0]+'</button>'}).join('')+'</div>'+
    '<div class="lbl" style="margin:6px 0 8px">Ausprobieren</div><div class="demogrid">'+
    '<button class="btn sec" data-act="lapse">'+(S.lapse?'Zeitraffer aus':'Zeitraffer ×60')+'</button>'+
    '<button class="btn sec" data-act="demonotify">Mitteilung zeigen</button>'+
@@ -816,8 +922,10 @@ function stepOf(){return STEPS[S.tr.i]}
 function runTick(){
   var T=S.tr;if(!T||T.paused||T.done)return;
   T.left--;
+  if(T.left<=3&&T.left>0&&(T.phase==='rest'||T.phase==='ready'))beep(700,.08);
   if(T.left<=0){nextPhase()}else{runLive()}
 }
+/* Übung -> Pause -> (automatisch) nächste Übung. Auch "Weiter" führt erst in die Pause. */
 function nextPhase(){
   var T=S.tr,st=stepOf();
   if(T.phase==='ready'){T.phase='work';T.left=T.total=st.w;beep(880,.2)}
@@ -840,20 +948,22 @@ function renderRun(){
   var el=$('#run'),T=S.tr;if(!T){el.hidden=true;return}
   el.hidden=false;
   if(T.done){
-    var c=curInfo();
     el.style.setProperty('--c',col('sport'));el.style.setProperty('--cb',col('sport'));
     el.innerHTML='<div class="rt"><span></span><button class="pill-btn" data-act="runx">'+ic('x')+' Schließen</button></div><div style="margin:auto;text-align:center"><div style="font-size:64px">'+ic('check')+'</div><h2 style="font-size:38px">Geschafft!</h2><p style="font-size:20px">'+STEPS.length+' Übungen in ca. '+Math.round(STEP_TOTAL/60)+' Min. Das war stark.</p></div><div class="ct"><button class="big" data-act="runfinish">'+ic('check')+'<span style="font-size:20px;font-weight:800;margin-left:8px">Sport-Block fertig</span></button></div>';
     return;
   }
-  var st=stepOf(),nx=STEPS[T.i+1],ph=T.phase==='work'?'ÜBUNG':T.phase==='rest'?'PAUSE':'GLEICH GEHT’S LOS';
-  var c=T.phase==='work'?col('sport'):T.phase==='rest'?'#2f7de1':'#6b7a90';
+  var st=stepOf(),nx=STEPS[T.i+1],rest=T.phase==='rest',C=2*Math.PI*104;
+  var ph=T.phase==='work'?'ÜBUNG':rest?(st.rb?st.rb.toUpperCase():'PAUSE'):'GLEICH GEHT’S LOS';
+  var c=T.phase==='work'?col('sport'):rest?'#2f7de1':'#6b7a90';
   el.style.setProperty('--c',c);el.style.setProperty('--cb','color-mix(in srgb,'+c+' 80%,var(--fg))');
-  var C=2*Math.PI*104,shownName=T.phase==='rest'?'Kurz durchatmen':st.n;
-  el.innerHTML='<div class="rt"><button class="pill-btn" data-act="runx">'+ic('x')+' Beenden</button><span class="num">Übung '+(T.i+1)+' von '+STEPS.length+'</span></div>'+
-   '<div class="ph">'+ph+'</div><h2>'+esc(shownName)+'</h2><div class="muted" style="text-align:center;font-weight:700;margin-top:4px">'+esc(st.blk)+(st.rounds>1?' · Runde '+st.round+' von '+st.rounds:'')+'</div>'+
+  var title=rest?(st.rb==='Rundenpause'?'Runde geschafft. Trink einen Schluck.':'Kurz durchatmen'):st.n;
+  var sub=rest?'Danach geht es automatisch weiter':esc(st.blk)+(st.rounds>1?' · Runde '+st.round+' von '+st.rounds:'');
+  var showEx=rest&&nx?nx:st;
+  el.innerHTML='<div class="rt"><button class="pill-btn" data-act="runx">'+ic('x')+' Beenden</button><span class="num">Übung '+(T.i+1+(rest?1:0))+' von '+STEPS.length+'</span></div>'+
+   '<div class="ph">'+ph+'</div><h2>'+esc(title)+'</h2><div class="muted" style="text-align:center;font-weight:700;margin-top:4px">'+sub+'</div>'+
    '<div class="rbox"><svg viewBox="0 0 240 240"><circle cx="120" cy="120" r="104" fill="none" stroke="color-mix(in srgb,var(--fg) 12%,transparent)" stroke-width="16"/><circle id="runRing" cx="120" cy="120" r="104" fill="none" stroke="var(--cb)" stroke-width="16" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-T.left/T.total)).toFixed(1)+'"/></svg><div class="t" id="runT">'+T.left+'</div></div>'+
-   '<div class="ds"><b>So geht’s:</b> '+esc(st.d)+'</div>'+
-   '<div class="nx">'+(T.phase==='rest'&&nx?'Als Nächstes: '+esc(nx.n):nx?'Danach: '+(T.phase==='work'&&st.r>0?'Pause, dann ':'')+esc(T.phase==='work'&&st.r>0?nx.n:nx.n):'Das ist die letzte Übung')+'</div>'+
+   '<div class="ds"><b>'+(rest?'Als Nächstes: '+esc(showEx.n):'So geht’s')+'</b><br>'+esc(showEx.d)+'</div>'+
+   (rest?'<div style="margin-top:10px"><button class="btn sec" data-act="runplus">+15 Sekunden Pause</button></div>':'')+
    '<div class="ct"><button data-act="runprev" aria-label="Zurück">'+ic('prev')+'</button><button class="big" data-act="runpause" aria-label="Pause">'+ic(T.paused?'play':'pause')+'</button><button data-act="runskip" aria-label="Weiter">'+ic('skip')+'</button></div>';
 }
 
@@ -869,7 +979,7 @@ document.addEventListener('click',function(ev){
     case 'jump':resetTo(+el.dataset.s);break;
     case 'lapse':S.lapse=!S.lapse;closeAll();toast(S.lapse?'Zeitraffer an: 1 Sekunde = 1 Minute.':'Zeitraffer aus.');break;
     case 'demonotify':closeAll();notify('Jetzt dran: Lernen','10:05–11:35 Uhr · wichtig','bell');break;
-    case 'reset':resetTo(9*3600+12*60);S.lapse=false;S.view='jetzt';renderView();break;
+    case 'reset':S.streak=12;S.counted=false;S.eaten={shake:true};S.shop={};resetTo(9*3600+25*60);S.lapse=false;S.view='jetzt';renderView();break;
     case 'fertig':doneCurrent();break;
     case 'extend':closeAll();extend(+el.dataset.n);break;
     case 'drink':drink(+el.dataset.i);break;
@@ -899,12 +1009,21 @@ document.addEventListener('click',function(ev){
       S.proposal=null;closeAll();renderView();break;
     case 'prop-no':
       if(S.proposal)S.declined[S.proposal.id]=true;S.proposal=null;closeAll();toast('Okay, es wird nichts verschoben.');break;
+    case 'recipe':openRecipe(el.dataset.r);break;
+    case 'eat':S.eaten[el.dataset.r]=!S.eaten[el.dataset.r];renderView();break;
+    case 'shopchk':S.shop[el.dataset.i]=!S.shop[el.dataset.i];renderView();break;
+    case 'notif':S.notif[el.dataset.k]=!S.notif[el.dataset.k];renderView();break;
+    case 'apply':toast('Gemerkt. Dein Plan passt sich an.');break;
+    case 'connect':toast('Das richten wir beim Bau gemeinsam ein.');break;
+    case 'weigh':openSheet('<h2>Gewicht eintragen</h2><div class="field"><label for="wKg">Dein Gewicht in kg</label><input id="wKg" type="number" inputmode="decimal" step="0.1" value="'+P.w+'"></div><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-act="weighsave">Speichern</button><button class="btn line" data-act="close">Abbrechen</button></div>');break;
+    case 'weighsave':closeAll();toast('Gespeichert. Nach zwei Wochen passt die App dein Kalorienziel an.');break;
     case 'trtab':S.trTab=el.dataset.v;renderView();break;
     case 'trainview':S.view='training';S.trTab='heute';window.scrollTo(0,0);renderView();break;
     case 'trainstart':trainStart();break;
     case 'runx':S.tr=null;$('#run').hidden=true;break;
     case 'runpause':S.tr.paused=!S.tr.paused;renderRun();break;
-    case 'runskip':if(S.tr.phase==='ready'){nextPhase()}else{runNext()}break;
+    case 'runskip':if(S.tr.phase==='rest'){runNext()}else{nextPhase()}break;
+    case 'runplus':S.tr.left+=15;S.tr.total+=15;renderRun();break;
     case 'runprev':if(S.tr.i>0){S.tr.i--;S.tr.phase='work';S.tr.left=S.tr.total=stepOf().w;renderRun()}break;
     case 'runfinish':
       S.tr=null;$('#run').hidden=true;
@@ -913,7 +1032,7 @@ document.addEventListener('click',function(ev){
 });
 
 /* ---------- Start ---------- */
-resetTo(9*3600+12*60);
+resetTo(9*3600+25*60);
 S.view='jetzt';renderView();
 setInterval(tick,1000);
 })();
