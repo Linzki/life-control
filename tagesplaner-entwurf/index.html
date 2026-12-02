@@ -349,6 +349,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.2"/></symbol>
     <symbol id="i-skip" viewBox="0 0 24 24"><path d="M5 5l9 7-9 7zM18 5v14" /></symbol>
     <symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 5l-9 7 9 7zM6 5v14" /></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 20.5a4.95 4.95 0 01-7-7l10-10a4.95 4.95 0 017 7zM8.5 8.5l7 7"/></symbol>
     <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></symbol>
     <symbol id="i-now" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
     <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" stroke-width="3"/></symbol>
@@ -418,7 +419,7 @@ var CAT={
   fruehstueck:{c:'#f6ae3e',g:'Essen & Trinken'}, snack:{c:'#fbd68c',g:'Essen & Trinken'}, mittag:{c:'#ea6f1c',g:'Essen & Trinken'}, abend:{c:'#c4410c',g:'Essen & Trinken'}, trinken:{c:'#ff9340',g:'Essen & Trinken'},
   aufstehen:{c:'#58aaf8',g:'Körperpflege'}, zaehne:{c:'#2f6fe0',g:'Körperpflege'}, umziehen:{c:'#93c9fb',g:'Körperpflege'}, duschen:{c:'#1c4fb0',g:'Körperpflege'},
   lernvor:{c:'#bba6f3',g:'Lernen & Business'}, lernen:{c:'#7a47d9',g:'Lernen & Business'}, business:{c:'#b23fc4',g:'Lernen & Business'},
-  sport:{c:'#e03a3e',g:'Sport'},
+  sport:{c:'#e03a3e',g:'Sport'}, medi:{c:'#0f9d8a',g:'Gesundheit'},
   freizeit:{c:'#e8b90c',g:'Freizeit'}, einkauf:{c:'#f4de5c',g:'Freizeit'},
   tiere2:{c:'#a9d96c',g:'Tiere'}, kochen:{c:'#d97706',g:'Essen & Trinken'}, einkaufen:{c:'#c9a000',g:'Freizeit'}, termin:{c:'#0d9488',g:'Termine'}, sonst:{c:'#6b7a90',g:'Sonstiges'}
 };
@@ -427,6 +428,7 @@ var col=function(k){return (CAT[k]||CAT.sonst).c};
 /* Profil: wird in der echten App beim ersten Start eingegeben und nur auf dem Gerät gespeichert, nie im Code. */
 var PROFILE=/*P*/{name:'Dein Name',age:25,h:170,w:70,goal:65,route:'',cat:'Haustier',small:'Kleintiere'}/*P*/;
 var LERN=/*L*/{names:['Lernen: Fach 1','Lernen: Fach 2','Lernen: Fach 3'],days:{},exam:''}/*L*/;
+var MEDS=/*M*/[]/*M*/;
 var P=PROFILE, DOG='Hunderunde'+(P.route?' '+P.route:'');
 var ROUTINE=[
  {k:'aufstehen',n:'Aufstehen, Bett machen',d:5,i:1},
@@ -457,7 +459,8 @@ var ROUTINE=[
  {k:'katze',n:P.cat+' abends füttern',d:10,i:1},
  {k:'freizeit',n:'Fernsehen / Zeit für mich',d:60,i:0,m:.7}
 ];
-var TIC={aufstehen:'bed',katze:'paw',hund:'paw',tiere2:'fish',zaehne:'sparkle',umziehen:'shirt',duschen:'shower',lernvor:'book',lernen:'book',business:'case',sport:'dumb',fruehstueck:'food',mittag:'food',snack:'food',abend:'food',kochen:'pot',trinken:'drop',freizeit:'tv',einkauf:'list',einkaufen:'cart',termin:'cal',sonst:'dot'};
+MEDS.forEach(function(m,ix){var at=ROUTINE.findIndex(function(r){return r.sl==='f'});ROUTINE.splice(at+1+ix,0,{k:'medi',n:m.n,d:m.d,i:1})});
+var TIC={medi:'pill',aufstehen:'bed',katze:'paw',hund:'paw',tiere2:'fish',zaehne:'sparkle',umziehen:'shirt',duschen:'shower',lernvor:'book',lernen:'book',business:'case',sport:'dumb',fruehstueck:'food',mittag:'food',snack:'food',abend:'food',kochen:'pot',trinken:'drop',freizeit:'tv',einkauf:'list',einkaufen:'cart',termin:'cal',sonst:'dot'};
 var DRINK_T=[510,600,690,780,870,960,1050,1140,1230];
 var DAY0=420, DAYEND=1260, MAXDAY=13;
 var BASE=new Date(2026,11,2); /* Mittwoch, 2. Dezember 2026 (Demo-Datum) */
@@ -551,7 +554,7 @@ function calc(){var bmr=10*P.w+6.25*P.h-5*P.age-161,tdee=Math.round(bmr*1.4/10)*
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 
 /* ---------- Zustand ---------- */
-var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:12,counted:false,eaten:{shake:true},shop:{},notif:{warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:9*3600+25*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
+var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:12,counted:false,eaten:{shake:true},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:9*3600+25*60,view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
 function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,sl:r.sl||null,minF:r.m||.5}}
 function mkDay(i){var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]};d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});return d}
@@ -852,7 +855,7 @@ function viewIch(){
    [['hund','Die Hunderunde dauert bei dir im Schnitt 68 statt 75 Minuten.','Übernehmen'],['drink','Du trinkst am häufigsten, wenn die Erinnerung um 10:00 kommt.','Gut so'],['sport','Dead Bug fällt dir leicht. Nächste Woche wird er schwerer.','Okay']].map(function(x){return '<div class="row2"><div class="tt">'+x[1]+'</div><button class="btn sec mini" data-act="apply">'+x[2]+'</button></div>'}).join('')+'</div>';
   h+='<div class="card"><h3>Verbindungen</h3><div class="row2"><div class="tt"><b>Oura-Ring</b><span class="muted small">Schlaf, Schritte, Bereitschaft. Noch nicht verbunden.</span></div><button class="btn sec mini" data-act="connect">Verbinden</button></div><div class="row2"><div class="tt"><b>Apple Health</b><span class="muted small">Webseiten dürfen Health nicht direkt lesen. Mit einem Kurzbefehl schickt das iPhone Schritte und Gewicht täglich an die App.</span></div><button class="btn sec mini" data-act="connect">Einrichten</button></div><div class="info">Am einfachsten ist der Oura-Ring. Der Ring sendet seine Daten selbst ins Internet, und die App holt sie von dort ab.</div></div>';
   h+='<div class="card"><h3>Mitteilungen</h3>'+
-   [['warn','Vorwarnung','5 Minuten vor dem Ende einer Aufgabe'],['task','Aufgabe beginnt','Jede Aufgabe meldet sich zum Start'],['drink','Trinken','Alle 90 Minuten'],['eat','Essen & Rezept','Kochen und Mahlzeiten'],['train','Training','Zu Beginn des Sport-Blocks'],['shop','Einkauf','Wenn Einkaufen dran ist'],['evening','Abend','Morgen ansehen, Einkauf checken']].map(function(x){var on=S.notif[x[0]];return '<div class="row2"><div class="tt"><b>'+x[1]+'</b><span class="muted small">'+x[2]+'</span></div><span class="swt">'+(on?'An':'Aus')+'</span><button class="sw'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" data-act="notif" data-k="'+x[0]+'" aria-label="'+x[1]+'"><i></i></button></div>'}).join('')+
+   [['warn','Vorwarnung','5 Minuten vor dem Ende einer Aufgabe'],['task','Aufgabe beginnt','Jede Aufgabe meldet sich zum Start'],['drink','Trinken','Alle 90 Minuten'],['eat','Essen & Rezept','Kochen und Mahlzeiten'],['train','Training','Zu Beginn des Sport-Blocks'],['shop','Einkauf','Wenn Einkaufen dran ist'],['meds','Medikamente','Zur eingestellten Zeit, und noch einmal nach 10 Minuten, falls nicht abgehakt'],['meds','Medikamente','Zur eingestellten Zeit, und nach 10 Minuten noch einmal, falls nicht abgehakt'],['evening','Abend','Morgen ansehen, Einkauf checken']].filter(function(x){return x[0]!=='meds'||MEDS.length}).map(function(x){var on=S.notif[x[0]];return '<div class="row2"><div class="tt"><b>'+x[1]+'</b><span class="muted small">'+x[2]+'</span></div><span class="swt">'+(on?'An':'Aus')+'</span><button class="sw'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" data-act="notif" data-k="'+x[0]+'" aria-label="'+x[1]+'"><i></i></button></div>'}).join('')+
    '<div class="info">Die Mitteilungen kommen auch bei geschlossener App. Sie kosten nichts. Dafür braucht es iOS 16.4 oder neuer, die App auf dem Homebildschirm und einen kostenlosen Dienst im Internet, der sie zur richtigen Zeit losschickt. Das richten wir beim Bau gemeinsam ein.</div></div>';
   h+='<div class="card"><h3>Sanft zu mir</h3><p class="muted small" style="margin:0">Nichts ist Pflicht. Verpasstes rutscht ohne Meckern auf später, ein Gnadentag pro Woche hält die Streak, und keine Mitteilung schimpft. An schlechten Tagen reichen die wichtigen Dinge, den Rest schiebst du mit einem Tipp weg.</p></div>';
   h+='<button class="btn line" data-act="tab" data-v="routine">'+ic('right')+'Meine Routine bearbeiten</button>';
