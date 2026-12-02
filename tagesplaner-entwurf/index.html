@@ -517,13 +517,15 @@ var WEEK=[
  ['Di','Ausdauer & Beine','Laufband: zügig gehen, dann im Wechsel traben. Kniebeugen am Stuhl'],
  ['Mi','Core & Gleichgewicht','Core-Übungen und Balancierbrett (das ist das heutige Training)'],
  ['Do','Oberkörper-Basis','Schräge Liegestütze, Hang an der Stange, Rudern an der tiefen Stange'],
- ['Fr','Boxen: Grundlagen','Stellung, Fußarbeit, Jab und Cross am Boxsack, locker und kurz'],
+ ['Fr','Torfrau: Reaktion & Fangen','Ausgangsstellung, Seitschritte, Ball fangen (Wand oder Kissen), tief abtauchen auf der Matte'],
  ['Sa','Fahrrad & Beine','Indoor-Fahrrad locker mit kurzen Intervallen, Rudermaschine ruhig'],
  ['So','Aktive Erholung','Locker dehnen, Balance, Beweglichkeit (15 bis 20 Min.)']
 ];
 var LADDERS=[
  ['Core (Bauch & Rücken)',['Dead Bug, Vierfüßler','Seitstütz, Stütz auf Knien','Unterarmstütz voll','Bauchroller auf Knien']],
  ['Koordination',['Brett: beidbeinig','Brett: einbeinig','Brett + Armbewegung','Brett + Ball']],
+ ['Torfrau: Beweglichkeit & Sprung',['Seitschritte in Grundstellung','Kniebeuge + Sprung','Ausfallschritt seitlich','Hechten auf der Matte']],
+ ['Torfrau: Reaktion & Hände',['Ball an die Wand, fangen','Aus Grundstellung fangen','Ball fangen + abrollen','Zwei Bälle, Reaktion']],
  ['Fußball-Fitness',['Gehen, kurz traben','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']],
  ['Liegestütze & Klimmzug',['Schräg, Hände hoch','Hang + Rudern','Auf den Knien','Langsam ablassen']],
  ['Boxen',['Stellung + Jab','Jab + Cross','+ Haken','Kombis mit Tempo']]
@@ -750,7 +752,7 @@ function viewPlan(){
 function streakCard(){
   var done=S.counted,n=S.streak,dots='';
   for(var i=6;i>=0;i--)dots+='<i class="'+((i>0||done)?'on':'')+(i===0?' td':'')+'"></i>';
-  return '<div class="card streak"><div class="fl">'+ic('flame')+'</div><div class="tx"><b class="num">'+n+' '+(n===1?'Tag':'Tage')+' in Folge</b><span class="muted small">'+(done?'Heute zählt schon. Stark!':'Hake heute etwas ab, dann zählt der Tag.')+'</span><div class="sdots">'+dots+'</div></div></div>';
+  return '<div class="card streak"><div class="fl">'+ic('flame')+'</div><div class="tx"><b class="num">'+n+' '+(n===1?'Tag':'Tage')+' in Folge</b><span class="muted small">'+(done?'Heute zählt schon. Stark!':'Hake heute etwas ab, dann zählt der Tag.')+' <b>Gnadentag:</b> 1 pro Woche frei, die Streak bleibt.'+'</span><div class="sdots">'+dots+'</div></div></div>';
 }
 function streakGrid(){
   var base=S.streak-(S.counted?1:0),filled={},k;
