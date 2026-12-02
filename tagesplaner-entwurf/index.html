@@ -311,6 +311,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cap .ci .ic{width:18px;height:18px}
 .hr span{font-size:12px}
 .drop{left:70px}
+/* Wochenpunkte, angepinnte Knöpfe, Abhak-Kreis */
+.wstrip button{min-height:80px}
+.wstrip .dots{display:flex;gap:2px;height:6px;justify-content:center}
+.wstrip .dots i{width:6px;height:6px;border-radius:50%}
+.pins{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;margin-bottom:4px}
+.pin{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:700;min-width:76px;padding:0}
+.pc{width:62px;height:62px;border-radius:50%;background:color-mix(in srgb,var(--c) 28%,var(--surface));border:2.5px solid var(--cb);color:var(--cb);display:grid;place-items:center}
+.pc .ic{width:28px;height:28px}
+.tick{--cb:color-mix(in srgb,var(--c) 78%,var(--fg));position:absolute;right:10px;width:34px;height:34px;border-radius:50%;border:3px solid var(--cb);background:var(--surface);display:grid;place-items:center;padding:0;z-index:4;color:var(--surface)}
+.tick.on{background:var(--cb)}
+.tick:disabled{opacity:.5}
+.tick .ic{width:18px;height:18px;stroke-width:3.5}
+.blk .nm{padding-right:40px}
 /* Streak-Kalender und Gewohnheiten */
 .cgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
 .cw{font-size:12px;font-weight:800;color:var(--muted)}
@@ -700,15 +713,17 @@ function viewPlan(){
   PLAN_MAP=[];
   L.segs.forEach(function(sg){
     var ht;
-    if(sg.t){var lines=sg.t.n.length>24?2:1;var fl=(sg.t===cur||sg.t===nextT)?24:0;var minH=(lines===2?100:78)+fl;ht=Math.max(minH,(sg.e-sg.s)*1.4+fl)}
+    if(sg.t){var lines=sg.t.n.length>19?2:1;var fl=(sg.t===cur||sg.t===nextT)?24:0;var minH=(lines===2?100:78)+fl;ht=Math.max(minH,(sg.e-sg.s)*1.4+fl)}
     else ht=Math.max(40,Math.min(90,(sg.e-sg.s)*.9));
     PLAN_MAP.push({t0:sg.s,t1:sg.e,y0:y,y1:y+ht});
     rows.push({sg:sg,y:y,h:ht});y+=ht;
   });
   var total=y;
   var mon=i-((dateOf(i).getDay()+6)%7),strip='';
-  for(var q=0;q<7;q++){var ix=mon+q,dt=dateOf(ix),dis=ix<0||ix>MAXDAY;strip+='<button '+(dis?'disabled ':'')+'class="'+(ix===i?'sel ':'')+(ix===0?'tdy':'')+'" data-act="planto" data-d="'+ix+'" aria-label="'+dLabel(ix)+'">'+['So','Mo','Di','Mi','Do','Fr','Sa'][dt.getDay()]+'<b>'+dt.getDate()+'</b></button>'}
+  for(var q=0;q<7;q++){var ix=mon+q,dt=dateOf(ix),dis=ix<0||ix>MAXDAY;var gd=dis?null:getDay(ix),seen={},dts='';if(gd)gd.tasks.forEach(function(t){var g=(CAT[t.k]||CAT.sonst).g;if(!seen[g]&&dts.length<6*60){seen[g]=1;dts+='<i style="background:'+col(t.k)+'"></i>'}});strip+='<button '+(dis?'disabled ':'')+'class="'+(ix===i?'sel ':'')+(ix===0?'tdy':'')+'" data-act="planto" data-d="'+ix+'" aria-label="'+dLabel(ix)+'">'+['So','Mo','Di','Mi','Do','Fr','Sa'][dt.getDay()]+'<b>'+dt.getDate()+'</b><span class="dots">'+dts+'</span></button>'}
   h+='<div class="wkh"><div class="mo">'+dateOf(i).toLocaleDateString('de-DE',{month:'long',year:'numeric'})+'</div><div class="nv"><button class="sq sm" data-act="planweek" data-d="-1" '+(i<7?'disabled':'')+' aria-label="Vorige Woche">'+ic('left')+'</button><button class="sq sm" data-act="planweek" data-d="1" '+(i+7>MAXDAY?'disabled':'')+' aria-label="Nächste Woche">'+ic('right')+'</button></div></div><div class="wstrip">'+strip+'</div><div class="dayttl">'+dName(i)+' · '+dLabel(i,true)+'</div>';
+  var dn=drinkInfo(d),pin=function(c,icn,label,act,extra){return '<button class="pin" data-act="'+act+'" '+(extra||'')+' style="--c:'+col(c)+';--cb:color-mix(in srgb,'+col(c)+' 75%,var(--fg))"><span class="pc">'+ic(icn)+'</span>'+label+'</button>'};
+  h+='<div class="pins">'+pin('trinken','drop','Trinken '+dn.done+'/'+dn.total,'drink','data-i="-1"')+pin('kochen','food','Essen','tab','data-v="essen"')+pin('sport','dumb','Training','tab','data-v="training"')+(d.tasks.some(function(t){return t.k==='einkaufen'})?pin('einkaufen','cart','Einkaufen','tab','data-v="essen"'):'')+'</div>';
   h+='<div class="legend" style="--dc:'+col('trinken')+';--dcb:color-mix(in srgb,'+col('trinken')+' 75%,var(--fg))"><span class="chip imp">'+ic('star')+'Wichtig</span><span class="chip flex">'+ic('flex')+'flexibel</span><span style="display:inline-flex;align-items:center;gap:6px"><span class="dr">'+ic('drop')+'</span>Trinken</span></div>';
   h+='<div class="tl" style="height:'+(total+8)+'px"><div class="rail"></div>';
   for(var hr=7;hr<=21;hr++){var yy=Y(hr*60);if(hr*60>L.end&&hr!==21)break;h+='<div class="hr" style="top:'+yy+'px"><span>'+hr+':00</span></div>'}
@@ -718,6 +733,10 @@ function viewPlan(){
     var t=sg.t,dur=Math.round(sg.e-sg.s),isCur=t===cur,isNext=t===nextT;
     h+='<div class="cap '+(t.imp?'imp':'flex')+(t.done?' done':'')+(isCur?' cur':'')+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px"><span class="ci">'+ic(t.done?'check':(TIC[t.k]||'dot'))+'</span></div>';
     h+='<button class="blk '+frame(t)+(t.done?' done':'')+(isCur?' cur':'')+'" data-act="edit" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(isCur?'<span class="flagtag">JETZT</span>':isNext?'<span class="flagtag nx">ALS NÄCHSTES</span>':'')+'<div class="nm">'+(t.done?ic('check'):'')+'<span style="min-width:0">'+esc(t.n)+'</span></div><div class="meta"><span class="tm">'+fm(sg.s)+'–'+fm(sg.e)+' · '+dur+' Min.'+(t.dur<t.base&&!t.done?' (gekürzt)':'')+'</span>'+chip(t)+'</div></button>';
+  });
+  rows.forEach(function(r){
+    if(!r.sg.t)return;var t=r.sg.t;
+    h+='<button class="tick'+(t.done?' on':'')+'" data-act="tick" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+13)+'px" aria-label="'+(t.done?'Erledigt':'Als erledigt abhaken')+': '+esc(t.n)+'" '+(t.done&&!t.ahead?'disabled':'')+'>'+(t.done?ic('check'):'')+'</button>';
   });
   d.drinks.forEach(function(x,ix){
     h+='<button class="drop'+(x.done?' on':'')+'" data-act="drink" data-i="'+ix+'" style="top:'+Y(x.t)+'px;--dc:'+col('trinken')+';--dcb:color-mix(in srgb,'+col('trinken')+' 75%,var(--fg))" aria-label="Trinken um '+fm(x.t)+'">'+ic(x.done?'check':'drop')+'</button>';
@@ -752,6 +771,16 @@ function heat(seed,pr){
 function heatmaps(){
   var rows=[['Trinken','trinken',12.9,.72],['Training','sport',78.2,.5],['Essensplan','kochen',4.1,.58]];
   return '<div class="card"><h3>Deine Gewohnheiten</h3><p class="muted small" style="margin:0">12 Wochen, jedes Kästchen ist ein Tag. Je dunkler, desto besser. (Beispieldaten)</p>'+rows.map(function(r){return '<div class="lbl" style="margin-top:12px">'+r[0]+'</div><div style="--c:'+col(r[1])+'">'+heat(r[2],r[3])+'</div>'}).join('')+'</div>';
+}
+function tickTask(id){
+  var d=getDay(S.planDay),t=d.tasks.find(function(x){return x.id==id});if(!t)return;
+  if(t.done){if(t.ahead){t.done=false;t.ahead=false;fit(d);renderView();toast('Wieder offen: '+t.n)}return}
+  layout(d);
+  if(S.planDay===0&&curTask(d)===t){doneCurrent();return}
+  t.s=t.e=Math.round(t.s);t.done=true;t.ahead=true;d.custom=true;
+  var bs=S.planDay===0&&bumpStreak();
+  fit(d);if(S.planDay===0)advance();renderView();
+  toast('Schon erledigt: '+t.n+'. Die Zeit wird frei.'+(bs?' Streak: '+S.streak+' Tage!':''));
 }
 function bumpStreak(){if(S.counted)return false;S.counted=true;S.streak++;return true}
 function recipeMini(rid){var r=RECIPES[rid];return '<div class="trainmini"><b>Rezept: '+esc(r.n)+'</b><span>'+r.t+' Min. · ca. '+r.kcal+' kcal · '+r.p+' g Eiweiß</span><br><button class="btn sec mini" style="margin-top:10px" data-act="recipe" data-r="'+rid+'">Rezept ansehen</button></div>'}
@@ -1133,6 +1162,7 @@ document.addEventListener('click',function(ev){
       S.proposal=null;closeAll();renderView();break;
     case 'prop-no':
       if(S.proposal)S.declined[S.proposal.id]=true;S.proposal=null;closeAll();toast('Okay, es wird nichts verschoben.');break;
+    case 'tick':tickTask(el.dataset.id);break;
     case 'recipe':openRecipe(el.dataset.r);break;
     case 'eat':S.eaten[el.dataset.r]=!S.eaten[el.dataset.r];renderView();break;
     case 'shopchk':S.shop[el.dataset.i]=!S.shop[el.dataset.i];renderView();break;
