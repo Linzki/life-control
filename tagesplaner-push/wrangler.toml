@@ -1,0 +1,10 @@
+name = "tagesplaner-push"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "HIER_DIE_KV_ID_EINTRAGEN"

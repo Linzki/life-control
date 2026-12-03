@@ -420,6 +420,11 @@ body{background:radial-gradient(900px 460px at 100% -6%,rgba(115,87,255,.17),tra
 .agenda{margin-top:10px}
 .ag{min-height:34px}
 .ag .nm{font-size:16px;padding-bottom:8px}
+.blk{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.blk.dragging{z-index:12;transition:none;box-shadow:0 14px 34px rgba(60,50,160,.38),0 0 0 3px var(--acc2);transform-origin:center}
+#dragtip{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;background:linear-gradient(135deg,var(--acc2),var(--acc1));color:#fff;font-family:var(--mono);font-weight:800;font-size:22px;padding:8px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(115,87,255,.5)}
+.pinic{margin-left:auto;display:inline-flex;align-items:center;opacity:.8;flex:none}.pinic .ic{width:16px;height:16px}
+.info.warn{background:#fff3d6;border:1.5px solid #e8b90c}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -456,6 +461,7 @@ body{background:radial-gradient(900px 460px at 100% -6%,rgba(115,87,255,.17),tra
     <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 10h16v6a4 4 0 01-4 4H8a4 4 0 01-4-4zM2 10h2M20 10h2M9 6c0-1.500 1.500-1.500 1.500-3M14 6c0-1.500 1.500-1.500 1.500-3"/></symbol>
     <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 21h8M9 3l3 3 3-3"/></symbol>
     <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h3l2 11h10l2-8H7M9 20h.01M17 20h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 16v6M8 3h8l-1.5 6.5L18 13H6l3.5-3.5z"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
     <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></symbol>
@@ -515,8 +521,9 @@ var PROFILE=/*P*/{name:'Dein Name',age:25,h:170,w:70,goal:65,route:'',cat:'Haust
 var LERN=/*L*/{names:['Lernen: Fach 1','Lernen: Fach 2','Lernen: Fach 3'],days:{},exam:'',examText:''}/*L*/;
 var EVENTS=/*E*/[]/*E*/;
 var MEDS=/*M*/[]/*M*/;
+var PUSHP={url:''};
 var HAS_PROFILE=false;
-try{var _o=JSON.parse(localStorage.getItem('tp-profile')||'null');if(_o){HAS_PROFILE=true;if(_o.PROFILE)PROFILE=_o.PROFILE;if(_o.LERN)LERN=_o.LERN;if(_o.MEDS)MEDS=_o.MEDS;if(_o.EVENTS)EVENTS=_o.EVENTS}}catch(e){}
+try{var _o=JSON.parse(localStorage.getItem('tp-profile')||'null');if(_o){HAS_PROFILE=true;if(_o.PROFILE)PROFILE=_o.PROFILE;if(_o.LERN)LERN=_o.LERN;if(_o.MEDS)MEDS=_o.MEDS;if(_o.EVENTS)EVENTS=_o.EVENTS;if(_o.PUSH)PUSHP=_o.PUSH}}catch(e){}
 var P=PROFILE, DOG='Hunderunde'+(P.route?' '+P.route:'');
 var ROUTINE=[
  {k:'aufstehen',n:'Aufstehen, Bett machen',d:5,i:1},
@@ -530,19 +537,19 @@ var ROUTINE=[
  {k:'sport',n:'Sport',d:30,i:1},
  {k:'pause',n:'Pause nach dem Sport, trinken',d:10,i:0,m:.5},
  {k:'duschen',n:'Duschen, umziehen',d:15,i:1},
+ {k:'business',n:'Business aufbauen',d:60,i:0},
+ {k:'pause',n:'Pause, Klopause, kurz bewegen',d:10,i:0,m:.5},
+ {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
+ {k:'mittag',n:'Mittagessen',d:30,i:1,fixed:720},
+ {k:'pause',n:'Pause nach dem Essen',d:15,i:0,m:.5},
  {k:'lernvor',n:'Lernen vorbereiten',d:10,i:1},
  {k:'lernen',n:LERN.names[0],d:50,i:1},
  {k:'hund',n:'Mittagsrunde mit dem Hund (kurz)',d:15,i:1},
  {k:'lernen',n:LERN.names[1],d:35,i:1},
  {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
- {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
- {k:'mittag',n:'Mittagessen',d:30,i:1},
- {k:'pause',n:'Pause nach dem Essen',d:15,i:0,m:.5},
  {k:'lernen',n:LERN.names[2],d:25,i:0},
  {k:'snack',n:'Snack',d:15,i:0,rid:'skyr',sl:'s'},
  {k:'kochen',n:'Meal Prep kochen (Essen für 3 Tage)',d:90,i:0,wd:[0]},
- {k:'business',n:'Business aufbauen',d:60,i:0},
- {k:'pause',n:'Pause, Klopause, kurz bewegen',d:10,i:0,m:.5},
  {k:'einkaufen',n:'Einkaufen gehen (mit Liste)',d:60,i:1,wd:[3,6]},
  {k:'einkauf',n:'Einkauf für morgen checken',d:10,i:0,wd:[0,1,2,4,5]},
  {k:'freizeit',n:'Freie Zeit: ich entscheide heute',d:30,i:0,m:.6},
@@ -710,7 +717,7 @@ var RECIPES={
  blech:{n:'Ofen-Blech: Hähnchen, Gemüse, Kartoffeln',t:40,kcal:480,p:42,dev:'Ofen',sl:'a',prep:1,ing:['150 g Hähnchenschenkel ohne Haut oder Brust','250 g Kartoffeln','250 g Gemüse (Zucchini, Karotten, Zwiebel)','1 TL Öl','Rosmarin, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Alles auf ein Blech legen, mit Öl und Gewürzen mischen.','30 Minuten backen, einmal wenden.','Für Meal Prep Blech mit 3 Portionen machen.']},
  bimbygemuese:{n:'Bimby-Gemüsesuppe mit Hähnchen',t:30,kcal:340,p:36,dev:'Bimby',sl:'a',prep:1,ing:['120 g Hähnchenbrust in Würfeln','300 g Gemüse (Karotten, Lauch, Sellerie)','1 Kartoffel','500 ml Brühe'],st:['Gemüse im Bimby 5 Sekunden zerkleinern.','Brühe und Kartoffel dazu, 15 Minuten bei 100 Grad auf Stufe 1.','Hähnchen in den Gareinsatz, 12 Minuten mitgaren.','Alles zusammen essen.']}
 };
-var SLOTS=[['f','Frühstück','7:35','fruehstueck'],['m','Mittagessen','13:10','kochen'],['s','Snack','15:05','snack'],['a','Abendessen','18:20','kochen']];
+var SLOTS=[['f','Frühstück','7:35','fruehstueck'],['m','Mittagessen','12:00','kochen'],['s','Snack','15:05','snack'],['a','Abendessen','18:20','kochen']];
 var DEVS=['Alle','Bimby','Airfryer','Ofen','Pfanne','Ohne Kochen'];
 function meals(){return SLOTS.map(function(x){return {r:S.meal[x[0]],sl:x[0],l:x[1],tm:x[2],k:x[3]}})}
 var SHOP=[['Frisch',[['hae','Hähnchenbrust, 600 g'],['lac','Lachsfilet, 2 Stück'],['eie','Eier, 6 Stück'],['sky','Skyr natur, 4 Becher'],['mil','Milch 1,5 %, 1 Liter'],['gem','Gemüse: Paprika, Zucchini, Brokkoli, 1 kg'],['kar','Kartoffeln, 1,5 kg'],['qua','Magerquark, 500 g'],['hue','Hüttenkäse, 1 Becher'],['put','Putenbrust oder Hähnchen, 500 g'],['lin','Rote Linsen und Kichererbsen (Dose)'],['bee','Beeren tiefgekühlt, 1 Packung'],['bro','Vollkornbrot, 1 Laib']]],['Zu Hause prüfen',[['rei','Reis'],['pro','Proteinpulver Vanille'],['haf','Haferflocken'],['oel','Öl'],['kaf','Kaffee']]]];
@@ -719,9 +726,23 @@ function calc(){var bmr=10*P.w+6.25*P.h-5*P.age-161,tdee=Math.round(bmr*1.4/10)*
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 
 /* ---------- Zustand ---------- */
-var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:0,counted:false,last:'',graceWeek:'',hist:{},eatenDay:'',pend:{},eaten:{},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:realNow(),view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
+var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:0,counted:false,last:'',graceWeek:'',hist:{},eatenDay:'',pend:{},fix:{},eaten:{},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:realNow(),view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
 function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,sl:r.sl||null,minF:r.m||.5}}
+/* Feste Uhrzeit "jeden Tag": gilt für die Routine-Aufgabe an allen Tagen. Gemerkt in S.fix (bleibt auch bei neuen Versionen). */
+function tkeyOf(r){return r.k+'|'+r.n}
+function fixOf(r){var k=tkeyOf(r);if(S.fix[k]===false)return null;if(S.fix[k]!=null)return S.fix[k];return r.fixed!=null?r.fixed:null}
+function tplFixOfKey(key){var r=S.tpl.find(function(x){return tkeyOf(x)===key});return r?fixOf(r):null}
+function backfillKeys(){Object.keys(S.days).forEach(function(k){S.days[k].tasks.forEach(function(t){if(t.tkey)return;var r=S.tpl.find(function(x){return x.k===t.k&&x.n===t.n});if(r)t.tkey=tkeyOf(r)})})}
+function applyFix(key,min,exceptId){
+  Object.keys(S.days).forEach(function(k){
+    var d=S.days[k],hit=d.tasks.filter(function(t){return t.tkey===key&&!t.done&&t.id!=exceptId});
+    if(!hit.length)return;
+    hit.forEach(function(t){t.fixed=min});
+    if(min!=null)hit.forEach(function(t){placeFixed(d,t)});
+    d.custom=true;fit(d);
+  });
+}
 function insertEv(d,e,i){
   var nt=mkTask({k:e.k||'sonst',n:e.n,d:e.d,i:e.i==null?1:e.i});
   layout(d);
@@ -735,7 +756,7 @@ function insertEv(d,e,i){
 }
 function mkDay(i){
   var iso=isoOf(dateOf(i));
-  var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[],evs:[]};
+  var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(function(r){var t=mkTask(r);t.tkey=tkeyOf(r);t.fixed=fixOf(r);return t}),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[],evs:[]};
   var evs=EVENTS.filter(function(e){return e.date===iso});
   evs.filter(function(e){return e.at!=null}).forEach(function(e){d.tasks.push(mkTask({k:e.k||'termin',n:e.n,d:e.d,i:1,fixed:e.at}));d.evs.push(e.n)});
   d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});
@@ -778,9 +799,9 @@ function fit(d){
   var L=layout(d),over=L.end-DAYEND;
   d.shrunk=[];
   if(S.proposal&&S.proposal.day===d.i)S.proposal=null;
-  if(over<=0)return;
-  var sh=d.tasks.filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null});
   var minOf=function(t){return Math.max(5,Math.round(t.base*(t.minF||.5)))};
+  if(over<=0){holdFixed(d,cur,minOf);return}
+  var sh=d.tasks.filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null});
   var total=sh.reduce(function(a,t){return a+t.base-minOf(t)},0);
   if(over<=total){
     var left=over;
@@ -791,6 +812,15 @@ function fit(d){
     var c=sh.filter(function(t){return !S.declined[t.id]}).sort(function(a,b){return b.base-a.base})[0];
     if(c)S.proposal={day:d.i,id:c.id};
   }
+  holdFixed(d,cur,minOf);
+}
+/* Feste Uhrzeiten (Mittagessen 12:00, Termine) halten: flexible Aufgaben davor werden dafür kürzer. */
+function holdFixed(d,cur,minOf){
+  d.tasks.forEach(function(f,fi){
+    if(f.done||f.fixed==null)return;
+    layout(d);var late=Math.round(f.s-f.fixed);if(late<=0)return;
+    d.tasks.slice(0,fi).filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null}).reverse().forEach(function(t){if(late<=0)return;var c=Math.min(late,t.dur-minOf(t));if(c>0){t.dur-=c;late-=c}});
+  });
   layout(d);
   d.shrunk=d.tasks.filter(function(t){return !t.done&&t.dur<t.base});
 }
@@ -855,6 +885,7 @@ function setHeader(){
 }
 function renderView(){
   try{save()}catch(e){}
+  try{schedulePush()}catch(e){}
   var v=S.view,h='';
   if(v==='jetzt')h=viewJetzt();else if(v==='plan')h=viewPlan();else if(v==='training')h=viewTraining();else if(v==='kalender')h=viewKalender();else if(v==='essen')h=viewEssen();else if(v==='ich')h=viewIch();else h=viewRoutine();
   $('#view').innerHTML=h;
@@ -873,7 +904,7 @@ function drinkInfo(d){
 function thread(d,cur){
   layout(d);
   var done=d.tasks.filter(function(t){return t.done}),open=d.tasks.filter(function(t){return !t.done&&t!==cur});
-  var row=function(t,cls){return '<div class="tr '+cls+'" style="--c:'+col(t.k)+'"><span class="tm">'+fm(t.s)+'</span><span class="dt"></span><span class="nm">'+esc(t.n)+'<small>'+(t.e-t.s)+' Min.'+(t.imp?' · wichtig':'')+'</small></span></div>'};
+  var row=function(t,cls){return '<div class="tr '+cls+'" style="--c:'+col(t.k)+'"><span class="tm">'+fm(t.s)+'</span><span class="dt"></span><span class="nm">'+esc(t.n)+'<small>'+(t.e-t.s)+' Min.'+(t.imp?' · wichtig':'')+(t.tkey&&tplFixOfKey(t.tkey)!=null?' · fest':'')+'</small></span></div>'};
   var h='<div class="card thr"><div class="lbl">Der Tag der Reihe nach</div>';
   if(done.length)h+='<details class="thdone"><summary>Schon erledigt · '+done.length+'</summary>'+done.map(function(t){return row(t,'dn')}).join('')+'</details>';
   if(cur)h+=row(cur,'now');
@@ -894,8 +925,9 @@ function viewJetzt(){
       (t.k==='lernen'&&nx?'<p class="after">'+(nx.k==='hund'?'Dann kommt die Pause: ':'Danach: ')+esc(nx.n)+'<span>um '+fm(nx.s)+' Uhr · '+(nx.e-nx.s)+' Min.</span></p>':'')+
       (t.rid?recipeMini(t.rid):'')+lernCard(t)+
       (t.k==='freizeit'?'<div class="trainmini"><b>Worauf hast du jetzt Lust?</b><span>Du entscheidest. Tippe, was du machst:</span><div class="tags" style="margin-top:8px">'+['Fernsehen','Serie schauen','Spazieren','Freunde schreiben','Lesen','Zocken','Nichts tun'].map(function(x){return '<button class="tag2" data-act="idea" data-t="'+x+'">'+x+'</button>'}).join('')+'</div></div>':'')+
+      (t.k==='duschen'?'<button class="btn sec" style="margin-bottom:12px" data-act="hair" data-i="0" data-id="'+t.id+'">'+ic('shower')+(t.hair?'Haare waschen wieder raus (−30 Min.)':'Haare waschen (+30 Min.)')+'</button>':'')+
       (t.k==='sport'?'<div class="trainmini"><b>Heute: '+esc(TRAIN.title)+'</b><span>'+STEPS.length+' Übungen · ca. '+Math.round(STEP_TOTAL/60)+' Min.</span></div><button class="btn" style="margin-bottom:12px" data-act="trainview">'+ic('play')+'Training ansehen und starten</button>':'')+
-      '<div class="fdone"><button class="bigchk" data-act="fertig" aria-label="Fertig">'+ic('check')+'</button><span>Fertig</span></div><button class="btn sec" style="margin-top:14px" data-act="pausesheet">'+ic('pause')+'Pause einlegen</button></section>';
+      '<div class="fdone"><button class="bigchk" data-act="fertig" aria-label="Fertig">'+ic('check')+'</button><span>Fertig</span></div><div style="display:flex;gap:10px;margin-top:14px"><button class="btn sec" data-act="pausesheet">'+ic('pause')+'Pause</button><button class="btn sec" data-act="later" data-i="0" data-id="'+t.id+'">'+ic('right')+'Später machen</button></div></section>';
     var Lp=layout(d),pf=DAYEND-Lp.end;
     h+='<div class="card fin2">'+ic('now')+'<div><b>Alles fertig um '+fm(Lp.end)+' Uhr</b><br><span class="muted small">'+(pf>0?'Dann bleiben '+pf+' Min. Puffer bis 21:00.':'Das Tagesende 21:00 ist erreicht.')+'</span></div></div>';
   }else if(c.state==='gap'){
@@ -973,8 +1005,9 @@ function viewPlan(){
   for(var q=0;q<7;q++){var ix=mon+q,dt=dateOf(ix),dis=ix<0||ix>MAXDAY;var gd=dis?null:getDay(ix),seen={},dts='';if(gd)gd.tasks.forEach(function(t){var g=(CAT[t.k]||CAT.sonst).g;if(!seen[g]&&dts.length<6*60){seen[g]=1;dts+='<i style="background:'+col(t.k)+'"></i>'}});strip+='<button '+(dis?'disabled ':'')+'class="'+(ix===i?'sel ':'')+(ix===0?'tdy':'')+'" data-act="planto" data-d="'+ix+'" aria-label="'+dLabel(ix)+'">'+['So','Mo','Di','Mi','Do','Fr','Sa'][dt.getDay()]+'<b>'+dt.getDate()+'</b><span class="dots">'+dts+'</span></button>'}
   h+='<div class="wkh"><div class="mo">'+dateOf(i).toLocaleDateString('de-DE',{month:'long',year:'numeric'})+'</div><div class="nv"><button class="sq sm" data-act="planweek" data-d="-1" '+(i<7?'disabled':'')+' aria-label="Vorige Woche">'+ic('left')+'</button><button class="sq sm" data-act="planweek" data-d="1" '+(i+7>MAXDAY?'disabled':'')+' aria-label="Nächste Woche">'+ic('right')+'</button></div></div><div class="wstrip">'+strip+'</div><div class="dayttl">'+dName(i)+' · '+dLabel(i,true)+'</div>';
   var dn=drinkInfo(d),pin=function(c,icn,label,act,extra){return '<button class="pin" data-act="'+act+'" '+(extra||'')+' style="--c:'+col(c)+';--cb:color-mix(in srgb,'+col(c)+' 75%,var(--fg))"><span class="pc">'+ic(icn)+'</span>'+label+'</button>'};
-  h+='<div class="pins">'+pin('trinken','drop','Trinken '+dn.done+'/'+dn.total,'drink','data-i="-1"')+pin('kochen','food','Essen','tab','data-v="essen"')+pin('sport','dumb','Training','tab','data-v="training"')+pin('pause','pause','Pause','pausesheet','')+(d.tasks.some(function(t){return t.k==='einkaufen'})?pin('einkaufen','cart','Einkaufen','tab','data-v="essen"'):'')+'</div>';
+  h+='<div class="pins">'+pin('trinken','drop','Trinken '+dn.done+'/'+dn.total,'drink','data-i="-1"')+pin('kochen','food','Essen','tab','data-v="essen"')+pin('sport','dumb','Training','tab','data-v="training"')+pin('pause','pause','Pause','pausesheet','')+(d.tasks.some(function(t){return t.k==='duschen'&&!t.done})?pin('duschen','shower','Haare waschen','hairpin','')+'':'')+(d.tasks.some(function(t){return t.k==='einkaufen'})?pin('einkaufen','cart','Einkaufen','tab','data-v="essen"'):'')+'</div>';
   h+='<div class="legend" style="--dc:'+col('trinken')+';--dcb:color-mix(in srgb,'+col('trinken')+' 75%,var(--fg))"><span class="chip imp">'+ic('star')+'Wichtig</span><span class="chip flex">'+ic('flex')+'flexibel</span><span style="display:inline-flex;align-items:center;gap:6px"><span class="dr">'+ic('drop')+'</span>Trinken</span></div>';
+  h+='<p class="muted small" style="margin:4px 2px 12px">Tipp: Eine Aufgabe gedrückt halten und nach unten oder oben ziehen. So legst du fest, wann du sie machst.</p>';
   h+='<div class="tl" style="height:'+(total+8)+'px"><div class="rail"></div>';
   for(var hr=7;hr<=21;hr++){var yy=Y(hr*60);if(hr*60>L.end&&hr!==21)break;h+='<div class="hr" style="top:'+yy+'px"><span>'+hr+':00</span></div>'}
   rows.forEach(function(r){
@@ -982,7 +1015,7 @@ function viewPlan(){
     if(sg.gap){h+='<div class="gap" style="top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(sg.last?'Puffer bis 21:00':'Frei')+' · '+Math.round(sg.e-sg.s)+' Min.</div>';return}
     var t=sg.t,dur=Math.round(sg.e-sg.s),isCur=t===cur,isNext=t===nextT;
     h+='<div class="cap '+(t.imp?'imp':'flex')+(t.done?' done':'')+(isCur?' cur':'')+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px"><span class="ci">'+ic(t.done?'check':(TIC[t.k]||'dot'))+'</span></div>';
-    h+='<button class="blk '+frame(t)+(t.done?' done':'')+(isCur?' cur':'')+'" data-act="edit" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(isCur?'<span class="flagtag">JETZT</span>':isNext?'<span class="flagtag nx">ALS NÄCHSTES</span>':'')+'<div class="nm">'+(t.done?ic('check'):'')+'<span style="min-width:0">'+esc(t.n)+'</span></div><div class="meta"><span class="tm">'+fm(sg.s)+'–'+fm(sg.e)+' · '+dur+' Min.'+(t.dur<t.base&&!t.done?' (gekürzt)':'')+'</span>'+chip(t)+'</div></button>';
+    h+='<button class="blk '+frame(t)+(t.done?' done':'')+(isCur?' cur':'')+'" data-act="edit" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(isCur?'<span class="flagtag">JETZT</span>':isNext?'<span class="flagtag nx">ALS NÄCHSTES</span>':'')+'<div class="nm">'+(t.done?ic('check'):'')+'<span style="min-width:0">'+esc(t.n)+'</span>'+(t.tkey&&tplFixOfKey(t.tkey)!=null?'<span class="pinic" title="Jeden Tag zu dieser Uhrzeit">'+ic('pin')+'</span>':'')+'</div><div class="meta"><span class="tm">'+fm(sg.s)+'–'+fm(sg.e)+' · '+dur+' Min.'+(t.dur<t.base&&!t.done?' (gekürzt)':'')+'</span>'+chip(t)+'</div></button>';
   });
   rows.forEach(function(r){
     if(!r.sg.t)return;var t=r.sg.t;
@@ -1095,6 +1128,7 @@ function viewIch(){
   h+='<div class="card"><h3>Hallo '+esc(P.name)+'</h3><p class="muted small" style="margin:0 0 8px">'+P.age+' Jahre · '+P.h+' cm · '+P.w+' kg · Ziel '+P.goal+' kg</p><p style="margin:0 0 6px"><b>Kalorienziel: '+c.goal+' kcal pro Tag</b></p><p class="muted small" style="margin:0">So kommt die Zahl zustande: Grundumsatz ca. '+c.bmr+' kcal, mit wenig Bewegung ca. '+c.tdee+' kcal pro Tag. Minus 550 kcal ergibt etwa 0,5 kg Fettverlust pro Woche. Das ist eine Schätzung. Die App passt sie an, sobald sie dein Gewicht und deine Aktivität kennt.</p></div>';
   h+='<div class="card"><h3>Das merkt sich die App</h3><p class="muted small" style="margin:0">Ab jetzt sammelt die App deine „Fertig“-Zeiten und Pausen. Nach etwa einer Woche schlägt sie dir realistischere Zeiten vor. Du entscheidest, ob du sie übernimmst.</p></div>';
   h+='<div class="card"><h3>Verbindungen</h3><div class="row2"><div class="tt"><b>Oura-Ring</b><span class="muted small">Schlaf, Schritte, Bereitschaft. Noch nicht verbunden.</span></div><button class="btn sec mini" data-act="connect">Verbinden</button></div><div class="row2"><div class="tt"><b>Apple Health</b><span class="muted small">Webseiten dürfen Health nicht direkt lesen. Mit einem Kurzbefehl schickt das iPhone Schritte und Gewicht täglich an die App.</span></div><button class="btn sec mini" data-act="connect">Einrichten</button></div><div class="info">Am einfachsten ist der Oura-Ring. Der Ring sendet seine Daten selbst ins Internet, und die App holt sie von dort ab.</div></div>';
+  h+=pushCard();
   h+='<div class="card"><h3>Mitteilungen</h3>'+
    [['warn','Vorwarnung','5 Minuten vor dem Ende einer Aufgabe'],['task','Aufgabe beginnt','Jede Aufgabe meldet sich zum Start'],['drink','Trinken','Alle 90 Minuten'],['eat','Essen & Rezept','Kochen und Mahlzeiten'],['train','Training','Zu Beginn des Sport-Blocks'],['shop','Einkauf','Wenn Einkaufen dran ist'],['meds','Medikamente','Zur eingestellten Zeit, und noch einmal nach 10 Minuten, falls nicht abgehakt'],['meds','Medikamente','Zur eingestellten Zeit, und nach 10 Minuten noch einmal, falls nicht abgehakt'],['evening','Abend','Morgen ansehen, Einkauf checken']].filter(function(x){return x[0]!=='meds'||MEDS.length}).map(function(x){var on=S.notif[x[0]];return '<div class="row2"><div class="tt"><b>'+x[1]+'</b><span class="muted small">'+x[2]+'</span></div><span class="swt">'+(on?'An':'Aus')+'</span><button class="sw'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" data-act="notif" data-k="'+x[0]+'" aria-label="'+x[1]+'"><i></i></button></div>'}).join('')+
    '<button class="btn sec" data-act="notifperm" style="margin-top:10px">Mitteilungen erlauben</button><button class="btn sec" data-act="ics" style="margin-top:8px">Plan in den Kalender übertragen</button><div class="info">Mitteilungen kommen zuverlässig, solange die App geöffnet oder gerade erst im Hintergrund ist. Damit sie auch bei ganz geschlossener App kommen, braucht es noch einen kostenlosen Dienst im Internet. Den richten wir als Nächstes gemeinsam ein. Bis dahin bringt dich der Kalender-Knopf weiter: Dein iPhone erinnert dich dann auch bei geschlossener App.</div></div>';
@@ -1215,6 +1249,71 @@ function extend(n){
   var sh=d.shrunk.map(function(t){return t.n});
   toast(sh.length?n+' Min. länger. Kürzer gemacht: '+sh.slice(0,3).join(', ')+(sh.length>3?' …':''):n+' Min. länger. Der Puffer am Abend wurde genutzt.');
 }
+/* Haare waschen: hängt 30 Minuten an das Duschen an (und nimmt sie wieder weg). */
+function toggleHair(i,id){
+  var d=getDay(i),t=id?d.tasks.find(function(x){return x.id==id}):d.tasks.find(function(x){return x.k==='duschen'&&!x.done});
+  if(!t||t.done){toast(i===0?'Das Duschen ist heute schon vorbei.':'Für diesen Tag gibt es kein Duschen mehr.');return}
+  layout(d);
+  if(t.hair){t.hair=false;t.base=Math.max(5,t.base-30);t.n=t.n.replace(', Haare waschen','').replace(' (mit Haare waschen)','')}
+  else{t.hair=true;t.base+=30;t.n=t.n.indexOf('Duschen, ')===0?t.n.replace('Duschen, ','Duschen, Haare waschen, '):t.n+' (mit Haare waschen)'}
+  t.dur=t.base;t.warned=false;d.custom=true;fit(d);closeAll();renderView();
+  toast(t.hair?'Haare waschen: 30 Minuten dazu. Der Plan rückt nach.':'Haare waschen wieder raus. 30 Minuten zurück.');
+}
+/* Später machen: die Aufgabe rutscht hinter die nächste und die Reihenfolge ordnet sich neu. */
+function laterTask(i,id){
+  var d=getDay(i),t=d.tasks.find(function(x){return x.id==id});
+  if(!t||t.done)return;
+  var rest=d.tasks.filter(function(x){return !x.done&&x!==t&&x.k!=='pause'});
+  var nx=rest.find(function(x){return d.tasks.indexOf(x)>d.tasks.indexOf(t)});
+  if(!nx){toast('Danach kommt nichts mehr an diesem Tag. Du kannst es auf morgen verschieben.');return}
+  d.tasks=d.tasks.filter(function(x){return x!==t});
+  d.tasks.splice(d.tasks.indexOf(nx)+1,0,t);
+  t.fixed=null;t.warned=false;d.custom=true;fit(d);closeAll();renderView();
+  layout(d);toast('„'+t.n+'“ kommt jetzt nach „'+nx.n+'“, um '+fm(Math.round(t.s))+' Uhr.');
+}
+function whenFrom(text,d){
+  var x=(text||'').toLowerCase().trim();if(!x)return null;
+  var p=parse(x);if(p.start!=null)return p.start;
+  var m;
+  if(/nach dem (mittag)?essen/.test(x)){layout(d);var mt=d.tasks.find(function(t){return t.k==='mittag'});if(mt)return Math.ceil(mt.e/5)*5}
+  if(/nachmittag/.test(x))return 900;
+  if(/\babend/.test(x))return 1110;
+  if(/vormittag|morgens/.test(x))return 600;
+  return null;
+}
+var DRAG=null,SUPPRESS=0,NOSWIPE=false;
+function timeAtY(y){
+  if(!PLAN_MAP.length)return DAY0;
+  if(y<=PLAN_MAP[0].y0)return PLAN_MAP[0].t0;
+  for(var k=0;k<PLAN_MAP.length;k++){var m=PLAN_MAP[k];if(y<=m.y1)return m.t0+(y-m.y0)/Math.max(1,m.y1-m.y0)*(m.t1-m.t0)}
+  return PLAN_MAP[PLAN_MAP.length-1].t1;
+}
+function dragStartMin(){
+  var dy=DRAG.cy-DRAG.sy+(window.scrollY-DRAG.sc);
+  var st=Math.round(timeAtY(DRAG.top+dy-3)/5)*5;
+  var lo=S.planDay===0?Math.ceil(S.now/300)*5:DAY0;
+  return {dy:dy,st:Math.max(lo,Math.min(DAYEND-5,st))};
+}
+function dragUpdate(){
+  if(!DRAG||!DRAG.on)return;
+  var r=dragStartMin();DRAG.el.style.transform='translateY('+r.dy+'px)';
+  var tip=$('#dragtip');if(tip)tip.textContent=fm(r.st)+' Uhr';
+}
+function dragEnd(commit){
+  if(!DRAG)return;clearTimeout(DRAG.timer);
+  if(DRAG.on){
+    clearInterval(DRAG.scr);var r=dragStartMin(),id=DRAG.id,el=DRAG.el;
+    el.classList.remove('dragging');el.style.transform='';var tip=$('#dragtip');if(tip)tip.remove();
+    SUPPRESS=Date.now()+600;
+    if(commit){
+      var d=getDay(S.planDay),t=d.tasks.find(function(x){return x.id==id});
+      if(t){t.fixed=r.st;placeFixed(d,t);d.custom=true;fit(d);renderView();
+        if(t.tkey&&tplFixOfKey(t.tkey)!==r.st)openSheet('<h2>'+fm(r.st)+' Uhr</h2><p style="margin-top:0">„'+esc(t.n)+'“ startet jetzt um '+fm(r.st)+' Uhr. Soll das ab jetzt <b>jeden Tag</b> so sein? Der Plan richtet sich dann nach dieser Uhrzeit.</p><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-act="pinday" data-id="'+t.id+'" data-m="'+r.st+'">'+ic('pin')+'Ja, jeden Tag um '+fm(r.st)+' Uhr</button><button class="btn line" data-act="close">Nur heute</button></div>');
+        else toast('„'+t.n+'“ startet jetzt um '+fm(r.st)+' Uhr. Der Plan ordnet sich neu.')}
+    }
+  }
+  DRAG=null;
+}
 function moveToNextDay(d,t){
   d.tasks=d.tasks.filter(function(x){return x!==t});
   var nd=getDay(d.i+1);var nt=mkTask({k:t.k,n:t.n,d:t.base,i:t.imp});nd.tasks.push(nt);nd.custom=true;d.custom=true;
@@ -1242,7 +1341,7 @@ var banT;
 function notify(title,body,icon){
   var b=$('#banner');b.innerHTML='<div class="bi">'+ic(icon||'bell')+'</div><div><b>'+esc(title)+'</b><span>'+esc(body)+'</span></div><div class="nw">jetzt</div>';
   b.hidden=false;clearTimeout(banT);banT=setTimeout(function(){b.hidden=true},6500);beep(660,.12);
-  try{if(document.hidden&&window.Notification&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.getRegistration().then(function(r){if(r)r.showNotification(title,{body:body,icon:'icon-192.png',tag:'tp-'+Date.now()})})}catch(e){}
+  try{if(document.hidden&&!PUSH.on&&window.Notification&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.getRegistration().then(function(r){if(r)r.showNotification(title,{body:body,icon:'icon-192.png',tag:'tp-'+Date.now()})})}catch(e){}
 }
 var actx;
 function beep(f,d){try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();var o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;o.connect(g);g.connect(actx.destination);g.gain.setValueAtTime(.08,actx.currentTime);o.start();o.stop(actx.currentTime+(d||.15))}catch(e){}}
@@ -1324,8 +1423,12 @@ function openEdit(id){
   openSheet('<h2>Aufgabe bearbeiten</h2><div class="field"><label for="edName">Name</label><input id="edName" type="text" value="'+esc(t.n)+'"></div>'+
    '<div class="frow"><div class="field"><label for="edStart">Start</label><input id="edStart" type="time" value="'+timeVal(Math.round(t.s))+'"></div><div class="field"><label for="edDur">Dauer in Min.</label><input id="edDur" type="number" inputmode="numeric" min="1" max="600" value="'+t.base+'"></div></div>'+
    '<div class="field"><label>Wie wichtig?</label>'+segHtml('imp',[[1,'Wichtig'],[0,'flexibel']],t.imp?1:0)+'</div>'+
+   (t.tkey?'<div class="field"><label>Diese Uhrzeit festhalten?</label>'+segHtml('pin',[[0,'Nur heute'],[1,'Jeden Tag']],tplFixOfKey(t.tkey)!=null?1:0)+'</div>':'')+
+   '<div class="field"><label for="edWhen">Oder schreib, wann (z. B. „um 16 Uhr“, „nach dem Essen“, „am Nachmittag“)</label><input id="edWhen" type="text" placeholder="leer lassen = Startzeit oben"></div>'+
    '<p class="muted small" style="margin:0 0 12px">Wenn du den Start änderst, bleibt die Aufgabe zu dieser Uhrzeit fest. Der Rest des Tages rückt drumherum.</p>'+
    '<div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-act="editsave" data-id="'+t.id+'">Speichern</button>'+
+   (t.done?'':'<button class="btn sec" data-act="later" data-i="'+S.planDay+'" data-id="'+t.id+'">'+ic('right')+'Später machen</button>')+
+   (t.k==='duschen'?'<button class="btn sec" data-act="hair" data-i="'+S.planDay+'" data-id="'+t.id+'">'+ic('shower')+(t.hair?'Haare waschen wieder raus (−30 Min.)':'Haare waschen (+30 Min.)')+'</button>':'')+
    (t.imp?'':'<button class="btn sec" data-act="tomorrow" data-id="'+t.id+'">Auf einen anderen Tag verschieben</button>')+
    '<button class="btn danger" data-act="delask" data-id="'+t.id+'">Löschen</button><button class="btn line" data-act="close">Abbrechen</button></div>');
 }
@@ -1333,10 +1436,18 @@ function editSave(id){
   var d=getDay(S.planDay),t=d.tasks.find(function(x){return x.id==id});if(!t)return;
   var n=$('#edName').value.trim();if(!n){toast('Bitte gib einen Namen ein.');return}
   var st=valTime($('#edStart').value),du=parseInt($('#edDur').value,10);
+  var wh=$('#edWhen')?$('#edWhen').value.trim():'';
+  if(wh){var wm=whenFrom(wh,d);if(wm==null){toast('Das habe ich nicht verstanden. Schreib zum Beispiel „um 16 Uhr“ oder „nach dem Essen“.');return}st=wm}
   layout(d);var oldS=Math.round(t.s);
   t.n=n;t.imp=segVal('imp')==='1';if(du>0){t.base=du;t.dur=du}
   if(st!=null&&st!==oldS){t.fixed=st;placeFixed(d,t)}
-  d.custom=true;fit(d);closeAll();renderView();toast('Gespeichert. Der Plan wurde angepasst.');
+  var pv=segVal('pin');
+  if(t.tkey&&pv!=null){
+    var was=tplFixOfKey(t.tkey)!=null;
+    if(pv==='1'){var m=t.fixed!=null?t.fixed:Math.round(t.s);t.fixed=m;S.fix[t.tkey]=m;applyFix(t.tkey,m,t.id);toast('Fest: jeden Tag um '+fm(m)+' Uhr. Der Plan richtet sich danach.')}
+    else if(was){S.fix[t.tkey]=false;if(!(st!=null&&st!==oldS))t.fixed=null;applyFix(t.tkey,null,t.id)}
+  }
+  d.custom=true;fit(d);closeAll();renderView();if(!(pv==='1'&&t.tkey))toast('Gespeichert. Der Plan wurde angepasst.');
 }
 function openTpl(ix){
   var r=S.tpl[ix];
@@ -1423,6 +1534,13 @@ document.addEventListener('click',function(ev){
     case 'demonotify':closeAll();notify('Jetzt dran: Lernen','10:05–11:35 Uhr · wichtig','bell');break;
     case 'reset':S.meal={f:'shake',m:'pfanne',s:'skyr',a:'lachs'};S.streak=12;S.counted=false;S.eaten={shake:true};S.shop={};resetTo(9*3600+25*60);S.lapse=false;S.view='jetzt';renderView();break;
     case 'fertig':doneCurrent();break;
+    case 'pinday':
+      var pd=getDay(S.planDay),pt=pd.tasks.find(function(x){return x.id==el.dataset.id}),pm=+el.dataset.m;
+      if(pt&&pt.tkey){S.fix[pt.tkey]=pm;pt.fixed=pm;applyFix(pt.tkey,pm,pt.id);closeAll();renderView();toast('Fest: jeden Tag um '+fm(pm)+' Uhr. Der Plan richtet sich danach.')}else closeAll();
+      break;
+    case 'later':laterTask(+el.dataset.i||0,el.dataset.id);break;
+    case 'hair':toggleHair(+el.dataset.i||0,el.dataset.id);break;
+    case 'hairpin':toggleHair(S.planDay,null);break;
     case 'extend':closeAll();extend(+el.dataset.n);break;
     case 'drink':drink(+el.dataset.i);break;
     case 'gotomorrow':S.view='plan';S.planDay=1;S.scrollNow=false;window.scrollTo(0,0);renderView();break;
@@ -1467,6 +1585,9 @@ document.addEventListener('click',function(ev){
     case 'setup':openSetup(false);break;
     case 'setupsave':saveSetup();break;
     case 'ics':exportIcs();break;
+    case 'pushon':pushEnable();break;
+    case 'pushtest':pushTest();break;
+    case 'pushoff':pushOff();break;
     case 'notifperm':try{Notification.requestPermission().then(function(r){toast(r==='granted'?'Mitteilungen sind erlaubt.':'Mitteilungen sind nicht erlaubt. Du kannst das in den iPhone-Einstellungen ändern.')})}catch(e){toast('Das geht hier nicht. Lege die App zuerst auf den Homebildschirm.')}break;
     case 'medok':var dq=getDay(0);dq.tasks.forEach(function(x){if(String(x.id)===el.dataset.id)x.taken=true});delete S.pend[el.dataset.id];var bsq=bumpStreak();renderView();toast('Eingetragen. Gut gemacht.'+(bsq?' Streak: '+S.streak+' Tage!':''));break;
     case 'medlater':var qq=S.pend[el.dataset.id];if(qq){qq.nx=S.now+600;qq.c=0}renderView();toast('Okay, ich frage in 10 Minuten noch einmal.');break;
@@ -1499,23 +1620,106 @@ document.addEventListener('click',function(ev){
 
 /* ---------- Speichern ---------- */
 var SKEY='tp-state',SV=3;
-var SIG=ROUTINE.map(function(r){return r.k+r.n+r.d+(r.wd||'')}).join('|');
+var SIG=ROUTINE.map(function(r){return r.k+r.n+r.d+(r.wd||'')+(r.fixed||'')}).join('|');
 function save(){
   try{
     var days={};Object.keys(S.days).forEach(function(i){var d=S.days[i];days[isoOf(dateOf(+i))]={tasks:d.tasks,drinks:d.drinks,custom:d.custom,shrunk:d.shrunk}});
-    localStorage.setItem(SKEY,JSON.stringify({v:SV,sig:SIG,uid:UID,tpl:S.tpl,days:days,streak:S.streak,last:S.last,graceWeek:S.graceWeek,hist:S.hist,eaten:S.eaten,eatenDay:S.eatenDay,shop:S.shop,notif:S.notif,meal:S.meal,pend:S.pend,declined:S.declined}));
+    localStorage.setItem(SKEY,JSON.stringify({v:SV,sig:SIG,uid:UID,tpl:S.tpl,days:days,streak:S.streak,last:S.last,graceWeek:S.graceWeek,hist:S.hist,eaten:S.eaten,eatenDay:S.eatenDay,shop:S.shop,notif:S.notif,meal:S.meal,pend:S.pend,declined:S.declined,fix:S.fix}));
   }catch(e){}
 }
 function load(){
   try{
     var o=JSON.parse(localStorage.getItem(SKEY)||'null');if(!o||o.v!==SV)return;
     UID=Math.max(UID,o.uid||1);
-    ['streak','last','graceWeek','hist','eaten','eatenDay','shop','pend','declined'].forEach(function(k){if(o[k]!=null)S[k]=o[k]});
+    ['streak','last','graceWeek','hist','eaten','eatenDay','shop','pend','declined','fix'].forEach(function(k){if(o[k]!=null)S[k]=o[k]});
     if(o.notif)Object.assign(S.notif,o.notif);if(o.meal)S.meal=o.meal;
     if(o.sig!==SIG)return;
     if(o.tpl)S.tpl=o.tpl;
     Object.keys(o.days||{}).forEach(function(iso){var off=dayDiff(TODAY,iso);if(off>=0&&off<=MAXDAY){var d=o.days[iso];d.i=off;S.days[off]=d}});
   }catch(e){}
+}
+/* ---------- Mitteilungen bei geschlossener App (Web Push über deinen kostenlosen Cloudflare-Worker) ---------- */
+var PUSH=(function(){try{return JSON.parse(localStorage.getItem('tp-push')||'null')||{}}catch(e){return {}}})();
+if(!PUSH.url&&PUSHP&&PUSHP.url)PUSH.url=PUSHP.url;
+var PUSH_LAST=null,PUSH_T=0,PUSH_OK='';
+function pushSave(){try{localStorage.setItem('tp-push',JSON.stringify({url:PUSH.url,on:PUSH.on,endpoint:PUSH.endpoint}))}catch(e){}}
+function pushStandalone(){return window.navigator.standalone===true||(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)}
+function pushSupported(){return 'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window}
+function pushApi(path,body){return fetch(PUSH.url+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()})}
+function u8(b64){b64=b64.replace(/-/g,'+').replace(/_/g,'/');while(b64.length%4)b64+='=';var r=atob(b64),o=new Uint8Array(r.length);for(var i=0;i<r.length;i++)o[i]=r.charCodeAt(i);return o}
+function pushItems(){
+  var items=[];
+  [0,1].forEach(function(i){
+    var d=getDay(i),iso=isoOf(dateOf(i));layout(d);
+    var open=d.tasks.filter(function(t){return !t.done});
+    open.forEach(function(t,j){
+      var a=Math.round(t.s),dur=Math.round(t.e)-a,nx=open[j+1];
+      items.push({date:iso,at:a,k:'b',title:fm(a)+' – '+t.n,body:dur+' Min.'+(nx?' · danach: '+nx.n:'')});
+    });
+    d.drinks.forEach(function(r){if(!r.done)items.push({date:iso,at:r.t,k:'d',title:'Trinken',body:'Zeit für ein Glas Wasser'})});
+  });
+  return items;
+}
+function pushSig(items,nowIso,nowMin){return JSON.stringify(items.filter(function(x){return x.date>nowIso||(x.date===nowIso&&x.at>nowMin)}))}
+function schedulePush(force){
+  if(!PUSH.on||!PUSH.endpoint||!PUSH.url)return;
+  clearTimeout(PUSH_T);PUSH_T=setTimeout(function(){syncPush(force)},force?100:1500);
+}
+function syncPush(force){
+  try{
+    var items=pushItems(),nm=Math.floor(realNow()/60);
+    if(!force&&PUSH_LAST&&pushSig(PUSH_LAST,TODAY,nm)===pushSig(items,TODAY,nm))return;
+    pushApi('/plan',{endpoint:PUSH.endpoint,items:items}).then(function(r){
+      if(r&&r.ok){PUSH_LAST=items;PUSH_OK=fm(nm)}
+      else if(r&&r.error==='Nicht angemeldet'){PUSH.on=false;pushSave();toast('Mitteilungen sind abgemeldet. Bitte aktiviere sie in „Ich“ noch einmal.')}
+    }).catch(function(){});
+  }catch(e){}
+}
+function pushEnable(){
+  var inp=$('#pushUrl'),url=(inp?inp.value:PUSH.url||'').trim().replace(/\/+$/,'');
+  if(!pushStandalone()){toast('Das geht nur in der App vom Home-Bildschirm, nicht in Safari.');return}
+  if(!pushSupported()){toast('Dein iPhone braucht dafür iOS 16.4 oder neuer.');return}
+  if(!/^https:\/\/[^ ]+\.workers\.dev$/.test(url)&&!/^https:\/\/[^ ]+$/.test(url)){toast('Bitte füge zuerst die Adresse deines Workers ein (sie beginnt mit https://).');return}
+  PUSH.url=url;
+  Notification.requestPermission().then(function(p){
+    if(p!=='granted'){toast('Mitteilungen sind nicht erlaubt. Du kannst das in den iPhone-Einstellungen unter „Mitteilungen“ ändern.');return}
+    return fetch(url+'/vapid').then(function(r){return r.json()}).then(function(k){
+      return navigator.serviceWorker.ready.then(function(reg){
+        return reg.pushManager.getSubscription().then(function(old){return old?old.unsubscribe():true}).then(function(){
+          return reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(k.pub)});
+        });
+      });
+    }).then(function(sub){
+      PUSH.endpoint=sub.endpoint;
+      return pushApi('/subscribe',{sub:sub.toJSON()});
+    }).then(function(r){
+      if(!r||!r.ok)throw new Error('subscribe');
+      PUSH.on=true;pushSave();PUSH_LAST=null;syncPush(true);renderView();
+      toast('Mitteilungen sind an. Tippe auf „Test-Mitteilung senden“.');
+    });
+  }).catch(function(e){toast('Das hat nicht geklappt. Stimmt die Adresse des Workers? ('+(e&&e.message||'Fehler')+')')});
+}
+function pushTest(){
+  if(!PUSH.on){toast('Aktiviere zuerst die Mitteilungen.');return}
+  pushApi('/test',{endpoint:PUSH.endpoint}).then(function(r){
+    toast(r&&r.ok?'Test gesendet. Sie kommt in wenigen Sekunden. Sperre das iPhone, dann siehst du sie besser.':'Das hat nicht geklappt'+(r&&r.status?' (Antwort '+r.status+')':'')+'. Schau in der Anleitung unter „Wenn etwas nicht klappt“.');
+  }).catch(function(){toast('Der Worker ist nicht erreichbar. Prüfe die Adresse und dein Internet.')});
+}
+function pushOff(){
+  var go=function(){PUSH.on=false;PUSH.endpoint='';pushSave();renderView();toast('Mitteilungen bei geschlossener App sind aus.')};
+  try{pushApi('/unsubscribe',{endpoint:PUSH.endpoint}).catch(function(){})}catch(e){}
+  try{navigator.serviceWorker.ready.then(function(reg){return reg.pushManager.getSubscription()}).then(function(s){if(s)s.unsubscribe()}).catch(function(){})}catch(e){}
+  go();
+}
+function pushCard(){
+  var sa=pushStandalone(),sup=pushSupported(),h='<div class="card"><h3>Mitteilungen bei geschlossener App</h3>';
+  h+='<p class="muted small" style="margin:0 0 8px">Echte Push-Mitteilungen für jeden Zeitblock und das Trinken, auch wenn die App zu ist. Sie laufen über deinen kostenlosen Cloudflare-Worker.</p>';
+  if(!sa)h+='<div class="info warn">Du bist gerade nicht in der App vom Home-Bildschirm. iPhone erlaubt Push nur dort. Tippe in Safari auf Teilen, dann „Zum Home-Bildschirm“, und öffne die App von dort.</div>';
+  else if(!sup)h+='<div class="info warn">Dafür braucht dein iPhone iOS 16.4 oder neuer.</div>';
+  h+='<p style="margin:10px 0 4px"><b>'+(PUSH.on?'An':'Aus')+'</b>'+(PUSH.on&&PUSH_OK?' · Plan zuletzt übertragen um '+PUSH_OK+' Uhr':'')+'</p>';
+  h+='<div class="field"><label for="pushUrl">Adresse deines Workers</label><input id="pushUrl" type="url" inputmode="url" autocapitalize="off" autocorrect="off" placeholder="https://tagesplaner-push.dein-name.workers.dev" value="'+esc(PUSH.url||'')+'"></div>';
+  h+='<div style="display:flex;flex-direction:column;gap:8px">'+(PUSH.on?'':'<button class="btn" data-act="pushon">'+ic('bell')+'Mitteilungen aktivieren</button>')+(PUSH.on?'<button class="btn sec" data-act="pushtest">'+ic('bell')+'Test-Mitteilung senden</button><button class="btn line" data-act="pushoff">Ausschalten</button>':'')+'</div></div>';
+  return h;
 }
 function registerSW(){try{if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}}
 
@@ -1570,22 +1774,43 @@ function exportIcs(){
 }
 
 /* ---------- Start ---------- */
-load();rollStreak();syncEvents();
+load();backfillKeys();rollStreak();syncEvents();
 if(S.eatenDay!==TODAY){S.eaten={};S.eatenDay=TODAY}
 S.now=realNow();S.curId=null;S.silent=true;
 fit(getDay(0));advance();S.silent=false;
 S.view='jetzt';renderView();
 if(S.graceMsg){S.graceMsg=false;toast('Gnadentag benutzt. Deine Streak bleibt.')}
-registerSW();
+registerSW();try{navigator.serviceWorker.addEventListener('message',function(e){if(e.data&&e.data.type==='jetzt'){S.view='jetzt';window.scrollTo(0,0);renderView()}})}catch(e){}
 if(!HAS_PROFILE&&P.name==='Dein Name')openSetup(true);
+/* Ziehen im Plan: Aufgabe gedrückt halten, dann nach oben oder unten ziehen. */
+document.addEventListener('touchstart',function(e){
+  if(S.view!=='plan'||e.touches.length!==1)return;
+  var el=e.target.closest&&e.target.closest('.blk');if(!el||el.classList.contains('done')||!$('#sheet').hidden)return;
+  var t=e.touches[0];
+  DRAG={el:el,id:el.dataset.id,sx:t.clientX,sy:t.clientY,cy:t.clientY,sc:window.scrollY,top:parseFloat(el.style.top)||0,on:false};
+  DRAG.timer=setTimeout(function(){
+    if(!DRAG)return;DRAG.on=true;NOSWIPE=true;el.classList.add('dragging');
+    var tip=document.createElement('div');tip.id='dragtip';document.body.appendChild(tip);dragUpdate();
+    try{navigator.vibrate&&navigator.vibrate(15)}catch(x){}
+    DRAG.scr=setInterval(function(){if(!DRAG)return;if(DRAG.cy<110)window.scrollBy(0,-12);else if(DRAG.cy>window.innerHeight-150)window.scrollBy(0,12);dragUpdate()},40);
+  },380);
+},{passive:true});
+document.addEventListener('touchmove',function(e){
+  if(!DRAG)return;var t=e.touches[0];DRAG.cy=t.clientY;
+  if(!DRAG.on){if(Math.abs(t.clientX-DRAG.sx)>9||Math.abs(t.clientY-DRAG.sy)>9){clearTimeout(DRAG.timer);DRAG=null}return}
+  e.preventDefault();dragUpdate();
+},{passive:false});
+document.addEventListener('touchend',function(){dragEnd(true)},{passive:true});
+document.addEventListener('touchcancel',function(){dragEnd(false)},{passive:true});
+document.addEventListener('click',function(e){if(Date.now()<SUPPRESS){e.stopPropagation();e.preventDefault()}},true);
 /* Wischen: links = nächste Seite, rechts = vorige Seite. Nur waagerecht, nach oben/unten scrollt normal. */
 var SWIPE=['jetzt','plan','kalender','training','essen','ich'],sx=0,sy=0,st=0,sOK=false;
 document.addEventListener('touchstart',function(e){
-  var t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();
+  NOSWIPE=false;var t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();
   var el=e.target;sOK=e.touches.length===1&&!(el.closest&&el.closest('.pins,.seg,.wdrow,.exs,input,select,textarea,.run,#sheet,#dlg'));
 },{passive:true});
 document.addEventListener('touchend',function(e){
-  if(!sOK)return;sOK=false;
+  if(!sOK)return;sOK=false;if(NOSWIPE){NOSWIPE=false;return}
   if(!$('#sheet').hidden||!$('#dlg').hidden||!$('#run').hidden)return;
   var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
   if(Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*1.6||Date.now()-st>900)return;
