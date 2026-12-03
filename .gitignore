@@ -1,0 +1,6 @@
+# Persönliche Daten bleiben lokal, nie ins Repository
+profil.local.*
+*.local.json
+.env
+.env.*
+secrets/
