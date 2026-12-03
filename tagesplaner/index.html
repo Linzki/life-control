@@ -453,20 +453,23 @@ var ROUTINE=[
  {k:'umziehen',n:'Umziehen',d:10,i:0},
  {k:'fruehstueck',n:'Frühstück: Iced Coffee Proteinshake',d:20,i:1,rid:'shake',sl:'f'},
  {k:'hund',n:DOG,d:75,i:1},
+ {k:'pause',n:'Pause: kurz runterkommen',d:10,i:0,m:.5},
  {k:'sport',n:'Sport',d:30,i:1},
- {k:'duschen',n:'Duschen, umziehen',d:15,i:0},
- {k:'lernvor',n:'Lernen vorbereiten',d:10,i:0},
+ {k:'pause',n:'Pause nach dem Sport, trinken',d:10,i:0,m:.5},
+ {k:'duschen',n:'Duschen, umziehen',d:15,i:1},
+ {k:'lernvor',n:'Lernen vorbereiten',d:10,i:1},
  {k:'lernen',n:LERN.names[0],d:50,i:1},
  {k:'hund',n:'Kleine Hunderunde (Lernpause)',d:10,i:1},
  {k:'lernen',n:LERN.names[1],d:35,i:1},
  {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
  {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
  {k:'mittag',n:'Mittagessen',d:30,i:1},
+ {k:'pause',n:'Pause nach dem Essen',d:15,i:0,m:.5},
  {k:'lernen',n:LERN.names[2],d:25,i:0},
  {k:'snack',n:'Snack',d:15,i:0,rid:'skyr',sl:'s'},
  {k:'kochen',n:'Meal Prep kochen (Essen für 3 Tage)',d:90,i:0,wd:[0]},
  {k:'business',n:'Business aufbauen',d:60,i:0},
- {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
+ {k:'pause',n:'Pause, Klopause, kurz bewegen',d:10,i:0,m:.5},
  {k:'einkaufen',n:'Einkaufen gehen (mit Liste)',d:60,i:1,wd:[3,6]},
  {k:'einkauf',n:'Einkauf für morgen checken',d:10,i:0,wd:[0,1,2,4,5]},
  {k:'freizeit',n:'Freie Zeit: ich entscheide heute',d:30,i:0,m:.6},
@@ -491,7 +494,7 @@ var UID=1;
 
 /* ---------- Training ---------- */
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
-var TRAIN={
+var TR_CORE={
   title:'Core & Gleichgewicht: Start bei null',
   ziel:'Die Mitte deines Körpers aufbauen und das Gleichgewicht trainieren. Alles ist bewusst leicht und langsam. Du startest bei null, deshalb zählt die saubere Technik mehr als die Anzahl. Das ist die Basis für Fußball, Boxen und später Liegestütze und Klimmzüge.',
   geraete:['Matte','Balancierbrett','Wand oder Stuhl zum Festhalten'],
@@ -515,6 +518,73 @@ var TRAIN={
      ex('Arme ausschütteln',20,0,'Arme locker ausschütteln und tief durchatmen. Geschafft!')]}
   ]
 };
+
+var TR_CALI={
+  title:'Calisthenics: Körpergewicht, Start bei null',
+  ziel:'Kraft aus dem eigenen Körpergewicht aufbauen: Beine, Rücken, Brust und Schultern. Alles ist leichter gemacht, zum Beispiel mit Stuhl und Tisch. Saubere Technik zählt mehr als viele Wiederholungen. Das ist die Basis für Liegestütze und Klimmzug.',
+  geraete:['Stuhl','Tisch oder Fensterbank','Stange (wenn vorhanden)','Matte'],
+  blocks:[
+   {n:'Aufwärmen',rounds:1,items:[
+     ex('Marschieren auf der Stelle',45,15,'Geh auf der Stelle und schwing die Arme locker mit. Gleichmäßig atmen.'),
+     ex('Armkreise',30,15,'Arme seitlich ausstrecken und kleine Kreise machen. Nach der Hälfte die Richtung wechseln.'),
+     ex('Schulterkreisen',30,15,'Die Schultern langsam nach hinten kreisen lassen. Dann nach vorn.'),
+     ex('Kniebeuge, ganz flach',30,15,'Füße schulterbreit. Nur ein kleines Stück in die Knie gehen und wieder hoch. Rücken gerade.')]},
+   {n:'Hauptteil',rounds:3,items:[
+     ex('Kniebeuge zum Stuhl',30,30,'Stell einen Stuhl hinter dich. Setz dich langsam darauf ab und steh wieder auf. Die Knie zeigen nach vorn, der Rücken bleibt gerade.'),
+     ex('Schräge Liegestütze am Tisch',20,40,'Hände auf die Tischkante, Körper bildet eine gerade Linie. Brust langsam zur Kante senken und wieder hochdrücken. Je höher die Hände, desto leichter.'),
+     ex('Ausfallschritt zurück',30,30,'Mach einen Schritt nach hinten und senke das hintere Knie fast zum Boden. Wieder hoch, Seite wechseln. Halte dich bei Bedarf an der Wand fest.'),
+     ex('Rudern am Tisch oder an der Stange',20,40,'Lege dich unter einen stabilen Tisch oder eine tiefe Stange. Halte dich an der Kante fest und zieh die Brust nach oben. Nur machen, wenn der Tisch sicher steht.'),
+     ex('Beckenheben',30,30,'Auf den Rücken, Füße aufgestellt. Po anspannen und das Becken heben. Kurz halten, langsam senken.'),
+     ex('Hang an der Stange oder Schulterblätter zusammenziehen',15,45,'Wenn du eine Stange hast: kurz hängen, Schultern aktiv nach unten ziehen. Ohne Stange: im Stehen die Schulterblätter fest zusammenziehen und halten.')]},
+   {n:'Dehnen',rounds:1,items:[
+     ex('Brust dehnen',30,10,'Unterarm an den Türrahmen legen und den Oberkörper sanft wegdrehen. Seite wechseln.'),
+     ex('Kindhaltung',30,10,'Hinknien, Po auf die Fersen, Arme weit nach vorn strecken. Tief atmen.'),
+     ex('Oberschenkel vorn dehnen',30,10,'Im Stehen die Ferse zum Po ziehen, am Stuhl festhalten. Nach 15 Sekunden die Seite wechseln.'),
+     ex('Arme ausschütteln',20,0,'Arme locker ausschütteln und tief durchatmen. Geschafft!')]}
+  ]
+};
+var TR_FUSS={
+  title:'Fußball: Ballgefühl und Tempo, Start bei null',
+  ziel:'Ballkontrolle, Pass und Reaktion üben und dabei locker fit werden. Du brauchst nur einen Ball und eine freie Wand. Es geht nicht um Tempo, sondern um ein gutes Gefühl für den Ball. Für Torfrau gibt es am Ende eine eigene Übung.',
+  geraete:['Ball','Freie Wand','4 Flaschen oder Schuhe als Slalom'],
+  blocks:[
+   {n:'Aufwärmen',rounds:1,items:[
+     ex('Locker traben auf der Stelle',45,15,'Auf der Stelle leicht traben, die Arme schwingen mit. Gleichmäßig atmen.'),
+     ex('Seitschritte',30,15,'Tief in die Knie, zwei Meter nach rechts schieben, dann zurück nach links. Die Füße kreuzen sich nicht.'),
+     ex('Hüftkreisen',30,15,'Hände an die Hüfte, mit dem Becken große Kreise ziehen. Nach der Hälfte die Richtung wechseln.'),
+     ex('Ball mit der Sohle rollen',40,15,'Roll den Ball mit der Sohle langsam vor und zurück, abwechselnd rechts und links.')]},
+   {n:'Hauptteil',rounds:3,items:[
+     ex('Pass an die Wand, rechter Fuß',40,30,'Aus fünf Metern Abstand den Ball mit der Innenseite an die Wand spielen und wieder stoppen. Ruhig und genau, nicht fest.'),
+     ex('Pass an die Wand, linker Fuß',40,30,'Das Gleiche mit dem linken Fuß. Er ist schwächer, das ist normal.'),
+     ex('Ballkontrolle: Ball auf dem Fuß tippen',30,30,'Tipp den Ball abwechselnd mit der rechten und linken Fußspitze leicht an. Er muss nicht in der Luft bleiben.'),
+     ex('Slalom dribbeln',40,30,'Stell vier Flaschen im Abstand von einem Meter auf. Dribbel den Ball langsam durch, mit beiden Füßen.'),
+     ex('Reaktion: Seitschritt und kurzer Sprint',20,40,'Geh in Grundstellung, Knie weich. Zwei Seitschritte, dann 4 Meter Sprint. Danach locker zurückgehen.'),
+     ex('Torfrau: Ball fangen aus der Grundstellung',30,30,'Wirf den Ball leicht gegen die Wand und fang ihn mit beiden Händen. Bleib dabei tief in den Knien.')]},
+   {n:'Dehnen',rounds:1,items:[
+     ex('Oberschenkel vorn dehnen',30,10,'Im Stehen die Ferse zum Po ziehen, an der Wand festhalten. Nach 15 Sekunden die Seite wechseln.'),
+     ex('Oberschenkel hinten dehnen',30,10,'Ein Fuß vorn auf die Ferse, Oberkörper gerade nach vorn neigen. Seite wechseln.'),
+     ex('Waden dehnen',30,10,'Hände an die Wand, ein Bein nach hinten, Ferse bleibt am Boden. Seite wechseln.'),
+     ex('Arme ausschütteln',20,0,'Arme und Beine locker ausschütteln und tief durchatmen. Geschafft!')]}
+  ]
+};
+var TR_ERHOL={
+  title:'Aktive Erholung: locker bewegen',
+  ziel:'Heute ist es ruhiger. Du dehnst dich locker und bleibst beweglich. Das hilft dem Körper, sich zu erholen.',
+  geraete:['Matte'],
+  blocks:[
+   {n:'Locker bewegen',rounds:1,items:[
+     ex('Marschieren auf der Stelle',45,20,'Geh auf der Stelle und schwing die Arme locker mit.'),
+     ex('Katze und Kuh',40,20,'Auf Händen und Knien: Rücken rund machen, dann den Bauch senken und nach oben schauen.'),
+     ex('Kindhaltung',40,20,'Hinknien, Po auf die Fersen, Arme weit nach vorn strecken. Tief atmen.'),
+     ex('Tiefer Ausfallschritt',30,20,'Ein Knie am Boden, das andere Bein vorn. Becken sanft nach vorn schieben. Nach 15 Sekunden die Seite wechseln.'),
+     ex('Arme ausschütteln',20,0,'Arme locker ausschütteln und tief durchatmen. Geschafft!')]}
+  ]
+};
+var TR_DAYS=['erhol','core','fuss','cali','core','fuss','cali'];
+var TR_BY={core:TR_CORE,cali:TR_CALI,fuss:TR_FUSS,erhol:TR_ERHOL};
+var TODAY_WD=new Date().getDay();
+var TRAIN=TR_BY[TR_DAYS[TODAY_WD]];
+var WD_NAMES=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
 /* Immer Pause: nach jeder Übung mindestens 15 s, nach jeder Runde 60 s, zwischen Blöcken mindestens 30 s. */
 function trainSteps(){
   var out=[];
@@ -532,22 +602,21 @@ function trainSteps(){
 var STEPS=trainSteps();
 var STEP_TOTAL=STEPS.reduce(function(a,s){return a+s.w+s.r},0);
 var WEEK=[
- ['Mo','Core-Basis & Stabilität','Dead Bug, Vierfüßler, Seitstütz auf den Knien, Beckenheben'],
- ['Di','Ausdauer & Beine','Laufband: zügig gehen, dann im Wechsel traben. Kniebeugen am Stuhl'],
- ['Mi','Core & Gleichgewicht','Core-Übungen und Balancierbrett (das ist das heutige Training)'],
- ['Do','Oberkörper-Basis','Schräge Liegestütze, Hang an der Stange, Rudern an der tiefen Stange'],
- ['Fr','Torfrau: Reaktion & Fangen','Ausgangsstellung, Seitschritte, Ball fangen (Wand oder Kissen), tief abtauchen auf der Matte'],
- ['Sa','Fahrrad & Beine','Indoor-Fahrrad locker mit kurzen Intervallen, Rudermaschine ruhig'],
- ['So','Aktive Erholung','Locker dehnen, Balance, Beweglichkeit (15 bis 20 Min.)']
+ ['Mo','Core','Dead Bug, Vierfüßler, Seitstütz auf den Knien, Beckenheben, Balancierbrett'],
+ ['Di','Fußball','Pass an die Wand, Ballkontrolle, Slalom dribbeln, Reaktion'],
+ ['Mi','Calisthenics','Kniebeuge zum Stuhl, schräge Liegestütze, Ausfallschritt, Rudern'],
+ ['Do','Core','Wie am Montag, gern etwas länger halten'],
+ ['Fr','Fußball','Pass an die Wand, Slalom, Reaktion, Torfrau-Fangen'],
+ ['Sa','Calisthenics','Beine und Oberkörper mit dem eigenen Körpergewicht'],
+ ['So','Aktive Erholung','Locker dehnen und bewegen (15 bis 20 Min.)']
 ];
 var LADDERS=[
  ['Core (Bauch & Rücken)',['Dead Bug, Vierfüßler','Seitstütz, Stütz auf Knien','Unterarmstütz voll','Bauchroller auf Knien']],
- ['Koordination',['Brett: beidbeinig','Brett: einbeinig','Brett + Armbewegung','Brett + Ball']],
- ['Torfrau: Beweglichkeit & Sprung',['Seitschritte in Grundstellung','Kniebeuge + Sprung','Ausfallschritt seitlich','Hechten auf der Matte']],
- ['Torfrau: Reaktion & Hände',['Ball an die Wand, fangen','Aus Grundstellung fangen','Ball fangen + abrollen','Zwei Bälle, Reaktion']],
- ['Fußball-Fitness',['Gehen, kurz traben','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']],
- ['Liegestütze & Klimmzug',['Schräg, Hände hoch','Hang + Rudern','Auf den Knien','Langsam ablassen']],
- ['Boxen',['Stellung + Jab','Jab + Cross','+ Haken','Kombis mit Tempo']]
+ ['Calisthenics: Liegestütze',['Schräg, Hände hoch','Schräg, Hände tiefer','Auf den Knien','Langsam ablassen']],
+ ['Calisthenics: Klimmzug & Beine',['Hang und Schulterblätter','Rudern am Tisch oder an der Stange','Kniebeuge langsam','Ausfallschritte mit Pause']],
+ ['Fußball: Ballgefühl',['Pass an die Wand','Ball tippen und stoppen','Slalom dribbeln','Dribbeln mit Tempo']],
+ ['Fußball: Fitness',['Gehen, kurz traben','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']],
+ ['Torfrau (wenn du magst)',['Ball an die Wand, fangen','Aus Grundstellung fangen','Ball fangen + abrollen','Zwei Bälle, Reaktion']]
 ];
 var RECIPES={
  shake:{n:'Iced-Coffee-Proteinshake',t:5,kcal:210,p:27,dev:'Mixer',sl:'f',ing:['250 ml kalter Kaffee','200 ml Milch 1,5 %','1 Messlöffel Proteinpulver Vanille (ca. 30 g)','Eiswürfel'],st:['Alles in den Shaker oder Mixer geben.','Kurz mixen, bis es schaumig ist.','Über Eiswürfel gießen und gleich trinken.']},
@@ -580,7 +649,23 @@ function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:0,counted:false,last:'',graceWeek:'',hist:{},eatenDay:'',pend:{},eaten:{},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:realNow(),view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
 function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,sl:r.sl||null,minF:r.m||.5}}
-function mkDay(i){var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask).concat(EVENTS.filter(function(e){return e.date===isoOf(dateOf(i))}).map(function(e){return mkTask({k:e.k||'termin',n:e.n,d:e.d,i:1,fixed:e.at})})),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]};d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});return d}
+function mkDay(i){
+  var iso=isoOf(dateOf(i));
+  var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[]};
+  var evs=EVENTS.filter(function(e){return e.date===iso});
+  evs.filter(function(e){return e.at!=null}).forEach(function(e){d.tasks.push(mkTask({k:e.k||'termin',n:e.n,d:e.d,i:1,fixed:e.at}))});
+  d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});
+  evs.filter(function(e){return e.at==null}).forEach(function(e){
+    var nt=mkTask({k:e.k||'sonst',n:e.n,d:e.d,i:e.i==null?1:e.i});
+    layout(d);
+    var after=e.after||'mittag',ix=-1;
+    d.tasks.forEach(function(t,j){if(t.k===after&&!t.done)ix=j});
+    var nowm=i===0?S.now/60:0,fx=d.tasks.findIndex(function(t){return !t.done&&t.e>nowm});
+    var at=Math.max(ix+1,fx<0?d.tasks.length:fx+1);
+    d.tasks.splice(Math.min(at,d.tasks.length),0,nt);
+  });
+  return d;
+}
 function getDay(i){if(!S.days[i]){S.days[i]=mkDay(i);fit(S.days[i])}return S.days[i]}
 
 function layout(d){
@@ -907,7 +992,7 @@ function viewRoutine(){
 function viewTraining(){
   var h='<div class="stack"><div class="seg"><button data-act="trtab" data-v="heute" class="'+(S.trTab==='heute'?'on':'')+'">Heute</button><button data-act="trtab" data-v="woche" class="'+(S.trTab==='woche'?'on':'')+'">Wochenplan</button></div>';
   if(S.trTab==='heute'){
-    h+='<div class="card frame imp" style="--c:'+col('sport')+';padding-left:24px"><div class="lbl">Mittwoch · Woche 1 von 8</div><h2 style="margin:4px 0 8px;font-size:26px;line-height:1.15">'+esc(TRAIN.title)+'</h2>'+
+    h+='<div class="card frame imp" style="--c:'+col('sport')+';padding-left:24px"><div class="lbl">'+WD_NAMES[TODAY_WD]+' · Woche 1 von 8</div><h2 style="margin:4px 0 8px;font-size:26px;line-height:1.15">'+esc(TRAIN.title)+'</h2>'+
       '<p style="margin:0 0 10px"><b>Ziel:</b> '+esc(TRAIN.ziel)+'</p><div class="tags" style="margin-bottom:12px"><span class="tag2">'+STEPS.length+' Übungen</span><span class="tag2">ca. '+Math.round(STEP_TOTAL/60)+' Min.</span>'+TRAIN.geraete.map(function(g){return '<span class="tag2">'+esc(g)+'</span>'}).join('')+'</div>'+
       '<button class="btn" data-act="trainstart">'+ic('play')+'Training starten</button></div>';
     h+='<div class="card"><h3>Ablauf</h3>';
@@ -919,7 +1004,7 @@ function viewTraining(){
     h+='</div>';
   }else{
     h+='<div class="card"><h3>Diese Woche</h3>';
-    WEEK.forEach(function(w,ix){h+='<div class="wk'+(ix===2?' today':'')+'"><div class="d">'+w[0]+'</div><div><b>'+esc(w[1])+'</b><span class="muted small">'+esc(w[2])+'</span></div></div>'});
+    WEEK.forEach(function(w,ix){h+='<div class="wk'+(ix===(TODAY_WD+6)%7?' today':'')+'"><div class="d">'+w[0]+'</div><div><b>'+esc(w[1])+'</b><span class="muted small">'+esc(w[2])+'</span></div></div>'});
     h+='</div><div class="card"><h3>So wirst du besser</h3><p class="muted small" style="margin:0 0 6px">Alle 2 Wochen wird es einen Schritt schwerer. Du bist in Woche 1.</p>';
     LADDERS.forEach(function(l){h+='<div style="margin-top:12px"><b>'+l[0]+'</b><div class="ladder">'+l[1].map(function(s,ix){return '<div class="'+(ix===0?'here':'')+'"><em>WOCHE '+(ix*2+1)+'–'+(ix*2+2)+'</em>'+esc(s)+'</div>'}).join('')+'</div></div>'});
     h+='</div>';
@@ -1046,6 +1131,7 @@ var demoIx=0,EXAMPLES=['Morgen um 15 Uhr Zahnarzt','Heute um 17:30 Uhr eine halb
 function openAdd(){
   var opts='';for(var i=0;i<=MAXDAY;i++)opts+='<option value="'+i+'">'+(i===0?'Heute':i===1?'Morgen':'')+(i<2?' · ':'')+dLabel(i)+'</option>';
   openSheet('<h2>Neue Aufgabe</h2>'+
+   '<button class="btn sec" style="margin-bottom:12px" data-act="pausesheet">'+ic('pause')+'Pause einlegen (z. B. 10 Min.)</button>'+
    '<div class="voice"><input id="addText" type="text" placeholder="Sprich oder schreibe hier …" autocomplete="off"><button class="mic" id="micBtn" data-act="mic" aria-label="Sprechen">'+ic('mic')+'</button></div>'+
    '<p class="parsed" id="addHint">Beispiel: <b>„Morgen um 15 Uhr Zahnarzt“</b>. Tippe auf das Mikrofon oder schreibe es auf.</p>'+
    '<div class="exs">'+['Morgen um 15 Uhr Zahnarzt','Heute um 17:30 Uhr Wäsche aufhängen','Freitag um halb vier Friseur'].map(function(x){return '<button type="button" data-act="exs" data-t="'+x+'">'+x+'</button>'}).join('')+'</div>'+
@@ -1303,7 +1389,7 @@ function registerSW(){try{if('serviceWorker' in navigator&&/^https?:/.test(locat
 /* ---------- Pausen ---------- */
 function openPause(){
   openSheet('<h2>Pause einlegen</h2><p class="muted small" style="margin-top:0">Die Pause startet jetzt. Was gerade läuft, geht danach weiter. Der Rest rückt nach.</p>'+
-    [['Klopause',5],['Klopause',10],['Kurz durchatmen',5],['Pause',15],['Pause',30]].map(function(x){return '<button class="btn sec" style="margin-bottom:8px" data-act="pauseadd" data-n="'+x[0]+'" data-m="'+x[1]+'">'+x[0]+', '+x[1]+' Min.</button>'}).join('')+
+    [['Pause',10],['Klopause',5],['Klopause',10],['Kurz durchatmen',5],['Pause',15],['Pause',30]].map(function(x){return '<button class="btn sec" style="margin-bottom:8px" data-act="pauseadd" data-n="'+x[0]+'" data-m="'+x[1]+'">'+x[0]+', '+x[1]+' Min.</button>'}).join('')+
     '<button class="btn line" data-act="close">Abbrechen</button>');
 }
 function addPause(name,min){
