@@ -530,19 +530,19 @@ var ROUTINE=[
  {k:'sport',n:'Sport',d:30,i:1},
  {k:'pause',n:'Pause nach dem Sport, trinken',d:10,i:0,m:.5},
  {k:'duschen',n:'Duschen, umziehen',d:15,i:1},
+ {k:'business',n:'Business aufbauen',d:60,i:0},
+ {k:'pause',n:'Pause, Klopause, kurz bewegen',d:10,i:0,m:.5},
+ {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
+ {k:'mittag',n:'Mittagessen',d:30,i:1,fixed:720},
+ {k:'pause',n:'Pause nach dem Essen',d:15,i:0,m:.5},
  {k:'lernvor',n:'Lernen vorbereiten',d:10,i:1},
  {k:'lernen',n:LERN.names[0],d:50,i:1},
  {k:'hund',n:'Mittagsrunde mit dem Hund (kurz)',d:15,i:1},
  {k:'lernen',n:LERN.names[1],d:35,i:1},
  {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
- {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
- {k:'mittag',n:'Mittagessen',d:30,i:1},
- {k:'pause',n:'Pause nach dem Essen',d:15,i:0,m:.5},
  {k:'lernen',n:LERN.names[2],d:25,i:0},
  {k:'snack',n:'Snack',d:15,i:0,rid:'skyr',sl:'s'},
  {k:'kochen',n:'Meal Prep kochen (Essen für 3 Tage)',d:90,i:0,wd:[0]},
- {k:'business',n:'Business aufbauen',d:60,i:0},
- {k:'pause',n:'Pause, Klopause, kurz bewegen',d:10,i:0,m:.5},
  {k:'einkaufen',n:'Einkaufen gehen (mit Liste)',d:60,i:1,wd:[3,6]},
  {k:'einkauf',n:'Einkauf für morgen checken',d:10,i:0,wd:[0,1,2,4,5]},
  {k:'freizeit',n:'Freie Zeit: ich entscheide heute',d:30,i:0,m:.6},
@@ -710,7 +710,7 @@ var RECIPES={
  blech:{n:'Ofen-Blech: Hähnchen, Gemüse, Kartoffeln',t:40,kcal:480,p:42,dev:'Ofen',sl:'a',prep:1,ing:['150 g Hähnchenschenkel ohne Haut oder Brust','250 g Kartoffeln','250 g Gemüse (Zucchini, Karotten, Zwiebel)','1 TL Öl','Rosmarin, Salz, Pfeffer'],st:['Ofen auf 200 Grad vorheizen.','Alles auf ein Blech legen, mit Öl und Gewürzen mischen.','30 Minuten backen, einmal wenden.','Für Meal Prep Blech mit 3 Portionen machen.']},
  bimbygemuese:{n:'Bimby-Gemüsesuppe mit Hähnchen',t:30,kcal:340,p:36,dev:'Bimby',sl:'a',prep:1,ing:['120 g Hähnchenbrust in Würfeln','300 g Gemüse (Karotten, Lauch, Sellerie)','1 Kartoffel','500 ml Brühe'],st:['Gemüse im Bimby 5 Sekunden zerkleinern.','Brühe und Kartoffel dazu, 15 Minuten bei 100 Grad auf Stufe 1.','Hähnchen in den Gareinsatz, 12 Minuten mitgaren.','Alles zusammen essen.']}
 };
-var SLOTS=[['f','Frühstück','7:35','fruehstueck'],['m','Mittagessen','13:10','kochen'],['s','Snack','15:05','snack'],['a','Abendessen','18:20','kochen']];
+var SLOTS=[['f','Frühstück','7:35','fruehstueck'],['m','Mittagessen','12:00','kochen'],['s','Snack','15:05','snack'],['a','Abendessen','18:20','kochen']];
 var DEVS=['Alle','Bimby','Airfryer','Ofen','Pfanne','Ohne Kochen'];
 function meals(){return SLOTS.map(function(x){return {r:S.meal[x[0]],sl:x[0],l:x[1],tm:x[2],k:x[3]}})}
 var SHOP=[['Frisch',[['hae','Hähnchenbrust, 600 g'],['lac','Lachsfilet, 2 Stück'],['eie','Eier, 6 Stück'],['sky','Skyr natur, 4 Becher'],['mil','Milch 1,5 %, 1 Liter'],['gem','Gemüse: Paprika, Zucchini, Brokkoli, 1 kg'],['kar','Kartoffeln, 1,5 kg'],['qua','Magerquark, 500 g'],['hue','Hüttenkäse, 1 Becher'],['put','Putenbrust oder Hähnchen, 500 g'],['lin','Rote Linsen und Kichererbsen (Dose)'],['bee','Beeren tiefgekühlt, 1 Packung'],['bro','Vollkornbrot, 1 Laib']]],['Zu Hause prüfen',[['rei','Reis'],['pro','Proteinpulver Vanille'],['haf','Haferflocken'],['oel','Öl'],['kaf','Kaffee']]]];
@@ -778,9 +778,9 @@ function fit(d){
   var L=layout(d),over=L.end-DAYEND;
   d.shrunk=[];
   if(S.proposal&&S.proposal.day===d.i)S.proposal=null;
-  if(over<=0)return;
-  var sh=d.tasks.filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null});
   var minOf=function(t){return Math.max(5,Math.round(t.base*(t.minF||.5)))};
+  if(over<=0){holdFixed(d,cur,minOf);return}
+  var sh=d.tasks.filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null});
   var total=sh.reduce(function(a,t){return a+t.base-minOf(t)},0);
   if(over<=total){
     var left=over;
@@ -791,6 +791,15 @@ function fit(d){
     var c=sh.filter(function(t){return !S.declined[t.id]}).sort(function(a,b){return b.base-a.base})[0];
     if(c)S.proposal={day:d.i,id:c.id};
   }
+  holdFixed(d,cur,minOf);
+}
+/* Feste Uhrzeiten (Mittagessen 12:00, Termine) halten: flexible Aufgaben davor werden dafür kürzer. */
+function holdFixed(d,cur,minOf){
+  d.tasks.forEach(function(f,fi){
+    if(f.done||f.fixed==null)return;
+    layout(d);var late=Math.round(f.s-f.fixed);if(late<=0)return;
+    d.tasks.slice(0,fi).filter(function(t){return !t.done&&!t.imp&&t!==cur&&t.fixed==null}).reverse().forEach(function(t){if(late<=0)return;var c=Math.min(late,t.dur-minOf(t));if(c>0){t.dur-=c;late-=c}});
+  });
   layout(d);
   d.shrunk=d.tasks.filter(function(t){return !t.done&&t.dur<t.base});
 }
@@ -1513,7 +1522,7 @@ document.addEventListener('click',function(ev){
 
 /* ---------- Speichern ---------- */
 var SKEY='tp-state',SV=3;
-var SIG=ROUTINE.map(function(r){return r.k+r.n+r.d+(r.wd||'')}).join('|');
+var SIG=ROUTINE.map(function(r){return r.k+r.n+r.d+(r.wd||'')+(r.fixed||'')}).join('|');
 function save(){
   try{
     var days={};Object.keys(S.days).forEach(function(i){var d=S.days[i];days[isoOf(dateOf(+i))]={tasks:d.tasks,drinks:d.drinks,custom:d.custom,shrunk:d.shrunk}});
