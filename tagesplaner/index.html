@@ -464,7 +464,7 @@ var ROUTINE=[
  {k:'duschen',n:'Duschen, umziehen',d:15,i:1},
  {k:'lernvor',n:'Lernen vorbereiten',d:10,i:1},
  {k:'lernen',n:LERN.names[0],d:50,i:1},
- {k:'hund',n:'Kleine Hunderunde (Lernpause)',d:10,i:1},
+ {k:'hund',n:'Mittagsrunde mit dem Hund (kurz)',d:15,i:1},
  {k:'lernen',n:LERN.names[1],d:35,i:1},
  {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
  {k:'kochen',n:'Mittagessen kochen',d:25,i:1,rid:'pfanne',sl:'m'},
@@ -481,7 +481,7 @@ var ROUTINE=[
  {k:'pause',n:'Klopause, kurz bewegen',d:5,i:0,m:1},
  {k:'kochen',n:'Abendessen kochen',d:30,i:1,rid:'lachs',sl:'a'},
  {k:'abend',n:'Abendessen',d:30,i:1},
- {k:'hund',n:'Abends Hunderunde',d:45,i:1},
+ {k:'hund',n:'Abendrunde mit dem Hund (kurz)',d:15,i:1},
  {k:'katze',n:P.cat+' abends füttern',d:10,i:1},
  {k:'freizeit',n:'Fernsehen / Zeit für mich',d:60,i:0,m:.7}
 ];
@@ -527,7 +527,7 @@ var TR_CORE={
 var TR_CALI={
   title:'Calisthenics: Körpergewicht, Start bei null',
   ziel:'Kraft aus dem eigenen Körpergewicht aufbauen: Beine, Rücken, Brust und Schultern. Alles ist leichter gemacht, zum Beispiel mit Stuhl und Tisch. Saubere Technik zählt mehr als viele Wiederholungen. Das ist die Basis für Liegestütze und Klimmzug.',
-  geraete:['Stuhl','Tisch oder Fensterbank','Stange (wenn vorhanden)','Matte'],
+  geraete:['Stuhl','Sofa oder stabiler Tisch','Matte','Handtuch'],
   blocks:[
    {n:'Aufwärmen',rounds:1,items:[
      ex('Marschieren auf der Stelle',45,15,'Geh auf der Stelle und schwing die Arme locker mit. Gleichmäßig atmen.'),
@@ -536,11 +536,11 @@ var TR_CALI={
      ex('Kniebeuge, ganz flach',30,15,'Füße schulterbreit. Nur ein kleines Stück in die Knie gehen und wieder hoch. Rücken gerade.')]},
    {n:'Hauptteil',rounds:3,items:[
      ex('Kniebeuge zum Stuhl',30,30,'Stell einen Stuhl hinter dich. Setz dich langsam darauf ab und steh wieder auf. Die Knie zeigen nach vorn, der Rücken bleibt gerade.'),
-     ex('Schräge Liegestütze am Tisch',20,40,'Hände auf die Tischkante, Körper bildet eine gerade Linie. Brust langsam zur Kante senken und wieder hochdrücken. Je höher die Hände, desto leichter.'),
+     ex('Schräge Liegestütze am Sofa',20,40,'Hände auf die Sitzfläche vom Sofa oder auf einen stabilen Tisch, Körper bildet eine gerade Linie. Brust langsam zur Sitzfläche senken und wieder hochdrücken. Je höher die Hände, desto leichter.'),
      ex('Ausfallschritt zurück',30,30,'Mach einen Schritt nach hinten und senke das hintere Knie fast zum Boden. Wieder hoch, Seite wechseln. Halte dich bei Bedarf an der Wand fest.'),
-     ex('Rudern am Tisch oder an der Stange',20,40,'Lege dich unter einen stabilen Tisch oder eine tiefe Stange. Halte dich an der Kante fest und zieh die Brust nach oben. Nur machen, wenn der Tisch sicher steht.'),
+     ex('Superman für den Rücken',20,40,'Auf den Bauch legen, Arme nach vorn. Arme und Beine gleichzeitig ein Stück anheben, kurz halten, langsam ablegen. Der Blick bleibt zum Boden.'),
      ex('Beckenheben',30,30,'Auf den Rücken, Füße aufgestellt. Po anspannen und das Becken heben. Kurz halten, langsam senken.'),
-     ex('Hang an der Stange oder Schulterblätter zusammenziehen',15,45,'Wenn du eine Stange hast: kurz hängen, Schultern aktiv nach unten ziehen. Ohne Stange: im Stehen die Schulterblätter fest zusammenziehen und halten.')]},
+     ex('Handtuch-Rudern im Stehen',20,40,'Halte ein Handtuch mit beiden Händen vor dir und zieh es kräftig auseinander. Dabei die Ellbogen nach hinten führen und die Schulterblätter zusammenziehen.')]},
    {n:'Dehnen',rounds:1,items:[
      ex('Brust dehnen',30,10,'Unterarm an den Türrahmen legen und den Oberkörper sanft wegdrehen. Seite wechseln.'),
      ex('Kindhaltung',30,10,'Hinknien, Po auf die Fersen, Arme weit nach vorn strecken. Tief atmen.'),
@@ -549,22 +549,22 @@ var TR_CALI={
   ]
 };
 var TR_FUSS={
-  title:'Fußball: Ballgefühl und Tempo, Start bei null',
-  ziel:'Ballkontrolle, Pass und Reaktion üben und dabei locker fit werden. Du brauchst nur einen Ball und eine freie Wand. Es geht nicht um Tempo, sondern um ein gutes Gefühl für den Ball. Für Torfrau gibt es am Ende eine eigene Übung.',
-  geraete:['Ball','Freie Wand','4 Flaschen oder Schuhe als Slalom'],
+  title:'Fußball: Ballgefühl und schnelle Füße',
+  ziel:'Ballgefühl, schnelle Füße und Reaktion üben und dabei locker fit werden. Alles geht zu Hause auf wenig Platz und leise. Es geht nicht um Tempo, sondern um ein gutes Gefühl für den Ball. Für Torfrau gibt es eine eigene Übung.',
+  geraete:['Ball','Etwas Platz im Zimmer','4 Schuhe oder Flaschen als Slalom'],
   blocks:[
    {n:'Aufwärmen',rounds:1,items:[
      ex('Locker traben auf der Stelle',45,15,'Auf der Stelle leicht traben, die Arme schwingen mit. Gleichmäßig atmen.'),
-     ex('Seitschritte',30,15,'Tief in die Knie, zwei Meter nach rechts schieben, dann zurück nach links. Die Füße kreuzen sich nicht.'),
+     ex('Seitschritte',30,15,'Tief in die Knie, einen Meter nach rechts schieben, dann zurück nach links. Die Füße kreuzen sich nicht.'),
      ex('Hüftkreisen',30,15,'Hände an die Hüfte, mit dem Becken große Kreise ziehen. Nach der Hälfte die Richtung wechseln.'),
      ex('Ball mit der Sohle rollen',40,15,'Roll den Ball mit der Sohle langsam vor und zurück, abwechselnd rechts und links.')]},
    {n:'Hauptteil',rounds:3,items:[
-     ex('Pass an die Wand, rechter Fuß',40,30,'Aus fünf Metern Abstand den Ball mit der Innenseite an die Wand spielen und wieder stoppen. Ruhig und genau, nicht fest.'),
-     ex('Pass an die Wand, linker Fuß',40,30,'Das Gleiche mit dem linken Fuß. Er ist schwächer, das ist normal.'),
+     ex('Ball von Fuß zu Fuß schieben',40,30,'Schieb den Ball mit der Innenseite sanft vom rechten zum linken Fuß und zurück. Stoppe ihn jedes Mal. Leise und genau.'),
+     ex('Sohle tippen im Wechsel',30,30,'Tipp mit der Sohle abwechselnd links und rechts auf den Ball, der Ball bleibt dabei am Platz. Langsam anfangen, dann schneller.'),
      ex('Ballkontrolle: Ball auf dem Fuß tippen',30,30,'Tipp den Ball abwechselnd mit der rechten und linken Fußspitze leicht an. Er muss nicht in der Luft bleiben.'),
-     ex('Slalom dribbeln',40,30,'Stell vier Flaschen im Abstand von einem Meter auf. Dribbel den Ball langsam durch, mit beiden Füßen.'),
-     ex('Reaktion: Seitschritt und kurzer Sprint',20,40,'Geh in Grundstellung, Knie weich. Zwei Seitschritte, dann 4 Meter Sprint. Danach locker zurückgehen.'),
-     ex('Torfrau: Ball fangen aus der Grundstellung',30,30,'Wirf den Ball leicht gegen die Wand und fang ihn mit beiden Händen. Bleib dabei tief in den Knien.')]},
+     ex('Slalom dribbeln im Flur oder Zimmer',40,30,'Stell vier Schuhe im Abstand von einem Meter auf. Dribbel den Ball langsam durch, mit beiden Füßen. Eng am Fuß halten.'),
+     ex('Schnelle Füße auf der Stelle',20,40,'Grundstellung, Knie weich. So schnell du kannst mit kleinen Schritten auf der Stelle trippeln. Nach 20 Sekunden ist Schluss.'),
+     ex('Torfrau: Grundstellung und Ball fangen',30,30,'Tief in den Knien, Hände vor der Brust. Wirf den Ball leicht nach oben und fang ihn mit beiden Händen. Bleib dabei tief.')]},
    {n:'Dehnen',rounds:1,items:[
      ex('Oberschenkel vorn dehnen',30,10,'Im Stehen die Ferse zum Po ziehen, an der Wand festhalten. Nach 15 Sekunden die Seite wechseln.'),
      ex('Oberschenkel hinten dehnen',30,10,'Ein Fuß vorn auf die Ferse, Oberkörper gerade nach vorn neigen. Seite wechseln.'),
@@ -608,19 +608,19 @@ var STEPS=trainSteps();
 var STEP_TOTAL=STEPS.reduce(function(a,s){return a+s.w+s.r},0);
 var WEEK=[
  ['Mo','Core','Dead Bug, Vierfüßler, Seitstütz auf den Knien, Beckenheben, Balancierbrett'],
- ['Di','Fußball','Pass an die Wand, Ballkontrolle, Slalom dribbeln, Reaktion'],
- ['Mi','Calisthenics','Kniebeuge zum Stuhl, schräge Liegestütze, Ausfallschritt, Rudern'],
+ ['Di','Fußball','Ballkontrolle, Slalom im Flur, schnelle Füße, alles zu Hause'],
+ ['Mi','Calisthenics','Kniebeuge zum Stuhl, schräge Liegestütze am Sofa, Ausfallschritt, Superman'],
  ['Do','Core','Wie am Montag, gern etwas länger halten'],
- ['Fr','Fußball','Pass an die Wand, Slalom, Reaktion, Torfrau-Fangen'],
+ ['Fr','Fußball','Ballkontrolle, Slalom, schnelle Füße, Torfrau-Fangen'],
  ['Sa','Calisthenics','Beine und Oberkörper mit dem eigenen Körpergewicht'],
  ['So','Aktive Erholung','Locker dehnen und bewegen (15 bis 20 Min.)']
 ];
 var LADDERS=[
  ['Core (Bauch & Rücken)',['Dead Bug, Vierfüßler','Seitstütz, Stütz auf Knien','Unterarmstütz voll','Bauchroller auf Knien']],
  ['Calisthenics: Liegestütze',['Schräg, Hände hoch','Schräg, Hände tiefer','Auf den Knien','Langsam ablassen']],
- ['Calisthenics: Klimmzug & Beine',['Hang und Schulterblätter','Rudern am Tisch oder an der Stange','Kniebeuge langsam','Ausfallschritte mit Pause']],
- ['Fußball: Ballgefühl',['Pass an die Wand','Ball tippen und stoppen','Slalom dribbeln','Dribbeln mit Tempo']],
- ['Fußball: Fitness',['Gehen, kurz traben','Intervalle 30/30','Sprints + Richtungswechsel','20 Min. + Sprints']],
+ ['Calisthenics: Rücken & Beine',['Superman und Handtuch-Rudern','Superman mit Halten','Kniebeuge langsam','Ausfallschritte mit Pause']],
+ ['Fußball: Ballgefühl',['Ball von Fuß zu Fuß','Ball tippen und stoppen','Slalom dribbeln','Dribbeln mit Tempo']],
+ ['Fußball: Fitness zu Hause',['Schnelle Füße 20 s','Schnelle Füße + Seitschritte','Intervalle 30/30 auf der Stelle','Längere Intervalle']],
  ['Torfrau (wenn du magst)',['Ball an die Wand, fangen','Aus Grundstellung fangen','Ball fangen + abrollen','Zwei Bälle, Reaktion']]
 ];
 var RECIPES={
