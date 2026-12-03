@@ -1,5 +1,5 @@
 /* Offline-Speicher und Mitteilungen für den Tagesplaner */
-var CACHE = 'tagesplaner-v1';
+var CACHE = 'tagesplaner-v2';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 
 self.addEventListener('install', function (e) {
@@ -21,10 +21,27 @@ self.addEventListener('fetch', function (e) {
     return r;
   }).catch(function () { return caches.match(e.request).then(function (m) { return m || caches.match('index.html'); }); }));
 });
+/* Push vom Cloudflare-Worker: immer eine sichtbare Mitteilung zeigen (iOS verlangt das) */
+self.addEventListener('push', function (e) {
+  var d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (x) { d = { title: 'Tagesplaner', body: e.data ? e.data.text() : '' }; }
+  e.waitUntil(self.registration.showNotification(d.title || 'Tagesplaner', {
+    body: d.body || '',
+    tag: d.tag || 'tp',
+    renotify: true,
+    icon: 'icon-192.png',
+    badge: 'icon-192.png',
+    data: { url: './?jetzt=1' }
+  }));
+});
+/* Antippen: App öffnen und zum aktuellen Block (Seite "Jetzt") springen */
 self.addEventListener('notificationclick', function (e) {
   e.notification.close();
-  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(function (list) {
-    if (list.length) return list[0].focus();
-    return self.clients.openWindow('./');
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+    if (list.length) {
+      list[0].postMessage({ type: 'jetzt' });
+      return list[0].focus();
+    }
+    return self.clients.openWindow('./?jetzt=1');
   }));
 });
