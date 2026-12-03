@@ -423,6 +423,7 @@ body{background:radial-gradient(900px 460px at 100% -6%,rgba(115,87,255,.17),tra
 .blk{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .blk.dragging{z-index:12;transition:none;box-shadow:0 14px 34px rgba(60,50,160,.38),0 0 0 3px var(--acc2);transform-origin:center}
 #dragtip{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;background:linear-gradient(135deg,var(--acc2),var(--acc1));color:#fff;font-family:var(--mono);font-weight:800;font-size:22px;padding:8px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(115,87,255,.5)}
+.pinic{margin-left:auto;display:inline-flex;align-items:center;opacity:.8;flex:none}.pinic .ic{width:16px;height:16px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -459,6 +460,7 @@ body{background:radial-gradient(900px 460px at 100% -6%,rgba(115,87,255,.17),tra
     <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 10h16v6a4 4 0 01-4 4H8a4 4 0 01-4-4zM2 10h2M20 10h2M9 6c0-1.500 1.500-1.500 1.500-3M14 6c0-1.500 1.500-1.500 1.500-3"/></symbol>
     <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 21h8M9 3l3 3 3-3"/></symbol>
     <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h3l2 11h10l2-8H7M9 20h.01M17 20h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 16v6M8 3h8l-1.5 6.5L18 13H6l3.5-3.5z"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
     <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></symbol>
@@ -722,9 +724,23 @@ function calc(){var bmr=10*P.w+6.25*P.h-5*P.age-161,tdee=Math.round(bmr*1.4/10)*
 function ex(n,w,r,d){return {n:n,w:w,r:r,d:d}}
 
 /* ---------- Zustand ---------- */
-var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:0,counted:false,last:'',graceWeek:'',hist:{},eatenDay:'',pend:{},eaten:{},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:realNow(),view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
+var S={meal:{f:'shake',m:'pfanne',s:'skyr',a:'lachs'},swap:{sl:'m',dev:'Alle'},streak:0,counted:false,last:'',graceWeek:'',hist:{},eatenDay:'',pend:{},fix:{},eaten:{},shop:{},notif:{meds:true,warn:true,task:true,drink:true,eat:true,train:true,shop:true,evening:true},now:realNow(),view:'jetzt',planDay:0,lapse:false,days:{},declined:{},proposal:null,curId:null,silent:true,trTab:'heute',tr:null,tpl:ROUTINE.map(function(r){return Object.assign({},r)}),scrollNow:true,mapY:null,hl:null};
 
 function mkTask(r){return {id:UID++,k:r.k,n:r.n,base:r.d,dur:r.d,imp:!!r.i,fixed:r.fixed==null?null:r.fixed,done:false,s:0,e:0,rid:r.rid||null,sl:r.sl||null,minF:r.m||.5}}
+/* Feste Uhrzeit "jeden Tag": gilt für die Routine-Aufgabe an allen Tagen. Gemerkt in S.fix (bleibt auch bei neuen Versionen). */
+function tkeyOf(r){return r.k+'|'+r.n}
+function fixOf(r){var k=tkeyOf(r);if(S.fix[k]===false)return null;if(S.fix[k]!=null)return S.fix[k];return r.fixed!=null?r.fixed:null}
+function tplFixOfKey(key){var r=S.tpl.find(function(x){return tkeyOf(x)===key});return r?fixOf(r):null}
+function backfillKeys(){Object.keys(S.days).forEach(function(k){S.days[k].tasks.forEach(function(t){if(t.tkey)return;var r=S.tpl.find(function(x){return x.k===t.k&&x.n===t.n});if(r)t.tkey=tkeyOf(r)})})}
+function applyFix(key,min,exceptId){
+  Object.keys(S.days).forEach(function(k){
+    var d=S.days[k],hit=d.tasks.filter(function(t){return t.tkey===key&&!t.done&&t.id!=exceptId});
+    if(!hit.length)return;
+    hit.forEach(function(t){t.fixed=min});
+    if(min!=null)hit.forEach(function(t){placeFixed(d,t)});
+    d.custom=true;fit(d);
+  });
+}
 function insertEv(d,e,i){
   var nt=mkTask({k:e.k||'sonst',n:e.n,d:e.d,i:e.i==null?1:e.i});
   layout(d);
@@ -738,7 +754,7 @@ function insertEv(d,e,i){
 }
 function mkDay(i){
   var iso=isoOf(dateOf(i));
-  var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(mkTask),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[],evs:[]};
+  var d={i:i,tasks:S.tpl.filter(function(r){return !r.wd||r.wd.indexOf(dateOf(i).getDay())>=0}).map(function(r){var t=mkTask(r);t.tkey=tkeyOf(r);t.fixed=fixOf(r);return t}),drinks:DRINK_T.map(function(t){return {t:t,done:false,ping:false}}),custom:false,shrunk:[],evs:[]};
   var evs=EVENTS.filter(function(e){return e.date===iso});
   evs.filter(function(e){return e.at!=null}).forEach(function(e){d.tasks.push(mkTask({k:e.k||'termin',n:e.n,d:e.d,i:1,fixed:e.at}));d.evs.push(e.n)});
   d.tasks.filter(function(t){return t.fixed!=null}).forEach(function(t){placeFixed(d,t)});
@@ -885,7 +901,7 @@ function drinkInfo(d){
 function thread(d,cur){
   layout(d);
   var done=d.tasks.filter(function(t){return t.done}),open=d.tasks.filter(function(t){return !t.done&&t!==cur});
-  var row=function(t,cls){return '<div class="tr '+cls+'" style="--c:'+col(t.k)+'"><span class="tm">'+fm(t.s)+'</span><span class="dt"></span><span class="nm">'+esc(t.n)+'<small>'+(t.e-t.s)+' Min.'+(t.imp?' · wichtig':'')+'</small></span></div>'};
+  var row=function(t,cls){return '<div class="tr '+cls+'" style="--c:'+col(t.k)+'"><span class="tm">'+fm(t.s)+'</span><span class="dt"></span><span class="nm">'+esc(t.n)+'<small>'+(t.e-t.s)+' Min.'+(t.imp?' · wichtig':'')+(t.tkey&&tplFixOfKey(t.tkey)!=null?' · fest':'')+'</small></span></div>'};
   var h='<div class="card thr"><div class="lbl">Der Tag der Reihe nach</div>';
   if(done.length)h+='<details class="thdone"><summary>Schon erledigt · '+done.length+'</summary>'+done.map(function(t){return row(t,'dn')}).join('')+'</details>';
   if(cur)h+=row(cur,'now');
@@ -996,7 +1012,7 @@ function viewPlan(){
     if(sg.gap){h+='<div class="gap" style="top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(sg.last?'Puffer bis 21:00':'Frei')+' · '+Math.round(sg.e-sg.s)+' Min.</div>';return}
     var t=sg.t,dur=Math.round(sg.e-sg.s),isCur=t===cur,isNext=t===nextT;
     h+='<div class="cap '+(t.imp?'imp':'flex')+(t.done?' done':'')+(isCur?' cur':'')+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px"><span class="ci">'+ic(t.done?'check':(TIC[t.k]||'dot'))+'</span></div>';
-    h+='<button class="blk '+frame(t)+(t.done?' done':'')+(isCur?' cur':'')+'" data-act="edit" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(isCur?'<span class="flagtag">JETZT</span>':isNext?'<span class="flagtag nx">ALS NÄCHSTES</span>':'')+'<div class="nm">'+(t.done?ic('check'):'')+'<span style="min-width:0">'+esc(t.n)+'</span></div><div class="meta"><span class="tm">'+fm(sg.s)+'–'+fm(sg.e)+' · '+dur+' Min.'+(t.dur<t.base&&!t.done?' (gekürzt)':'')+'</span>'+chip(t)+'</div></button>';
+    h+='<button class="blk '+frame(t)+(t.done?' done':'')+(isCur?' cur':'')+'" data-act="edit" data-id="'+t.id+'" style="--c:'+col(t.k)+';top:'+(r.y+3)+'px;height:'+(r.h-6)+'px">'+(isCur?'<span class="flagtag">JETZT</span>':isNext?'<span class="flagtag nx">ALS NÄCHSTES</span>':'')+'<div class="nm">'+(t.done?ic('check'):'')+'<span style="min-width:0">'+esc(t.n)+'</span>'+(t.tkey&&tplFixOfKey(t.tkey)!=null?'<span class="pinic" title="Jeden Tag zu dieser Uhrzeit">'+ic('pin')+'</span>':'')+'</div><div class="meta"><span class="tm">'+fm(sg.s)+'–'+fm(sg.e)+' · '+dur+' Min.'+(t.dur<t.base&&!t.done?' (gekürzt)':'')+'</span>'+chip(t)+'</div></button>';
   });
   rows.forEach(function(r){
     if(!r.sg.t)return;var t=r.sg.t;
@@ -1287,7 +1303,9 @@ function dragEnd(commit){
     SUPPRESS=Date.now()+600;
     if(commit){
       var d=getDay(S.planDay),t=d.tasks.find(function(x){return x.id==id});
-      if(t){t.fixed=r.st;placeFixed(d,t);d.custom=true;fit(d);renderView();toast('„'+t.n+'“ startet jetzt um '+fm(r.st)+' Uhr. Der Plan ordnet sich neu.')}
+      if(t){t.fixed=r.st;placeFixed(d,t);d.custom=true;fit(d);renderView();
+        if(t.tkey&&tplFixOfKey(t.tkey)!==r.st)openSheet('<h2>'+fm(r.st)+' Uhr</h2><p style="margin-top:0">„'+esc(t.n)+'“ startet jetzt um '+fm(r.st)+' Uhr. Soll das ab jetzt <b>jeden Tag</b> so sein? Der Plan richtet sich dann nach dieser Uhrzeit.</p><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-act="pinday" data-id="'+t.id+'" data-m="'+r.st+'">'+ic('pin')+'Ja, jeden Tag um '+fm(r.st)+' Uhr</button><button class="btn line" data-act="close">Nur heute</button></div>');
+        else toast('„'+t.n+'“ startet jetzt um '+fm(r.st)+' Uhr. Der Plan ordnet sich neu.')}
     }
   }
   DRAG=null;
@@ -1401,6 +1419,7 @@ function openEdit(id){
   openSheet('<h2>Aufgabe bearbeiten</h2><div class="field"><label for="edName">Name</label><input id="edName" type="text" value="'+esc(t.n)+'"></div>'+
    '<div class="frow"><div class="field"><label for="edStart">Start</label><input id="edStart" type="time" value="'+timeVal(Math.round(t.s))+'"></div><div class="field"><label for="edDur">Dauer in Min.</label><input id="edDur" type="number" inputmode="numeric" min="1" max="600" value="'+t.base+'"></div></div>'+
    '<div class="field"><label>Wie wichtig?</label>'+segHtml('imp',[[1,'Wichtig'],[0,'flexibel']],t.imp?1:0)+'</div>'+
+   (t.tkey?'<div class="field"><label>Diese Uhrzeit festhalten?</label>'+segHtml('pin',[[0,'Nur heute'],[1,'Jeden Tag']],tplFixOfKey(t.tkey)!=null?1:0)+'</div>':'')+
    '<div class="field"><label for="edWhen">Oder schreib, wann (z. B. „um 16 Uhr“, „nach dem Essen“, „am Nachmittag“)</label><input id="edWhen" type="text" placeholder="leer lassen = Startzeit oben"></div>'+
    '<p class="muted small" style="margin:0 0 12px">Wenn du den Start änderst, bleibt die Aufgabe zu dieser Uhrzeit fest. Der Rest des Tages rückt drumherum.</p>'+
    '<div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-act="editsave" data-id="'+t.id+'">Speichern</button>'+
@@ -1418,7 +1437,13 @@ function editSave(id){
   layout(d);var oldS=Math.round(t.s);
   t.n=n;t.imp=segVal('imp')==='1';if(du>0){t.base=du;t.dur=du}
   if(st!=null&&st!==oldS){t.fixed=st;placeFixed(d,t)}
-  d.custom=true;fit(d);closeAll();renderView();toast('Gespeichert. Der Plan wurde angepasst.');
+  var pv=segVal('pin');
+  if(t.tkey&&pv!=null){
+    var was=tplFixOfKey(t.tkey)!=null;
+    if(pv==='1'){var m=t.fixed!=null?t.fixed:Math.round(t.s);t.fixed=m;S.fix[t.tkey]=m;applyFix(t.tkey,m,t.id);toast('Fest: jeden Tag um '+fm(m)+' Uhr. Der Plan richtet sich danach.')}
+    else if(was){S.fix[t.tkey]=false;if(!(st!=null&&st!==oldS))t.fixed=null;applyFix(t.tkey,null,t.id)}
+  }
+  d.custom=true;fit(d);closeAll();renderView();if(!(pv==='1'&&t.tkey))toast('Gespeichert. Der Plan wurde angepasst.');
 }
 function openTpl(ix){
   var r=S.tpl[ix];
@@ -1505,6 +1530,10 @@ document.addEventListener('click',function(ev){
     case 'demonotify':closeAll();notify('Jetzt dran: Lernen','10:05–11:35 Uhr · wichtig','bell');break;
     case 'reset':S.meal={f:'shake',m:'pfanne',s:'skyr',a:'lachs'};S.streak=12;S.counted=false;S.eaten={shake:true};S.shop={};resetTo(9*3600+25*60);S.lapse=false;S.view='jetzt';renderView();break;
     case 'fertig':doneCurrent();break;
+    case 'pinday':
+      var pd=getDay(S.planDay),pt=pd.tasks.find(function(x){return x.id==el.dataset.id}),pm=+el.dataset.m;
+      if(pt&&pt.tkey){S.fix[pt.tkey]=pm;pt.fixed=pm;applyFix(pt.tkey,pm,pt.id);closeAll();renderView();toast('Fest: jeden Tag um '+fm(pm)+' Uhr. Der Plan richtet sich danach.')}else closeAll();
+      break;
     case 'later':laterTask(+el.dataset.i||0,el.dataset.id);break;
     case 'hair':toggleHair(+el.dataset.i||0,el.dataset.id);break;
     case 'hairpin':toggleHair(S.planDay,null);break;
@@ -1588,14 +1617,14 @@ var SIG=ROUTINE.map(function(r){return r.k+r.n+r.d+(r.wd||'')+(r.fixed||'')}).jo
 function save(){
   try{
     var days={};Object.keys(S.days).forEach(function(i){var d=S.days[i];days[isoOf(dateOf(+i))]={tasks:d.tasks,drinks:d.drinks,custom:d.custom,shrunk:d.shrunk}});
-    localStorage.setItem(SKEY,JSON.stringify({v:SV,sig:SIG,uid:UID,tpl:S.tpl,days:days,streak:S.streak,last:S.last,graceWeek:S.graceWeek,hist:S.hist,eaten:S.eaten,eatenDay:S.eatenDay,shop:S.shop,notif:S.notif,meal:S.meal,pend:S.pend,declined:S.declined}));
+    localStorage.setItem(SKEY,JSON.stringify({v:SV,sig:SIG,uid:UID,tpl:S.tpl,days:days,streak:S.streak,last:S.last,graceWeek:S.graceWeek,hist:S.hist,eaten:S.eaten,eatenDay:S.eatenDay,shop:S.shop,notif:S.notif,meal:S.meal,pend:S.pend,declined:S.declined,fix:S.fix}));
   }catch(e){}
 }
 function load(){
   try{
     var o=JSON.parse(localStorage.getItem(SKEY)||'null');if(!o||o.v!==SV)return;
     UID=Math.max(UID,o.uid||1);
-    ['streak','last','graceWeek','hist','eaten','eatenDay','shop','pend','declined'].forEach(function(k){if(o[k]!=null)S[k]=o[k]});
+    ['streak','last','graceWeek','hist','eaten','eatenDay','shop','pend','declined','fix'].forEach(function(k){if(o[k]!=null)S[k]=o[k]});
     if(o.notif)Object.assign(S.notif,o.notif);if(o.meal)S.meal=o.meal;
     if(o.sig!==SIG)return;
     if(o.tpl)S.tpl=o.tpl;
@@ -1655,7 +1684,7 @@ function exportIcs(){
 }
 
 /* ---------- Start ---------- */
-load();rollStreak();syncEvents();
+load();backfillKeys();rollStreak();syncEvents();
 if(S.eatenDay!==TODAY){S.eaten={};S.eatenDay=TODAY}
 S.now=realNow();S.curId=null;S.silent=true;
 fit(getDay(0));advance();S.silent=false;
