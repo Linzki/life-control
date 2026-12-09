@@ -1,4 +1,4 @@
-[Verse 1]
+[Verse]
 Erst kommt die Lese, die Trauben sind reif,
 beim Weißwein wird zuerst gepresst, das ist der ganze Kniff.
 Dann gärt der Saft, die Hefe macht aus Zucker Alkohol,
@@ -14,7 +14,7 @@ Rot gärt auf der Schale, dann gibt es Kraft.
 Die Farbe sitzt in der Schale, merk dir das,
 je länger sie drinbleibt, desto dunkler das Glas.
 
-[Verse 2]
+[Verse]
 Beim Rotwein kommt das Rebeln, die Beeren vom Stiel,
 sonst wird er bitter, und das ist nicht das Ziel.
 Dann Maische, das ist Saft mit Schalen und Kernen,
@@ -33,7 +33,7 @@ Rot gärt auf der Schale, dann gibt es Kraft.
 Die Farbe sitzt in der Schale, merk dir das,
 je länger sie drinbleibt, desto dunkler das Glas.
 
-[Verse 3]
+[Verse]
 Rosé kommt aus roten Trauben, die Schale bleibt nur kurz dabei,
 vier Wege führen dahin, ich zähl sie dir vorbei.
 Eins, Direktpressung, wie beim Weißwein, sofort pressen,
@@ -50,7 +50,7 @@ leicht vierzehn bis sechzehn, wie man sagt.
 Weißwein schwer zehn bis zwölf, leicht acht bis zehn Grad,
 Schaumwein sechs bis acht Grad, das ist das Serviermaß.
 
-[Verse 4]
+[Verse]
 Wein und Speisen, erst die Aromen, dann Harmonie oder Gegensatz,
 neunzig Prozent riechen wir, das ist der große Schatz.
 Acht Geruchsklassen, hör gut zu:
@@ -74,7 +74,7 @@ im Zweifel steht der Wein zurück,
 nappieren, frappieren, chambrieren,
 das sind die Fachwörter, merk dir das Stück.
 
-[Verse 5]
+[Verse]
 Im Piemont macht Nebbiolo fünf Weine,
 Barolo und Barbaresco, Roero, Gattinara,
 Ghemme dazu,
@@ -103,7 +103,7 @@ Nur Asti und Pet Nat gären einmal, das ist die Ausnahme,
 drei, sechs, zwölf, siebzehn, zweiunddreißig,
 fünfzig, die Süße in der Reihe, ohne Gnade.
 
-[Verse 6]
+[Verse]
 Flaschengärung: Pressen, erste Gärung,
 Cuvée, Tirage, Zucker plus Hefe vor der zweiten Gärung,
 zweite Gärung in der Flasche, Rütteln,
@@ -137,7 +137,7 @@ Blanc de Blancs aus weißen Trauben,
 Blanc de Noirs aus blauen, weiß gekeltert,
 Millésime ein Jahrgang, das gilt.
 
-[Verse 7]
+[Verse]
 Likör heißt Zucker rein, mindestens hundert Gramm pro Liter und fünfzehn Prozent Alkohol,
 Cassis vierhundert, Enzian achtzig,
 das sind die Ausnahmen, ohne Wohl und Weh.
@@ -164,31 +164,113 @@ Vorlauf und Nachlauf weg, hör auf!
 Die Hefe schafft nur achtzehn Prozent,
 für mehr braucht man die Destillation, das ist das Fundament.
 
-[Verse 8]
-Fünfundsechzig Grad Vorlauf, Methanol, giftig, weg,
-achtundsiebzig Komma drei Mittellauf, Ethanol, das ist der Zweck.
-Achtzig bis hundert Grad Nachlauf, Fuselöle und Wasser, wieder weg,
-Raubbrand dreißig Prozent, Feinbrand sechzig bis siebzig, ohne Dreck.
-Auf vierzig bis fünfundvierzig Prozent verdünnen,
-abfüllen, in der Flasche reift nichts mehr,
-Pot Still einzeln mit Pausen, Patent Still durchgehend,
-das ist die Kehr.
-Malt Whisky aus gemälzter Gerste,
-Torf, zweimal Pot Still, mindestens drei Jahre,
-Grain aus Getreide im Patent Still,
-Blend ist der Verschnitt, das ist das Wahre.
-Bourbon mindestens einundfünfzig Prozent Mais,
-neue ausgekohlte Fässer,
-Tennessee mit Ahornholzkohle, Canadian leicht,
-nur Patent Still, mindestens drei Jahre,
-das ist besser.
-Wodka neutral, Gin Wacholder, Cognac aus Ugni Blanc, zweimal gebrannt,
-Armagnac aus der Gascogne, V.S. zwei Jahre,
-V.S.O.P. vier, X.O. zehn, so ist es genannt.
-Rum aus Zuckerrohr, mindestens siebenunddreißig Komma fünf Prozent,
-Tequila aus blauer Agave, Jalisco, Mezcal rauchig, wie man es kennt.
+[Verse]
+Fünfundsechzig Grad, da kommt der Vorlauf raus,
+Methanol, giftig, der Teil fliegt aus.
+Achtundsiebzig Komma drei, der Mittellauf,
+reines Ethanol, das fangen wir auf.
+Achtzig bis hundert Grad, der Nachlauf, schlecht,
+Fuselöle und Wasser, das ist nicht recht.
+Raubbrand, das erste Brennen, dreißig Prozent,
+Feinbrand, das zweite, sechzig bis siebzig, so wird's genennt.
 
-[Verse 9]
+[Verse]
+Sieben Schritte: Maischen und Gären, dann Destillieren,
+Verfahren wählen, dann Reifen, nicht verlieren.
+Verschneiden, dann auf vierzig bis fünfundvierzig Prozent verdünnen,
+abfüllen, in der Flasche reift nichts mehr, das ist das Ende vom Gewinnen.
+Unverdünnt heißt Cask Strength, so steht es im Buch,
+Pot Still einzeln mit Pausen, für Obstbrand, Malt Whisky, Cognac, das ist der Spruch.
+Patent Still, die Kolonne, läuft durch, schnell und industriell,
+für Grain Whisky und Armagnac, das merkst du dir schnell.
+
+[Verse]
+Scotch Whisky, drei Arten, hör gut zu,
+Malt, Grain und Blend, das merkst du im Nu.
+Malt, hundert Prozent gemälzte Gerste, über Torffeuer gedarrt,
+zweimal im Pot Still destilliert, mindestens drei Jahre in gebrauchten Eichenfässern, das ist die Art.
+Grain, verschiedene Getreidesorten, im Patent Still, zum Verschneiden,
+Blend, der Verschnitt aus Malt und Grain, die beiden bleiben.
+Mälzen, Gerste keimen lassen, Darren mit Torfrauch,
+Schroten, Maischen, Würze, Gärung im Washback auch.
+Der Wash hat sechs bis acht Prozent, dann Wash Still, dann Spirit Still,
+PPM, Phenole pro Million, zeigt, wie rauchig er sein will.
+Glenfiddich, Lagavulin, Talisker, Laphroaig, Aberlour, Bowmore, Johnnie Walker,
+vier Zentiliter im Nosingglas, das ist der Service-Anker.
+
+[Verse]
+Bourbon aus den USA, mindestens einundfünfzig Prozent Mais,
+neue ausgekohlte Fässer, meist Sour-Mash, das ist der Preis.
+Straight Bourbon, mindestens zwei Jahre im Fass,
+Tennessee, nur dort gemacht, mit Ahornholzkohle, ohne Spaß.
+Das ist das Lincoln-County-Verfahren, Jack Daniel's und Georg Dickel,
+Kentucky Straight, nur dort erzeugt, mindestens ein Jahr im Fass, kein Wickel.
+Rye mindestens einundfünfzig Prozent Roggen, Wheat einundfünfzig Weizen,
+Corn mindestens achtzig Prozent Mais, das ist der Reim, wir feilen.
+Canadian aus Roggen, Mais, Weizen und Gerste, nur im Patent Still,
+mindestens drei Jahre, leicht, für Mixgetränke, wie man's will.
+Canadian Club, Crown Royal, Japan ist Weltspitze, meist Blends mit Mizunara-Eiche,
+Irish aus Gerste, Jameson, das ist die Weiche.
+
+[Verse]
+Wodka, die neutralste Spirituose an der Bar,
+Roggen, Weizen, Kartoffel, Getreide, das ist klar.
+Zwei bis vier Zentiliter, eisgekühlt oder sechs bis acht Grad,
+Eastern Style aus Polen und Russland mit Roggen, das ist der Pfad.
+Western Style aus Weizen, mehrfach destilliert, rein,
+Flavoured mit Früchten und Gewürzen, Premium, fein.
+Stolichnaya, Beluga aus Russland, Chopin, Belvedere aus Polen,
+Absolut aus Schweden, das sind die Marken, die wir kennen sollen.
+Gin hat den Wacholder als Hauptaromaträger,
+Neutralalkohol mit sechsundneunzig Prozent auf sechzig verdünnt, das macht ihn schärfer.
+Dazu sechs bis zwölf Botanicals, Koriander, Anis,
+Mazeration oder Perkolation, danach destillieren, so ist es bewiesen.
+Siebzehnhundertzwanzig bis fünfzig die Gin Craze, der Patent Still macht ihn rein,
+Chinin plus Gin, Marinesoldaten in Indien, Vorläufer vom Gin Tonic, das ist fein.
+Wodka neutral, Gin Wacholder, im Tumbler mit Eis,
+Bombay Sapphire aus England, das ist der Beweis.
+
+[Verse]
+Cognac aus der Charente, Ugni Blanc ist die Sorte,
+Charentaiser Brennblase, zweimal über offenem Feuer, das ist die Sorte, die man lobt.
+Mindestens zwei Jahre in Eichenfässern aus Limousin oder Tronçais,
+Fine Champagne, mindestens fünfzig Prozent Grande Champagne, der Rest Petite, das ist der Weg.
+Armagnac aus der Gascogne, aus Weißwein, mindestens zwei Jahre im Holzfass,
+mindestens vierzig Prozent Volumen, Ugni Blanc, Folle Blanche, Colombard und Baco zweiundzwanzig A, das ist das Maß.
+V.S. mindestens zwei Jahre, V.S.O.P. mindestens vier, X.O. mindestens zehn,
+Brandy de Jerez im Sherryfass, Solera, Brandy de Penedès, Asbach, deutscher Weinbrand, so ist es zu lesen.
+Cognac zwei bis vier Zentiliter, bei Raumtemperatur im Schwenker oder Cognacglas,
+Brandy hat den Rohstoff Wein, und aus Trester wird Grappa, das ist das Maß.
+
+[Verse]
+Rum aus Zuckerrohrsaft, Zuckerrohrsirup oder Melasse,
+mindestens siebenunddreißig Komma fünf Prozent, das ist die Klasse.
+Karibik, Kuba, Jamaika, Bacardi, gegründet achtzehnhundertzweiundsechzig,
+weißer Rum acht bis zehn Grad, dunkler achtzehn, das ist wichtig.
+Tequila aus blauer Weber-Agave, Jalisco in Mexiko,
+hundert Prozent Agave oder Mixto mit mindestens achtzig, so.
+Agaven gehören zur Kakteenfamilie, Mezcal aus dreißig Arten, meist Espadin,
+Agavenherzen in Erdgruben gedämpft, rauchig, erdig, mit Raupe drin.
+Zwei bis vier Zentiliter, Tequila und Mezcal sechs bis acht Grad,
+Reposado zehn bis zwölf, Añejo Raumtemperatur, das ist der Grad.
+Sangrita, Orangen- und Tomatensaft, Limette mit Salz, Orange mit Zimt,
+das sind die Trinkvarianten, wie man sie trinkt.
+
+[Verse]
+Der Steckbrief: Scotch Gerste Schottland, Irish Gerste Irland, Jameson,
+Bourbon Mais USA, Jim Beam, Canadian Crown Royal, Japanese Suntory, so geht's schon.
+Rum Zuckerrohr Karibik Bacardi, Tequila blaue Agave Jalisco Jose Cuervo,
+Mezcal verschiedene Agaven, Del Maguey, so sagt man es zuvor.
+Wodka Russland, Polen, Absolut, Gin Getreide und Wacholder, England, Bombay Sapphire,
+Cognac Wein Frankreich, Armagnac Gascogne, Janneau, so steht es in den Listen.
+Grappa aus Trester, Italien, Grappaglas, zwei Zentiliter,
+Obstbrand aus vergorener Obstmaische, Österreich, Grappaglas, zwei Zentiliter.
+Obstgeist aus Alkohol und Obstmazerat, Obstbrandglas, zwei Zentiliter,
+Nosingglas für Whisky und Tequila, Tumbler für Gin mit Eis, on the rocks, das ist der Dreh.
+Shotglas für Wodka und Tequila, Cognacglas oder Schwenker, Grappaglas,
+das war der Spirituosenteil, jetzt hast du alles, das ist das Maß.
+
+[Verse]
 Vier Bestandteile: Base stark, Modifier verändert,
 Filler verlängert, Additiv dekoriert,
 Sour zwei zu eins zu eins, zwei Zentiliter Base,
@@ -207,7 +289,7 @@ nie mit bloßen Händen,
 Gläser bis einen Zentimeter unter den Rand füllen,
 dann kann nichts verschwenden.
 
-[Verse 10]
+[Verse]
 Arabica im Hochland, fein, Robusta im Tiefland, kräftig, mehr Koffein,
 Röstrommel zweihundert Grad, sofort kühlen, dann ist er fein.
 Tee aus Camellia sinensis, Schwarztee: Welken,
@@ -219,7 +301,7 @@ Kakao: Bohne, rösten, brechen, mahlen, Butter und Pulver,
 Forastero neunzig Prozent, Criollo edel,
 Trinitario eine Kreuzung, das ist nicht schwer.
 
-[Verse 11]
+[Verse]
 Alkoholfrei bis null Komma fünf,
 alkaloidhaltig sind Kaffee, Kakao,
 Tee,
@@ -243,4 +325,3 @@ Weiß wird erst gepresst, dann gärt der Saft,
 Rot gärt auf der Schale, dann gibt es Kraft.
 Die Farbe sitzt in der Schale, merk dir das,
 je länger sie drinbleibt, desto dunkler das Glas.
-
