@@ -1,0 +1,47 @@
+[Chorus]
+Buonasera, mi chiamo Lina,
+Guten Abend, ich heiße Lina.
+Prego, mi segua, ecco il suo posto,
+Bitte folgen Sie mir, hier ist Ihr Platz.
+Cosa le posso portare?
+Was darf ich Ihnen bringen?
+
+[Verse]
+Buonasera, mi chiamo Lina.
+Guten Abend, ich heiße Lina.
+Sono al terzo anno di apprendistato come cameriera di sala.
+Ich bin im dritten Lehrjahr als Restaurantfachfrau.
+Lavoro all'hotel Jagdhof a Laces, in Val Venosta.
+Ich arbeite im Hotel Jagdhof in Latsch im Vinschgau.
+È un hotel a quattro stelle superior, un hotel sportivo con spa.
+Es ist ein Vier-Sterne-Superior Sport- und Spa-Hotel.
+La sera serviamo un menù di cinque portate.
+Abends servieren wir ein Fünf-Gänge-Menü.
+Offriamo cucina altoatesina e mediterranea.
+Wir bieten Südtiroler und mediterrane Küche.
+Servo gli ospiti ai tavoli, preparo le bevande al bar, e consiglio vini e piatti.
+Ich bediene die Gäste am Tisch, bereite Getränke an der Bar zu und empfehle Weine und Gerichte.
+Mi piace il mio lavoro perché incontro persone di tutto il mondo.
+Mir gefällt meine Arbeit, weil ich Menschen aus aller Welt treffe.
+
+[Verse]
+Buonasera, benvenuto, benvenuta!
+Guten Abend, willkommen, zum Mann benvenuto, zur Frau benvenuta.
+Prego, mi segua.
+Bitte folgen Sie mir.
+Prego, si accomodi al bar.
+Bitte nehmen Sie an der Bar Platz.
+Ecco il suo posto.
+Hier ist Ihr Platz.
+Cosa le posso portare?
+Was darf ich Ihnen bringen?
+Posso consigliarle qualcosa?
+Darf ich Ihnen etwas empfehlen?
+
+[Chorus]
+Buonasera, mi chiamo Lina,
+Guten Abend, ich heiße Lina.
+Prego, mi segua, ecco il suo posto,
+Bitte folgen Sie mir, hier ist Ihr Platz.
+Cosa le posso portare?
+Was darf ich Ihnen bringen?

@@ -1,0 +1,83 @@
+[Chorus]
+Name, vintage, producer, grape, colour,
+Name, Jahrgang, Produzent, Rebsorte, Aussehen,
+smell, taste, price, and food that goes well with it.
+Geruch, Geschmack, Preis, und die passenden Speisen.
+
+[Verse]
+One, the name: Here we have a Lagrein.
+Two, the vintage: The vintage is 2022.
+Three, the producer: It comes from the Merano winery, or from the Elena Walch estate.
+Four, the grape: The grape variety is one hundred percent Lagrein, a native grape of South Tyrol.
+Five, the colour: It has a deep ruby red colour. For white wine: The colour goes from golden to greenish.
+Six, the smell: It smells of cherries and blackberries.
+Seven, the taste: It's dry, full-bodied and well balanced on the palate.
+Eight, the price: It costs thirty-eight euros, but it is worth the price.
+Nine, the food: It goes well with red meat and game.
+Die neun Schritte: Name, Jahrgang, Produzent, Rebsorte, Aussehen, Geruch, Geschmack, Preis, Speisen.
+
+[Verse]
+Lagrein, red: deep ruby to purple, cherry, blackberries, dark chocolate, leather, full-bodied, soft tannins. With red meat, game, mature cheese.
+Vernatsch or Schiava, red: light, bright red, almonds, cherries, raspberries, light-bodied, fruity, low tannins. With Speck, Schlutzkrapfen, light meat.
+Blauburgunder or Pinot Noir, red: pale ruby red, raspberries, strawberries, tobacco, elegant, fine. With poultry, veal, mushrooms.
+Gewürztraminer, white: golden yellow, lychee, roses, cloves, honeydew melon, aromatic, full. With spicy food, Asian dishes, cheese.
+Weißburgunder or Pinot Blanc, white: pale yellow, greenish, apple, quince, lemon, fresh, lively acidity. With fish, starters, light pasta.
+
+[Chorus]
+Name, vintage, producer, grape, colour,
+Name, Jahrgang, Produzent, Rebsorte, Aussehen,
+smell, taste, price, and food that goes well with it.
+Geruch, Geschmack, Preis, und die passenden Speisen.
+
+[Verse]
+One, South Tyrol is one of the smallest wine regions in Italy, but very famous for quality.
+Two, almost all wines are DOC wines, about ninety-eight percent.
+Three, the climate is special: Alpine and Mediterranean, around three hundred days of sun, warm days and cool nights.
+Four, about twenty different grape varieties grow here, more white than red.
+Five, vineyards grow from about two hundred to one thousand metres, often on steep slopes.
+California, reason one: the sunny, warm climate with cool winds from the Pacific Ocean.
+Reason two: famous regions like Napa Valley and Sonoma.
+Reason three: California produces most of the wine in the USA and is known for modern winemaking.
+
+[Verse]
+Amarone is a famous red wine from Verona, made from Corvina, Rondinella and Molinara.
+The grapes are dried for three to four months and lose about thirty percent of their water.
+Fermentation takes forty-five days, then the wine ages for two to six years.
+It is called a meditation wine because you enjoy it slowly.
+Grape variety, vintage, estate, winery, vineyard.
+Rebsorte, Jahrgang, Weingut, Kellerei, Weinberg.
+Dry, semi-sweet, full-bodied, fruity, acidity.
+Trocken, lieblich, vollmundig, fruchtig, Säure.
+Label, cork, corkscrew, ice bucket, corked.
+Etikett, Korken, Korkenzieher, Sektkühler, verkorkt.
+Raspberries, honey, apple, peach, elderflower, mint, sparkling wine, roses, orange peel, figs, cinnamon, raisins or sultanas, wood, pepper.
+Aromenwörter: Himbeeren, Honig, Apfel, Pfirsich, Holunderblüte, Minze, Schaumwein, Rosen, Orangenschale, Feigen, Zimt, Rosinen, Holz, Pfeffer.
+
+[Chorus]
+Name, vintage, producer, grape, colour,
+Name, Jahrgang, Produzent, Rebsorte, Aussehen,
+smell, taste, price, and food that goes well with it.
+Geruch, Geschmack, Preis, und die passenden Speisen.
+
+[Verse]
+Could we talk to the sommelier?
+Of course. May I recommend something to drink?
+Yes, please. We don't know much about wine.
+What have you chosen as a main course?
+The veal fillet and the trout.
+Excellent choice! Do you prefer red or white wine?
+What would you say?
+I would suggest a bottle of our Gewürztraminer. It goes well with fish and veal.
+Is that a local wine?
+Yes, it is a native grape variety of South Tyrol. It comes from the Elena Walch estate, the vineyards are in Kaltern.
+The colour goes from golden to greenish. It smells of lychee and roses, with a hint of nutmeg.
+How much is the bottle?
+It is not very cheap, but worth the price. It costs fifty-four euros.
+We'll take it.
+Thank you. Enjoy your dinner!
+
+[Chorus]
+Name, vintage, producer, grape, colour,
+Name, Jahrgang, Produzent, Rebsorte, Aussehen,
+smell, taste, price, and food that goes well with it.
+Geruch, Geschmack, Preis, und die passenden Speisen.
