@@ -1,0 +1,54 @@
+[Chorus]
+Origin, type, preparation, serving, recommendation,
+Herkunft, Art, Zubereitung, Servieren, Empfehlung,
+It's made of, it's served with, I highly recommend it.
+Es besteht aus, es wird serviert mit, ich empfehle es sehr.
+
+[Verse]
+Step one, origin: It's a typical Italian dish, or a typical South Tyrolean dish.
+Schritt eins, Herkunft.
+Step two, type: It's served as a starter, as a main course or as a dessert.
+Schritt zwei, Art des Gerichts.
+Step three, preparation: It's made of, it's stuffed with, it's baked, grilled or deep-fried.
+Schritt drei, Zubereitung: gemacht aus, gefüllt mit, gebacken, gegrillt oder frittiert.
+Step four, serving: It's served with, it's sprinkled with, it's topped with.
+Schritt vier, Servieren: serviert mit, bestreut mit, belegt mit.
+Step five, extra: I highly recommend it. Many of our regulars can't get enough of it.
+Schritt fünf, Empfehlung: Ich empfehle es sehr. Viele Stammgäste können nicht genug davon bekommen.
+
+[Verse]
+Starter: Vitello tonnato. It's a typical Italian dish. It's served as a starter. It's made of thinly sliced cooked veal. It's topped with a creamy tuna sauce and capers. It's a traditional dish that you have to try at least once.
+Main course: Lasagne. It's prepared with layers of pasta sheets, meat ragout and béchamel sauce and baked in the oven. It's sprinkled with Parmesan cheese. I really recommend it because it's my favourite dish.
+Dessert: Panna cotta. It's made of cream, sugar and vanilla. It's topped with chocolate sauce. It's a classic dessert that many of our guests love.
+Vorspeise Vitello tonnato aus dünn geschnittenem Kalb mit Thunfischsauce und Kapern. Hauptgang Lasagne aus Nudelplatten, Ragout und Béchamel, im Ofen gebacken, mit Parmesan bestreut. Dessert Panna cotta aus Sahne, Zucker und Vanille mit Schokoladensauce.
+
+[Chorus]
+Origin, type, preparation, serving, recommendation,
+Herkunft, Art, Zubereitung, Servieren, Empfehlung,
+It's made of, it's served with, I highly recommend it.
+Es besteht aus, es wird serviert mit, ich empfehle es sehr.
+
+[Verse]
+Schlutzkrapfen: half-moon ravioli stuffed with spinach and ricotta, served in melted butter with Parmesan and chives.
+Speckknödel: bread dumplings with bacon, in broth or with salad.
+Spinatknödel: spinach dumplings with melted butter and Parmesan.
+Tiroler Gröstl: pan-fried potatoes with beef and onions, served with a fried egg.
+Gerstsuppe: barley soup with vegetables and smoked ham.
+Speckbrettl: South Tyrolean bacon platter with bread and gherkins.
+Kaiserschmarrn: shredded pancake with raisins and icing sugar, served with cranberry jam.
+Apfelstrudel: apple strudel with vanilla sauce.
+Trout, salmon, tuna, pikeperch, sea bass, prawns, squid, mussels.
+Forelle, Lachs, Thunfisch, Zander, Wolfsbarsch, Garnelen, Tintenfisch, Muscheln.
+Grilled, baked, roasted, deep-fried, steamed, braised, boiled, breaded.
+Gegrillt, gebacken, gebraten, frittiert, gedämpft, geschmort, gekocht, paniert.
+Auf der englischen Speisekarte schreibst du groß: das erste Wort, Namen, Orte, Nationalitäten wie Italian und South Tyrolean, Tage, Monate und Marken.
+Klein schreibst du Lebensmittel und allgemeine Wörter wie beef, apple, soup und whisky.
+Einen Bindestrich setzt du, wenn das Adjektiv vor dem Nomen steht: deep-fried calamari, sugar-free coffee.
+Dialekt-Namen bleiben: Schlutzer, Gröstl, Schmarrn.
+Das Datum schreibst du so: Thursday, 17 December 2026.
+
+[Chorus]
+Origin, type, preparation, serving, recommendation,
+Herkunft, Art, Zubereitung, Servieren, Empfehlung,
+It's made of, it's served with, I highly recommend it.
+Es besteht aus, es wird serviert mit, ich empfehle es sehr.

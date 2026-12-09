@@ -1,0 +1,85 @@
+===== LIEDTEXT =====
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Verse]
+Erst analysierst du die Aromen von Wein und Speise.
+Dann entscheidest du: Harmonie oder Gegensatz.
+Dann wählst du die passende Kombination.
+Neunzig Prozent von dem, was wir schmecken, riechen wir.
+Acht Geruchsklassen: blumig, fruchtig, pflanzlich, würzig,
+karamellisiert, rauchig, mikrobiologisch, erdig.
+Runde Anteile sind Alkohol, Fett, Süße und Kohlenhydrate.
+Spitze Anteile sind Säure, Extrakt und Tannin.
+
+[Verse]
+Bei Harmonie nicht empfehlenswert sind vier Kombinationen:
+säurereicher Wein mit Säure im Essen,
+mineralischer Wein mit salzigen Speisen,
+trockener Wein mit süßen Speisen,
+tanninreicher Wein mit rohem Eiweiß.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Verse]
+Das verstärkt sich gegenseitig:
+süß mit süß, salzig mit salzig, salzig mit sauer,
+sauer mit sauer, sauer mit bitter, bitter mit bitter.
+Das überdeckt sich:
+Speise süß mit Getränk salzig, süß mit bitter, süß mit sauer, salzig mit bitter.
+Grün verstärkt, rot überdeckt.
+
+[Verse]
+Die Wirkung der Speisen auf den Wein:
+Säure verträgt sich nicht mit säurereichem Wein.
+Süßes passt zu noch süßerem Wein, und Süße braucht Säure als Gegengewicht.
+Salziges verstärkt andere Aromen und passt zu fruchtigen, süßlichen Weinen.
+Scharfes wird durch Alkohol und Gerbstoff noch schärfer,
+leichte, fruchtsüße Weine machen es harmonischer.
+Bitteres wird mit Gerbstoff noch bitterer.
+Fett passt sehr gut zu gerbstoffreichen Weinen.
+Gemüse passt besser zu Weißwein.
+
+[Verse]
+Die Reihenfolge der Weine im Menü:
+hell vor dunkel, leicht vor schwer, jung vor alt,
+trocken vor restsüß, einfach vor exklusiv.
+Bei Sauce stimmst du den Wein auf die Sauce ab.
+Zarte, gedünstete Speisen brauchen leichte Weine.
+Käse: Tannin plus Käse-Eiweiß ist unangenehm, Hartkäse passt besser als Weichkäse.
+Nappieren heißt: mit Sauce überziehen.
+Frappieren heißt: rasch herunterkühlen.
+Chambrieren heißt: kalten Rotwein auf Zimmertemperatur bringen, etwa sechzehn bis achtzehn Grad.
+
+[Bridge]
+Merkzettel: erst die Aromen analysieren, dann Harmonie oder Gegensatz, dann die Kombination wählen.
+Neunzig Prozent riechen wir, acht Geruchsklassen.
+Verstärken: süß mit süß, salzig mit salzig, salzig mit sauer, sauer mit sauer, sauer mit bitter, bitter mit bitter.
+Überdecken: süß mit salzig, süß mit bitter, süß mit sauer, salzig mit bitter.
+Hell vor dunkel, leicht vor schwer, jung vor alt, trocken vor süß, einfach vor exklusiv.
+Nappieren, frappieren, chambrieren, und im Zweifel steht der Wein zurück.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+===== STIL =====
+German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
+
+===== VIDEO-PROMPT =====
+Erklärvideo Querformat realistischer 3D Look ohne Menschen ohne Text im Bild Kamera zeigt Gegenstände und Abläufe außen und im Querschnitt von innen in Liedreihenfolge Teller und Glas Waage im Gleichgewicht Duftwolken steigen auf runde Kugeln und spitze Zacken im Mund Geschmack verstärkt sich oder überdeckt sich als Pfeile Gerbstoff bindet Fett Weinfolge als Treppe Sauce überzieht Fleisch Rotwein erwärmt im Raum

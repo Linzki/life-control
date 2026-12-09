@@ -1,0 +1,55 @@
+[Chorus]
+Uno l'origine, due il tipo, tre la preparazione,
+Eins die Herkunft, zwei die Art, drei die Zubereitung,
+quattro il servizio, cinque l'extra: Glielo consiglio!
+vier das Servieren, fünf die Empfehlung: Ich empfehle es Ihnen!
+
+[Verse]
+Uno, l'origine: È un piatto tipico italiano, altoatesino.
+Eins, Herkunft: Es ist ein typisch italienisches oder Südtiroler Gericht.
+Due, il tipo: Si serve come antipasto, primo, secondo, dolce.
+Zwei, die Art: Vorspeise, erster Gang, zweiter Gang, Dessert.
+Tre, la preparazione: È fatto con, è ripieno di, è cotto al forno, alla griglia, fritto.
+Drei, Zubereitung: gemacht aus, gefüllt mit, im Ofen gebacken, gegrillt, frittiert.
+Quattro, il servizio: È servito con, è cosparso di, è guarnito con.
+Vier, Servieren: serviert mit, bestreut mit, garniert mit.
+Cinque, l'extra: Glielo consiglio! È la specialità della casa. Piace molto ai nostri ospiti.
+Fünf, Extra: Ich empfehle es Ihnen. Es ist die Spezialität des Hauses. Es gefällt unseren Gästen sehr.
+Attenzione: fatto, fatta, fatti, fatte. Maschile, femminile, plurale.
+Achtung: fatto männlich, fatta weiblich wie la panna cotta, fatti oder fatte in der Mehrzahl wie le lasagne und i canederli.
+
+[Verse]
+Antipasto: Vitello tonnato. È un piatto tipico piemontese. È fatto con fettine sottili di vitello, coperto da una salsa di tonno e guarnito con capperi. È un classico da provare!
+Vorspeise: Vitello tonnato. Ein typisches Piemonteser Gericht aus dünnen Kalbsscheiben, mit Thunfischsauce und Kapern. Ein Klassiker zum Probieren.
+Primo: Lasagne. Sono fatte con strati di pasta, ragù e besciamella e cotte al forno. Sono cosparse di parmigiano. Le consiglio: sono il mio piatto preferito!
+Erster Gang: Lasagne aus Nudelplatten, Ragù und Béchamel, im Ofen gebacken und mit Parmesan bestreut. Mein Lieblingsgericht.
+Dolce: Panna cotta. È fatta con panna, zucchero e vaniglia. È servita con salsa al cioccolato. Piace molto ai nostri ospiti.
+Dessert: Panna cotta aus Sahne, Zucker und Vanille, serviert mit Schokoladensauce.
+
+[Chorus]
+Uno l'origine, due il tipo, tre la preparazione,
+Eins die Herkunft, zwei die Art, drei die Zubereitung,
+quattro il servizio, cinque l'extra: Glielo consiglio!
+vier das Servieren, fünf die Empfehlung: Ich empfehle es Ihnen!
+
+[Verse]
+Schlutzkrapfen: mezzelune ripiene di spinaci e ricotta.
+Halbmond-Teigtaschen mit Spinat und Ricotta.
+Speckknödel: canederli allo speck. Spinatknödel: canederli agli spinaci.
+Tiroler Gröstl: Gröstl tirolese, patate e carne rosolate.
+Angebratene Kartoffeln und Fleisch.
+Gerstsuppe: zuppa d'orzo. Speckbrettl: tagliere di speck.
+Kaiserschmarrn: Kaiserschmarrn oder frittata dolce. Apfelstrudel: strudel di mele.
+La trota, il salmone, il tonno, il lucioperca, il branzino, i gamberi, i calamari, le cozze.
+Forelle, Lachs, Thunfisch, Zander, Wolfsbarsch, Garnelen, Tintenfisch, Muscheln.
+Alla griglia, al forno, arrosto, fritto, al vapore, brasato, bollito oder lesso, impanato.
+Gegrillt, im Ofen gebacken, gebraten, frittiert, gedämpft, geschmort, gekocht, paniert.
+Auf der Speisekarte schreibst du nur das erste Wort groß.
+Al, alla, allo, ai bedeuten mit für den Geschmack: spaghetti al pomodoro, risotto ai funghi, canederli allo speck.
+Con bedeutet mit für die Beilage: trota con patate. Di bedeutet aus: zuppa di pesce.
+
+[Chorus]
+Uno l'origine, due il tipo, tre la preparazione,
+Eins die Herkunft, zwei die Art, drei die Zubereitung,
+quattro il servizio, cinque l'extra: Glielo consiglio!
+vier das Servieren, fünf die Empfehlung: Ich empfehle es Ihnen!

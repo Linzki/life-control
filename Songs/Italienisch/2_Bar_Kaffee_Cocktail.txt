@@ -1,0 +1,55 @@
+[Chorus]
+Preferisce qualcosa di forte o di delicato?
+Möchten Sie etwas Starkes oder etwas Mildes?
+Le consiglio un espresso, le consiglio un Mojito.
+Ich empfehle Ihnen einen Espresso, ich empfehle Ihnen einen Mojito.
+Ecco il suo Mojito. Salute!
+Hier ist Ihr Mojito. Zum Wohl!
+
+[Verse]
+Preferisce qualcosa di forte o di delicato?
+Möchten Sie etwas Starkes oder etwas Mildes?
+Le consiglio un espresso, è corto e forte, con una bella crema dorata.
+Ich empfehle einen Espresso, kurz und kräftig, mit goldener Crema.
+Il cappuccino è un espresso con latte caldo e schiuma di latte.
+Der Cappuccino ist Espresso mit heißer Milch und Milchschaum, je ein Drittel.
+Il latte macchiato si serve in un bicchiere alto: latte caldo, schiuma e un espresso.
+Der Latte macchiato kommt im hohen Glas, mit drei Schichten.
+Prima macino il caffè e lo premo.
+Zuerst mahle ich den Kaffee und tampe ihn.
+L'espresso esce in circa venticinque secondi.
+Der Espresso läuft etwa fünfundzwanzig Sekunden.
+Adesso monto il latte.
+Jetzt schäume ich die Milch auf.
+Ecco il suo cappuccino. Zucchero?
+Hier ist Ihr Cappuccino. Zucker?
+
+[Verse]
+Mojito: rum bianco, menta fresca, lime, zucchero di canna, soda. Fresco e dissetante.
+Weißer Rum, frische Minze, Limette, Rohrzucker, Soda. Frisch und durstlöschend.
+Caipirinha: cachaça, lime, zucchero di canna, ghiaccio tritato. Fresco e aspro.
+Cachaça, Limette, Rohrzucker, zerstoßenes Eis. Frisch und sauer.
+Margarita: tequila, triple sec, succo di lime, bordo di sale.
+Tequila, Triple Sec, Limettensaft, Salzrand.
+Piña Colada: rum bianco, succo d'ananas, crema di cocco. Dolce e cremoso.
+Weißer Rum, Ananassaft, Kokoscreme. Süß und cremig.
+Espresso Martini: vodka, liquore al caffè, espresso, sciroppo di zucchero.
+Wodka, Kaffeelikör, Espresso, Zuckersirup.
+Cosmopolitan: vodka, triple sec, succo di mirtillo rosso, lime.
+Wodka, Triple Sec, Cranberrysaft, Limette.
+Old Fashioned: bourbon, zolletta di zucchero, Angostura, scorza d'arancia.
+Bourbon, Zuckerwürfel, Angostura, Orangenschale.
+Preferisce qualcosa di dolce o di rinfrescante?
+Möchten Sie etwas Süßes oder etwas Erfrischendes?
+Lo preferisce forte o leggero? Ha allergie?
+Stark oder leicht? Haben Sie Allergien?
+Ecco il suo Mojito. Salute!
+Hier ist Ihr Mojito. Zum Wohl!
+
+[Chorus]
+Preferisce qualcosa di forte o di delicato?
+Möchten Sie etwas Starkes oder etwas Mildes?
+Le consiglio un espresso, le consiglio un Mojito.
+Ich empfehle Ihnen einen Espresso, ich empfehle Ihnen einen Mojito.
+Ecco il suo Mojito. Salute!
+Hier ist Ihr Mojito. Zum Wohl!

@@ -1,0 +1,57 @@
+[Chorus]
+Mi scusi, mi dispiace, le porto subito una soluzione.
+Entschuldigung, es tut mir leid, ich bringe sofort eine Lösung.
+Le è piaciuto? Grazie mille, speriamo di rivederla presto.
+Hat es Ihnen geschmeckt? Vielen Dank, wir freuen uns, Sie wiederzusehen.
+Buona serata! Arrivederci!
+
+[Verse]
+Der Wein ist zu warm: Mi scusi, le porto subito una bottiglia più fresca.
+Die Karotten schmecken nach nichts: Mi dispiace. Desidera un'altra verdura?
+Die Gabel ist schmutzig: Mi scusi, gliene porto subito una pulita.
+Die Suppe ist zu salzig: Mi dispiace molto. La porto via. Desidera qualcos'altro?
+Der Wein ist verkorkt: Mi scusi, la cambio subito.
+Das Steak ist nicht durch: Mi scusi, lo riporto in cucina.
+Wir warten schon eine Stunde: Mi scusi tanto, oggi siamo molto occupati. Le porto subito il piatto.
+
+[Verse]
+Desidera dell'altro pane?
+Noch Brot?
+Vuole ancora dell'acqua?
+Noch Wasser?
+Desidera altro?
+Sonst noch etwas?
+Va tutto bene?
+Ist alles in Ordnung?
+Desiderate il caffè?
+Kaffee?
+Gradite un digestivo o un limoncello?
+Digestif oder Limoncello?
+Mi può portare il conto?
+Die Rechnung, bitte.
+
+[Chorus]
+Mi scusi, mi dispiace, le porto subito una soluzione.
+Entschuldigung, es tut mir leid, ich bringe sofort eine Lösung.
+Le è piaciuto? Grazie mille, speriamo di rivederla presto.
+Hat es Ihnen geschmeckt? Vielen Dank, wir freuen uns, Sie wiederzusehen.
+Buona serata! Arrivederci!
+
+[Verse]
+Qui vicino può visitare le Dolomiti, patrimonio UNESCO.
+In der Nähe können Sie die Dolomiten besuchen, UNESCO-Welterbe.
+In inverno si scia, in estate si cammina.
+Im Winter Ski, im Sommer wandern.
+In Val Venosta: le passeggiate lungo le rogge, e il lago di Resia.
+Im Vinschgau die Waalwege und der Reschensee.
+Le è piaciuto? Grazie mille per la visita.
+Hat es Ihnen geschmeckt? Vielen Dank für Ihren Besuch.
+Speriamo di rivederla presto. Buona serata! Arrivederci!
+Wir freuen uns, Sie wiederzusehen. Einen schönen Abend, auf Wiedersehen.
+
+[Chorus]
+Mi scusi, mi dispiace, le porto subito una soluzione.
+Entschuldigung, es tut mir leid, ich bringe sofort eine Lösung.
+Le è piaciuto? Grazie mille, speriamo di rivederla presto.
+Hat es Ihnen geschmeckt? Vielen Dank, wir freuen uns, Sie wiederzusehen.
+Buona serata! Arrivederci!

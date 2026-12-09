@@ -1,0 +1,48 @@
+[Chorus]
+Would you like something strong or something mild?
+Möchten Sie etwas Starkes oder etwas Mildes?
+I recommend an espresso, I recommend a Mojito.
+Ich empfehle einen Espresso, ich empfehle einen Mojito.
+Here is your Mojito. Enjoy!
+Hier ist Ihr Mojito. Viel Vergnügen!
+
+[Verse]
+Would you like something strong or something mild?
+Möchten Sie etwas Starkes oder etwas Mildes?
+I recommend an espresso. It's short and intense, with a golden crema.
+Ich empfehle einen Espresso, kurz und kräftig, mit goldener Crema.
+A cappuccino is one third espresso, one third hot milk and one third milk foam.
+Ein Cappuccino ist je ein Drittel Espresso, heiße Milch und Milchschaum.
+A latte macchiato is served in a tall glass with three layers: milk, espresso and foam.
+Der Latte macchiato kommt im hohen Glas, drei Schichten.
+First I grind the coffee and tamp it.
+Zuerst mahle ich den Kaffee und tampe ihn.
+The espresso takes about twenty-five seconds.
+Der Espresso läuft etwa fünfundzwanzig Sekunden.
+Now I froth the milk.
+Jetzt schäume ich die Milch auf.
+Here is your cappuccino. Would you like some sugar?
+Hier ist Ihr Cappuccino. Möchten Sie Zucker?
+
+[Verse]
+Mojito: white rum, fresh mint, lime juice, simple syrup, soda water. Refreshing, sweet and minty.
+Caipirinha: cachaça, lime, cane sugar, crushed ice. Fresh and sour.
+Margarita: tequila, triple sec, lime juice, salt rim. Zesty and tangy.
+Piña Colada: white rum, pineapple juice, coconut cream. Tropical and creamy.
+Espresso Martini: vodka, coffee liqueur, espresso, simple syrup. Rich and energizing.
+Cosmopolitan: vodka, triple sec, cranberry juice, lime. Tart and pink.
+Old Fashioned: bourbon, sugar cube, Angostura bitters, orange twist. Strong and classic.
+Zutaten: Mojito mit weißem Rum, Minze, Limette, Sirup, Soda. Caipirinha mit Cachaça, Limette, Rohrzucker, zerstoßenem Eis. Margarita mit Tequila, Triple Sec, Limette, Salzrand. Piña Colada mit weißem Rum, Ananassaft, Kokoscreme. Espresso Martini mit Wodka, Kaffeelikör, Espresso, Sirup. Cosmopolitan mit Wodka, Triple Sec, Cranberrysaft, Limette. Old Fashioned mit Bourbon, Zuckerwürfel, Angostura, Orangenschale.
+Are you in the mood for something sweet or something refreshing?
+One of our popular cocktails is the Mojito. It's made with, die Zutaten, and has a, der Geschmack, taste.
+How strong would you like your cocktail?
+Do you have any allergies?
+Here is your Mojito. Enjoy!
+
+[Chorus]
+Would you like something strong or something mild?
+Möchten Sie etwas Starkes oder etwas Mildes?
+I recommend an espresso, I recommend a Mojito.
+Ich empfehle einen Espresso, ich empfehle einen Mojito.
+Here is your Mojito. Enjoy!
+Hier ist Ihr Mojito. Viel Vergnügen!

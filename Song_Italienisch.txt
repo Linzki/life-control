@@ -1,0 +1,219 @@
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+Zuerst stelle ich mich vor, dann die Bar, dann das Menü und der Wein. Gibt es eine Beschwerde, entschuldige ich mich und biete eine Lösung an. Das ist mein Plan.
+
+[Verse]
+Buonasera, mi chiamo Lina.
+Guten Abend, ich heiße Lina.
+Sono al terzo anno di apprendistato come cameriera di sala.
+Ich bin im dritten Lehrjahr als Restaurantfachfrau.
+Lavoro all'hotel Jagdhof a Laces, in Val Venosta.
+Ich arbeite im Hotel Jagdhof in Latsch im Vinschgau.
+È un hotel a quattro stelle superior, un hotel sportivo con spa.
+Es ist ein Vier-Sterne-Superior Sport- und Spa-Hotel.
+La sera serviamo un menù di cinque portate.
+Abends servieren wir ein Fünf-Gänge-Menü.
+Offriamo cucina altoatesina e mediterranea.
+Wir bieten Südtiroler und mediterrane Küche.
+Servo gli ospiti ai tavoli, preparo le bevande al bar, e consiglio vini e piatti.
+Ich bediene die Gäste am Tisch, bereite Getränke an der Bar zu und empfehle Weine und Gerichte.
+Mi piace il mio lavoro perché incontro persone di tutto il mondo.
+Mir gefällt meine Arbeit, weil ich Menschen aus aller Welt treffe.
+
+[Verse]
+Buonasera, benvenuto, benvenuta!
+Guten Abend, willkommen, zum Mann benvenuto, zur Frau benvenuta.
+Prego, mi segua.
+Bitte folgen Sie mir.
+Prego, si accomodi al bar.
+Bitte nehmen Sie an der Bar Platz.
+Ecco il suo posto.
+Hier ist Ihr Platz.
+Cosa le posso portare?
+Was darf ich Ihnen bringen?
+Posso consigliarle qualcosa?
+Darf ich Ihnen etwas empfehlen?
+
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+
+[Verse]
+Preferisce qualcosa di forte o di delicato?
+Möchten Sie etwas Starkes oder etwas Mildes?
+Le consiglio un espresso, è corto e forte, con una bella crema dorata.
+Ich empfehle einen Espresso, kurz und kräftig, mit goldener Crema.
+Il cappuccino è un espresso con latte caldo e schiuma di latte.
+Der Cappuccino ist Espresso mit heißer Milch und Milchschaum, je ein Drittel.
+Il latte macchiato si serve in un bicchiere alto: latte caldo, schiuma e un espresso.
+Der Latte macchiato kommt im hohen Glas, mit drei Schichten.
+Prima macino il caffè e lo premo.
+Zuerst mahle ich den Kaffee und tampe ihn.
+L'espresso esce in circa venticinque secondi.
+Der Espresso läuft etwa fünfundzwanzig Sekunden.
+Adesso monto il latte.
+Jetzt schäume ich die Milch auf.
+Ecco il suo cappuccino. Zucchero?
+Hier ist Ihr Cappuccino. Zucker?
+
+[Verse]
+Mojito: rum bianco, menta fresca, lime, zucchero di canna, soda. Fresco e dissetante.
+Weißer Rum, frische Minze, Limette, Rohrzucker, Soda. Frisch und durstlöschend.
+Caipirinha: cachaça, lime, zucchero di canna, ghiaccio tritato. Fresco e aspro.
+Cachaça, Limette, Rohrzucker, zerstoßenes Eis. Frisch und sauer.
+Margarita: tequila, triple sec, succo di lime, bordo di sale.
+Tequila, Triple Sec, Limettensaft, Salzrand.
+Piña Colada: rum bianco, succo d'ananas, crema di cocco. Dolce e cremoso.
+Weißer Rum, Ananassaft, Kokoscreme. Süß und cremig.
+Espresso Martini: vodka, liquore al caffè, espresso, sciroppo di zucchero.
+Wodka, Kaffeelikör, Espresso, Zuckersirup.
+Cosmopolitan: vodka, triple sec, succo di mirtillo rosso, lime.
+Wodka, Triple Sec, Cranberrysaft, Limette.
+Old Fashioned: bourbon, zolletta di zucchero, Angostura, scorza d'arancia.
+Bourbon, Zuckerwürfel, Angostura, Orangenschale.
+Preferisce qualcosa di dolce o di rinfrescante?
+Möchten Sie etwas Süßes oder etwas Erfrischendes?
+Lo preferisce forte o leggero? Ha allergie?
+Stark oder leicht? Haben Sie Allergien?
+Ecco il suo Mojito. Salute!
+Hier ist Ihr Mojito. Zum Wohl!
+
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+
+[Verse]
+Uno, l'origine: È un piatto tipico italiano, altoatesino.
+Eins, Herkunft: Es ist ein typisch italienisches oder Südtiroler Gericht.
+Due, il tipo: Si serve come antipasto, primo, secondo, dolce.
+Zwei, die Art: Vorspeise, erster Gang, zweiter Gang, Dessert.
+Tre, la preparazione: È fatto con, è ripieno di, è cotto al forno, alla griglia, fritto.
+Drei, Zubereitung: gemacht aus, gefüllt mit, im Ofen gebacken, gegrillt, frittiert.
+Quattro, il servizio: È servito con, è cosparso di, è guarnito con.
+Vier, Servieren: serviert mit, bestreut mit, garniert mit.
+Cinque, l'extra: Glielo consiglio! È la specialità della casa. Piace molto ai nostri ospiti.
+Fünf, Extra: Ich empfehle es Ihnen. Es ist die Spezialität des Hauses. Es gefällt unseren Gästen sehr.
+Attenzione: fatto, fatta, fatti, fatte. Maschile, femminile, plurale.
+Achtung: fatto männlich, fatta weiblich wie la panna cotta, fatti oder fatte in der Mehrzahl wie le lasagne und i canederli.
+
+[Verse]
+Antipasto: Vitello tonnato. È un piatto tipico piemontese. È fatto con fettine sottili di vitello, coperto da una salsa di tonno e guarnito con capperi. È un classico da provare!
+Vorspeise: Vitello tonnato. Ein typisches Piemonteser Gericht aus dünnen Kalbsscheiben, mit Thunfischsauce und Kapern. Ein Klassiker zum Probieren.
+Primo: Lasagne. Sono fatte con strati di pasta, ragù e besciamella e cotte al forno. Sono cosparse di parmigiano. Le consiglio: sono il mio piatto preferito!
+Erster Gang: Lasagne aus Nudelplatten, Ragù und Béchamel, im Ofen gebacken und mit Parmesan bestreut. Mein Lieblingsgericht.
+Dolce: Panna cotta. È fatta con panna, zucchero e vaniglia. È servita con salsa al cioccolato. Piace molto ai nostri ospiti.
+Dessert: Panna cotta aus Sahne, Zucker und Vanille, serviert mit Schokoladensauce.
+
+[Verse]
+Schlutzkrapfen: mezzelune ripiene di spinaci e ricotta.
+Halbmond-Teigtaschen mit Spinat und Ricotta.
+Speckknödel: canederli allo speck. Spinatknödel: canederli agli spinaci.
+Tiroler Gröstl: Gröstl tirolese, patate e carne rosolate.
+Angebratene Kartoffeln und Fleisch.
+Gerstsuppe: zuppa d'orzo. Speckbrettl: tagliere di speck.
+Kaiserschmarrn: Kaiserschmarrn oder frittata dolce. Apfelstrudel: strudel di mele.
+La trota, il salmone, il tonno, il lucioperca, il branzino, i gamberi, i calamari, le cozze.
+Forelle, Lachs, Thunfisch, Zander, Wolfsbarsch, Garnelen, Tintenfisch, Muscheln.
+Alla griglia, al forno, arrosto, fritto, al vapore, brasato, bollito oder lesso, impanato.
+Gegrillt, im Ofen gebacken, gebraten, frittiert, gedämpft, geschmort, gekocht, paniert.
+Auf der Speisekarte schreibst du nur das erste Wort groß.
+Al, alla, allo, ai bedeuten mit für den Geschmack: spaghetti al pomodoro, risotto ai funghi, canederli allo speck.
+Con bedeutet mit für die Beilage: trota con patate. Di bedeutet aus: zuppa di pesce.
+
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+
+[Verse]
+Uno, il nome: Le consiglio un Lagrein.
+Eins, der Name.
+Due, l'annata: L'annata è il duemilaventidue.
+Zwei, der Jahrgang.
+Tre, il produttore: Viene dalla cantina di Merano.
+Drei, der Produzent.
+Quattro, il vitigno: È cento per cento Lagrein, un vitigno autoctono dell'Alto Adige.
+Vier, die Rebsorte, eine einheimische Sorte Südtirols.
+Cinque, l'aspetto: Ha un colore rosso rubino intenso.
+Fünf, das Aussehen, intensives Rubinrot.
+Sei, il profumo: Profuma di ciliegia e more.
+Sechs, der Geruch, Kirsche und Brombeere.
+Sette, il gusto: È secco, pieno ed equilibrato.
+Sieben, der Geschmack, trocken, voll, ausgewogen.
+Otto, il prezzo: Costa trentotto euro alla bottiglia.
+Acht, der Preis.
+Nove, l'abbinamento: Si abbina bene alla carne rossa e alla selvaggina.
+Neun, die Speisen, rotes Fleisch und Wild.
+
+[Verse]
+Posso consigliarle un vino? Sì, grazie.
+Cosa ha scelto come secondo? La trota.
+Preferisce vino rosso o bianco? Bianco.
+Le consiglio un Gewürztraminer dell'Alto Adige.
+È un vino bianco aromatico, profuma di rosa e litchi. Si abbina bene al pesce.
+Quanto costa? Costa cinquantaquattro euro alla bottiglia.
+Va bene, lo prendiamo. Ottima scelta! Glielo porto subito.
+Darf ich Ihnen einen Wein empfehlen? Ja, gern. Was haben Sie als zweiten Gang gewählt? Die Forelle. Rot oder Weiß? Weiß. Ich empfehle einen Gewürztraminer aus Südtirol. Er ist aromatisch, duftet nach Rose und Litschi und passt gut zu Fisch. Was kostet er? Vierundfünfzig Euro. Wir nehmen ihn. Ausgezeichnete Wahl, ich bringe ihn sofort.
+
+[Verse]
+Vitigno, Rebsorte. Annata, Jahrgang. Tenuta, Weingut. Cantina, Kellerei. Vigneto, Weinberg.
+Secco, trocken. Amabile, lieblich. Corposo, vollmundig. Fruttato, fruchtig. Acidità, Säure.
+Etichetta, Etikett. Tappo, Korken. Cavatappi, Korkenzieher. Secchiello, Sektkühler. Sa di tappo, verkorkt.
+
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+
+[Verse]
+Der Wein ist zu warm: Mi scusi, le porto subito una bottiglia più fresca.
+Die Karotten schmecken nach nichts: Mi dispiace. Desidera un'altra verdura?
+Die Gabel ist schmutzig: Mi scusi, gliene porto subito una pulita.
+Die Suppe ist zu salzig: Mi dispiace molto. La porto via. Desidera qualcos'altro?
+Der Wein ist verkorkt: Mi scusi, la cambio subito.
+Das Steak ist nicht durch: Mi scusi, lo riporto in cucina.
+Wir warten schon eine Stunde: Mi scusi tanto, oggi siamo molto occupati. Le porto subito il piatto.
+
+[Verse]
+Desidera dell'altro pane?
+Noch Brot?
+Vuole ancora dell'acqua?
+Noch Wasser?
+Desidera altro?
+Sonst noch etwas?
+Va tutto bene?
+Ist alles in Ordnung?
+Desiderate il caffè?
+Kaffee?
+Gradite un digestivo o un limoncello?
+Digestif oder Limoncello?
+Mi può portare il conto?
+Die Rechnung, bitte.
+
+[Verse]
+Qui vicino può visitare le Dolomiti, patrimonio UNESCO.
+In der Nähe können Sie die Dolomiten besuchen, UNESCO-Welterbe.
+In inverno si scia, in estate si cammina.
+Im Winter Ski, im Sommer wandern.
+In Val Venosta: le passeggiate lungo le rogge, e il lago di Resia.
+Im Vinschgau die Waalwege und der Reschensee.
+Le è piaciuto? Grazie mille per la visita.
+Hat es Ihnen geschmeckt? Vielen Dank für Ihren Besuch.
+Speriamo di rivederla presto. Buona serata! Arrivederci!
+Wir freuen uns, Sie wiederzusehen. Einen schönen Abend, auf Wiedersehen.
+
+[Chorus]
+Prima mi presento, poi il bar,
+poi il menù e il vino, che bello!
+Se c'è un reclamo, mi scuso e poi
+una soluzione, ecco il mio piano!
+In bocca al lupo!

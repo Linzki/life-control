@@ -1,0 +1,52 @@
+[Chorus]
+Il nome, l'annata, il produttore, il vitigno,
+Name, Jahrgang, Produzent, Rebsorte,
+l'aspetto, il profumo, il gusto, il prezzo, l'abbinamento.
+Aussehen, Geruch, Geschmack, Preis, Speisen.
+
+[Verse]
+Uno, il nome: Le consiglio un Lagrein.
+Eins, der Name.
+Due, l'annata: L'annata è il duemilaventidue.
+Zwei, der Jahrgang.
+Tre, il produttore: Viene dalla cantina di Merano.
+Drei, der Produzent.
+Quattro, il vitigno: È cento per cento Lagrein, un vitigno autoctono dell'Alto Adige.
+Vier, die Rebsorte, eine einheimische Sorte Südtirols.
+Cinque, l'aspetto: Ha un colore rosso rubino intenso.
+Fünf, das Aussehen, intensives Rubinrot.
+Sei, il profumo: Profuma di ciliegia e more.
+Sechs, der Geruch, Kirsche und Brombeere.
+Sette, il gusto: È secco, pieno ed equilibrato.
+Sieben, der Geschmack, trocken, voll, ausgewogen.
+Otto, il prezzo: Costa trentotto euro alla bottiglia.
+Acht, der Preis.
+Nove, l'abbinamento: Si abbina bene alla carne rossa e alla selvaggina.
+Neun, die Speisen, rotes Fleisch und Wild.
+
+[Verse]
+Posso consigliarle un vino? Sì, grazie.
+Cosa ha scelto come secondo? La trota.
+Preferisce vino rosso o bianco? Bianco.
+Le consiglio un Gewürztraminer dell'Alto Adige.
+È un vino bianco aromatico, profuma di rosa e litchi. Si abbina bene al pesce.
+Quanto costa? Costa cinquantaquattro euro alla bottiglia.
+Va bene, lo prendiamo. Ottima scelta! Glielo porto subito.
+Darf ich Ihnen einen Wein empfehlen? Ja, gern. Was haben Sie als zweiten Gang gewählt? Die Forelle. Rot oder Weiß? Weiß. Ich empfehle einen Gewürztraminer aus Südtirol. Er ist aromatisch, duftet nach Rose und Litschi und passt gut zu Fisch. Was kostet er? Vierundfünfzig Euro. Wir nehmen ihn. Ausgezeichnete Wahl, ich bringe ihn sofort.
+
+[Chorus]
+Il nome, l'annata, il produttore, il vitigno,
+Name, Jahrgang, Produzent, Rebsorte,
+l'aspetto, il profumo, il gusto, il prezzo, l'abbinamento.
+Aussehen, Geruch, Geschmack, Preis, Speisen.
+
+[Verse]
+Vitigno, Rebsorte. Annata, Jahrgang. Tenuta, Weingut. Cantina, Kellerei. Vigneto, Weinberg.
+Secco, trocken. Amabile, lieblich. Corposo, vollmundig. Fruttato, fruchtig. Acidità, Säure.
+Etichetta, Etikett. Tappo, Korken. Cavatappi, Korkenzieher. Secchiello, Sektkühler. Sa di tappo, verkorkt.
+
+[Chorus]
+Il nome, l'annata, il produttore, il vitigno,
+Name, Jahrgang, Produzent, Rebsorte,
+l'aspetto, il profumo, il gusto, il prezzo, l'abbinamento.
+Aussehen, Geruch, Geschmack, Preis, Speisen.
