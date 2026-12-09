@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Likör heißt Zucker rein,
 Vermouth ist Wein mit Kräutern, aufgespritet fein.
@@ -72,19 +72,8 @@ Vermouth ist Wein mit Kräutern, aufgespritet fein.
 Sherry spritet man nach der Gärung auf,
 Portwein früh, dann bleibt der Zucker drauf.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Likör, Sherry, Portwein. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Lina vor Regal mit bunten Likörflaschen.
-0:12 Refrain: Zucker rieselt in Flasche, Wein wird aufgespritet.
-0:30 Likör: mindestens 100 Gramm Zucker pro Liter und 15 Prozent; Ausnahmen Cassis 400, Enzian 80; Mazeration kalt, Digestion heiß, Perkolation läuft durch; filtern, süßen, abfüllen.
-1:10 Beispiele: Cointreau Orange, Kahlúa Kaffee aus Mexiko.
-1:30 Refrain.
-1:45 Vermouth: aufgespriteter Wein mit Kräutern, Dry weiß aus Frankreich, Rosso rot süß aus Italien, Bianco weiß süß.
-2:15 Likörwein: Aufspriten, Sherry, Portwein, Madeira, Marsala.
-2:35 Sherry: Jerez, Gärung dann Aufspriten, Florhefe-Schicht, Solera-Fässer, Fino und Manzanilla bei 6-8 Grad.
-3:20 Portwein: Douro-Tal, früh aufspriten, 19 bis 22 Prozent, Ruby, Tawny, Vintage nur Spitzenjahrgänge.
-4:00 Merkzettel, Refrain zweimal, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Regal voller Likörflaschen. Refrain: Zucker rieselt in die Flasche, Wein wird aufgespritet. Likör: Mazeration, Digestion, Perkolation, filtern, süßen. Cointreau und Kahlúa. Vermouth: Wein mit Kräutern, Dry, Rosso, Bianco. Sherry: Florhefe, Solera, Fino gekühlt. Portwein: Douro-Tal, Ruby, Tawny, Vintage. Schluss: Merkliste.

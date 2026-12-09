@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Flasche heißt Rütteln, Tank heißt Filtern,
 zwei Gärungen immer, nichts wird gemildert.
@@ -68,20 +68,8 @@ zwei Gärungen immer, nichts wird gemildert.
 Nur Asti und Pet Nat gären einmal,
 drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Schaumwein. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Korken knallt, Perlen steigen im Glas.
-0:12 Refrain: zwei Wege geteilt, Flasche mit Rüttelpult, Tank mit Filter.
-0:30 Flaschengärung: pressen, erste Gärung, Cuvée mischen, Tirage mit Zucker und Hefe, zweite Gärung in der Flasche.
-1:00 Rütteln: Flaschen im Pult, Hefe wandert zum Hals, Degorgieren, Dosage bestimmt die Süße, Korken.
-1:30 Refrain.
-1:45 Tankgärung: Drucktank, Prosecco aus Glera, mindestens 85 Prozent; Asti aus Moscato mit nur einer Gärung.
-2:20 Süßestufen als Treppe: drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig Gramm Restzucker pro Liter.
-2:55 Refrain.
-3:10 Champagne: drei Rebsorten, Chardonnay, Pinot Noir, Pinot Meunier; Côte des Blancs, Sézanne, Bar; Millésime und Lagerzeiten.
-3:50 Spumante, Frizzante, Tranquillo; Crémant, Cava, Franciacorta, Trento als Flaschenpaar.
-4:20 Merkzettel, Refrain, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Korken knallt, Perlen im Glas. Refrain: zwei Wege, Flasche mit Rüttelpult, Tank mit Filter. Flaschengärung: pressen, Cuvée, Tirage mit Zucker und Hefe, Rütteln, Degorgieren, Dosage, Korken. Tankgärung: Drucktank, Prosecco, Asti mit einer Gärung. Süßestufen als Treppe. Champagne: drei Rebsorten, drei Regionen. Schluss: Merkliste.

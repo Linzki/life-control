@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Arabica ist Hochland, fein und mild,
 Robusta ist Tiefland, kräftig und wild.
@@ -71,18 +71,8 @@ Robusta ist Tiefland, kräftig und wild.
 Tee kommt von einer Pflanze, vom Strauch,
 und Kakao wird zu Butter und Pulver auch.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Kaffee, Tee, Kakao. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Dampf steigt aus einer Tasse.
-0:12 Refrain: Arabica im Hochland, Robusta im Tiefland.
-0:30 Arabica und Robusta: Höhenlagen, Koffeinwerte eins Komma zwei und drei Prozent, runde Bohne mit gerader Kerbe.
-1:00 Aufbereitung: pflücken, waschen, Pulper, Silberhäutchen, Trommelröster bei 200 Grad, Jutesäcke.
-1:30 Refrain.
-1:45 Geschichte: heißer Stein im 14. Jahrhundert, Kaffeehäuser, Amsterdam 1711.
-2:10 Tee: Strauch aus China, Welken, Rollen, Fermentieren, Trocknen; Schwarz, Oolong, Grün, Weiß, Gelb; Blattgrade.
-3:00 Kakao: Machete, fermentieren, rösten, Nibs, Masse, Butter und Pulver, Konchieren.
-3:50 Merkzettel, Refrain zweimal, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Dampf aus einer Tasse. Refrain: Arabica im Hochland, Robusta im Tiefland. Bohnen im Vergleich. Pflücken, waschen, Pulper, Trommelröster, Jutesäcke. Geschichte: heißer Stein, Kaffeehaus, Amsterdam. Tee: Strauch aus China, Welken, Rollen, Fermentieren, Trocknen, fünf Teesorten. Kakao: Machete, fermentieren, rösten, Nibs, Butter und Pulver. Schluss: Merkliste.

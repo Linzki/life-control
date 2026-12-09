@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Piemont ist Nebbiolo, Veneto ist Amarone,
 Toskana ist Sangiovese, Südtirol hat Lagrein, so ist es schön.
@@ -65,19 +65,8 @@ Toskana ist Sangiovese, Südtirol hat Lagrein, so ist es schön.
 Nebbiolo macht fünf Weine, merk sie dir:
 Barolo, Barbaresco, Roero, Gattinara, Ghemme, das sind alle vier plus eins.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Italien. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Landkarte Italiens zeichnet sich, Lina steht im Norden.
-0:12 Refrain: drei Symbole, Nebbiolo-Traube für Piemont, Trockentrauben für Veneto, Sangiovese für Toskana.
-0:30 Piemont: fünf Weine aus Nebbiolo als fünf Flaschen, Barolo, Barbaresco, Roero (mit Arneis weiß), Gattinara, Ghemme; Asti als süßer Schaumwein.
-1:15 Refrain.
-1:30 Veneto: Verona, Valpolicella, Trauben trocknen drei bis vier Monate auf Strohmatten, dreißig Prozent Wasser verdunsten, Gärung 45 Tage, Fass zwei bis sechs Jahre, Amarone; Bardolino Chiaretto als gekühlter Rosé.
-2:20 Refrain.
-2:35 Toskana: Sangiovese-Hügel, Chianti Classico mit schwarzem Hahn, Brunello, Vino Nobile (Prugnolo Gentile), Morellino.
-3:20 Supertoskaner aus Bolgheri mit Cabernet und Merlot; Weißwein Vernaccia di San Gimignano.
-3:45 Südtirol: Lagrein, Vernatsch, Gewürztraminer in den Weinbergen um Latsch.
-4:10 Merkzettel auf der Karte, Refrain zweimal, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Karte Italiens, Lina im Norden. Refrain: drei Symbole für Piemont, Veneto, Toskana. Piemont: fünf Nebbiolo-Flaschen, Asti als süßer Schaumwein. Veneto: Trauben trocknen auf Strohmatten, Fass, Amarone, Chiaretto gekühlt. Toskana: Hügel, Chianti mit schwarzem Hahn, Brunello. Bolgheri: Supertoskaner. Südtirol: Lagrein, Vernatsch, Gewürztraminer. Schluss: Merkliste auf der Karte.

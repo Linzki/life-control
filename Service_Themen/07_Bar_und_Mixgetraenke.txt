@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Base ist stark, Modifier verändert,
 Filler verlängert, Additiv dekoriert.
@@ -81,19 +81,8 @@ Filler verlängert, Additiv dekoriert.
 Vier Bestandteile hat jeder Drink,
 und jeder hat sein Glas, das ist der Sinn.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Bar und Mixgetränke. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Lina betritt die Bar, Licht geht an.
-0:12 Refrain: vier Bausteine als Flaschen, Base, Modifier, Filler, Additiv.
-0:30 Sour-Regel: zwei Zentiliter Base, ein Zentiliter Zitrone, ein Zentiliter Sirup.
-1:00 Sechs Zubereitungsarten: Shake, Rühren im Rührglas, Blenden, Build, Muddeln, Layern.
-1:40 Refrain.
-1:55 Begriffe: Strain, Double Strain, Twist, Free Pouring.
-2:25 Geschichte: 1806 Cocktail erstmals beschrieben, Prohibition 1919 bis 1933.
-2:50 Theke mit 40 cm Überhang, Eisarten, Gläser bis 1 cm unter dem Rand.
-3:25 Glasparade: Old Fashioned, Collins, Schale, Hurricane, Libbey, Shot, Bowl.
-4:00 Merkzettel, Refrain zweimal, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Lina betritt die Bar. Refrain: vier Flaschen für Base, Modifier, Filler, Additiv. Sour-Regel mit Messbecher. Sechs Zubereitungsarten: Shake, Rühren, Blenden, Build, Muddeln, Layern. Strain, Twist, Free Pouring. Geschichte: Cocktail, Prohibition. Theke, Eisarten. Glasparade: Old Fashioned, Collins, Hurricane, Shot, Bowl. Schluss: Merkliste.

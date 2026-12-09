@@ -1,4 +1,4 @@
-===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+===== LIEDTEXT =====
 [Chorus]
 Alkoholfrei ist bis null Komma fünf,
 alkaloidhaltig macht uns wach, das ist der Griff.
@@ -68,18 +68,8 @@ alkaloidhaltig macht uns wach, das ist der Griff.
 Milch gibt es frisch und haltbar gemacht,
 Erfrischungsgetränke in sieben Gruppen, gib acht.
 
-===== STIL (Style-Feld im Musik-Tool) =====
+===== STIL =====
 German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
 
-===== VIDEO-PROMPT (Videogenerator) =====
-VIDEO: Milch, Säfte, Erfrischung. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
-
-0:00 Intro: Kühlschrank mit Milch, Säften und Limonaden.
-0:12 Refrain: Gläser nach Alkoholgehalt sortiert.
-0:30 Einteilung: alkoholfrei bis 0,5 Prozent, alkaloidhaltig Kaffee, Kakao, Tee, alkoholisch.
-1:00 Milch: Vollmilch 3,5 Prozent Fett, H-Milch haltbar, teilentrahmt, Pasteurisieren, Homogenisieren, Milchschaum unter 60 Grad.
-1:50 Refrain.
-2:05 Saft: Fruchtsaft 100 Prozent, Fruchtgetränke 6-30 Prozent, naturtrüb.
-2:40 Sieben Gruppen von Frucade bis Eistee als sieben Regale.
-3:20 Cola, Tonic, Malzbier, Molke.
-3:50 Merkzettel, Refrain zweimal, Outro.
+===== VIDEO-PROMPT =====
+Erklärvideo, 16:9, warmer illustrierter 3D-Stil, kein Text im Bild. Hauptfigur Lina, junge Kellnerin mit braunem Zopf, schwarzer Bluse und weißer Schürze, immer gleich, erklärt im Restaurant. Bilder folgen der Reihenfolge des Liedes. Refrain: immer dieselbe Szene. Beginn: Kühlschrank voller Getränke. Refrain: Gläser nach Alkoholgehalt sortiert. Einteilung: alkoholfrei, alkaloidhaltig, alkoholisch. Milch: Vollmilch, H-Milch, teilentrahmt, Pasteurisieren, Homogenisieren, Milchschaum. Saft: Fruchtsaft, Fruchtgetränk, naturtrüb. Sieben Gruppen als sieben Regale. Cola, Tonic, Malz, Molke. Schluss: Merkliste.
