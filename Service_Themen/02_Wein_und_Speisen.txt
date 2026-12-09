@@ -1,0 +1,97 @@
+===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Verse]
+Erst analysierst du die Aromen von Wein und Speise.
+Dann entscheidest du: Harmonie oder Gegensatz.
+Dann wählst du die passende Kombination.
+Neunzig Prozent von dem, was wir schmecken, riechen wir.
+Acht Geruchsklassen: blumig, fruchtig, pflanzlich, würzig,
+karamellisiert, rauchig, mikrobiologisch, erdig.
+Runde Anteile sind Alkohol, Fett, Süße und Kohlenhydrate.
+Spitze Anteile sind Säure, Extrakt und Tannin.
+
+[Verse]
+Bei Harmonie nicht empfehlenswert sind vier Kombinationen:
+säurereicher Wein mit Säure im Essen,
+mineralischer Wein mit salzigen Speisen,
+trockener Wein mit süßen Speisen,
+tanninreicher Wein mit rohem Eiweiß.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Verse]
+Das verstärkt sich gegenseitig:
+süß mit süß, salzig mit salzig, salzig mit sauer,
+sauer mit sauer, sauer mit bitter, bitter mit bitter.
+Das überdeckt sich:
+Speise süß mit Getränk salzig, süß mit bitter, süß mit sauer, salzig mit bitter.
+Grün verstärkt, rot überdeckt.
+
+[Verse]
+Die Wirkung der Speisen auf den Wein:
+Säure verträgt sich nicht mit säurereichem Wein.
+Süßes passt zu noch süßerem Wein, und Süße braucht Säure als Gegengewicht.
+Salziges verstärkt andere Aromen und passt zu fruchtigen, süßlichen Weinen.
+Scharfes wird durch Alkohol und Gerbstoff noch schärfer,
+leichte, fruchtsüße Weine machen es harmonischer.
+Bitteres wird mit Gerbstoff noch bitterer.
+Fett passt sehr gut zu gerbstoffreichen Weinen.
+Gemüse passt besser zu Weißwein.
+
+[Verse]
+Die Reihenfolge der Weine im Menü:
+hell vor dunkel, leicht vor schwer, jung vor alt,
+trocken vor restsüß, einfach vor exklusiv.
+Bei Sauce stimmst du den Wein auf die Sauce ab.
+Zarte, gedünstete Speisen brauchen leichte Weine.
+Käse: Tannin plus Käse-Eiweiß ist unangenehm, Hartkäse passt besser als Weichkäse.
+Nappieren heißt: mit Sauce überziehen.
+Frappieren heißt: rasch herunterkühlen.
+Chambrieren heißt: kalten Rotwein auf Zimmertemperatur bringen, etwa sechzehn bis achtzehn Grad.
+
+[Bridge]
+Merkzettel: erst die Aromen analysieren, dann Harmonie oder Gegensatz, dann die Kombination wählen.
+Neunzig Prozent riechen wir, acht Geruchsklassen.
+Verstärken: süß mit süß, salzig mit salzig, salzig mit sauer, sauer mit sauer, sauer mit bitter, bitter mit bitter.
+Überdecken: süß mit salzig, süß mit bitter, süß mit sauer, salzig mit bitter.
+Hell vor dunkel, leicht vor schwer, jung vor alt, trocken vor süß, einfach vor exklusiv.
+Nappieren, frappieren, chambrieren, und im Zweifel steht der Wein zurück.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+[Chorus]
+Runde Anteile geben Harmonie,
+spitze Anteile geben Spannung, Gegensatz, so sieht man sie.
+Der Wein richtet sich nach dem stärksten Geschmack auf dem Teller,
+und im Zweifel steht der Wein ein Stück zurück.
+
+===== STIL (Style-Feld im Musik-Tool) =====
+German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
+
+===== VIDEO-PROMPT (Videogenerator) =====
+VIDEO: Wein und Speisen. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
+
+0:00 Intro: gedeckter Tisch, Lina stellt Wein und Teller nebeneinander.
+0:12 Refrain: Waage mit Wein und Speise im Gleichgewicht, runde und spitze Formen.
+0:30 Schritte: erst Aromen analysieren, dann Harmonie oder Gegensatz, dann Kombination wählen. Acht Geruchsklassen als acht Duftwolken.
+1:00 Runde Anteile: Alkohol, Fett, Süße, Kohlenhydrate als weiche Kugeln, spitze Anteile als Zacken.
+1:25 Refrain.
+1:40 Verstärken und Überdecken: Paare von Geschmack, süß mit süß, salzig mit sauer, sauer mit bitter, als sich verbindende Pfeile; Überdecken als Gegenpfeile.
+2:20 Harmonie nicht empfehlenswert: vier Kombinationen mit Kreuz, etwa mineralischer Wein zu Salzigem, tanninreicher Wein zu rohem Eiweiß.
+2:50 Regeln: Fett passt zu Gerbstoff, Salz zu Frucht, Süße braucht fruchtsüßen Wein.
+3:15 Weinfolge im Menü: Treppe von hell zu dunkel, leicht zu schwer, jung zu alt, trocken zu süß.
+3:45 Nappieren, Chambrieren: Sauce über Fisch, Rotwein aus dem Keller auf 16-18 Grad.
+4:20 Merkzettel, Refrain, Outro.

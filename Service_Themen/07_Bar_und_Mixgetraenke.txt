@@ -1,0 +1,99 @@
+===== LIEDTEXT (in Suno/Musik-Tool einfügen) =====
+[Chorus]
+Base ist stark, Modifier verändert,
+Filler verlängert, Additiv dekoriert.
+Vier Bestandteile hat jeder Drink,
+und jeder hat sein Glas, das ist der Sinn.
+
+[Verse]
+Die Base ist der Hauptalkohol: Wodka, Gin, Rum oder Tequila.
+Der Modifier verändert Aroma und Süße.
+Der Filler füllt auf: Soda, Tonic, Saft oder Sekt.
+Additive sind Deko und Salzrand.
+Der Sour hat die Formel zwei zu eins zu eins:
+zwei Zentiliter Base, ein Zentiliter Zitrone, ein Zentiliter Sirup.
+Ist er zu sauer, nimmst du mehr Sirup, ist er zu süß, mehr Zitrone.
+Ein Shortdrink hat fünf bis zehn Zentiliter, ein Longdrink ab zwölf, mit Filler.
+
+[Verse]
+Es gibt sechs Arten der Zubereitung:
+Build in glass, direkt im Gästeglas.
+Stir and strain, das ist rühren.
+Shake and strain, das ist schütteln.
+Dazu Elektromixer, Stabmixer und Muddle mit dem Stößel.
+Der Shaker ist für schwer mischbare Zutaten wie Sirup, Saft und Sahne.
+Das Rührglas ist für klare Drinks.
+Gerührt hat der Drink zwei bis vier Grad, geschüttelt null bis zwei, Frozen minus sechs bis null.
+
+[Chorus]
+Base ist stark, Modifier verändert,
+Filler verlängert, Additiv dekoriert.
+Vier Bestandteile hat jeder Drink,
+und jeder hat sein Glas, das ist der Sinn.
+
+[Verse]
+Strain heißt abseihen, Double Strain heißt zusätzlich durch ein feines Sieb.
+Dry-Shake heißt ohne Eis schütteln, für mehr Schaum.
+Float heißt vorsichtig aufgießen.
+Twist ist eine gedrehte Zitrusschale, sie spritzt Öle.
+Dash ist ein Spritzer Bitters.
+On the rocks heißt auf Eis, straight up heißt pur, frozen heißt cremig im Mixer.
+Free Pouring heißt ohne Messbecher.
+Fünfzehn Prozent bedeuten fünfzehn Milliliter reiner Alkohol in hundert.
+
+[Verse]
+Bar kommt von Barriere, ein Holzbalken schützte die Vorräte.
+Achtzehnhundertsechs wird der Cocktail erstmals beschrieben.
+Achtzehnhundertzweiundsechzig schreibt Jerry Thomas das erste Cocktailbuch.
+Neunzehnhundertdreizehn schreibt Harry Schraemli das erste europäische Barbuch.
+Neunzehnhundertneunzehn bis dreiunddreißig ist die Prohibition.
+Neunzehnhunderteinunddreißig entsteht in Harry's Bar in Venedig der Bellini.
+Bartypen: American Bar, Speakeasy, Lounge, Pub, Espressobar, Schneebar bei minus fünf Grad.
+Die Theke hat mindestens vierzig Zentimeter Überhang.
+
+[Verse]
+Vier Shaker gibt es: Tin-Tin, Cobbler, Boston und Speed-Shaker.
+Dazu Muddler, Dash-Bottle, Zestenreißer, Kannelmesser und Crustaschale.
+Eis gibt es als Hohlwürfel, Vollwürfel, Crushed, Cracked und Shaved Ice.
+Nie mit bloßen Händen ans Eis, nie zweimal verwenden.
+Pro Drink brauchst du hundertdreißig bis zweihundert Gramm Eis.
+Gläser füllst du bis etwa einen Zentimeter unter den Rand.
+Old Fashioned für Sours, Tumbler und Highball für Longdrinks, Collinsglas für Collinses,
+Cocktailglas für Before- und After-Dinner-Drinks, Sourglas für Sours ohne Eis,
+Hurricane für Tropical, Libbey für Crushed, Shotglas für Shooters, Bowlglas zum Bowlen.
+
+[Bridge]
+Merkzettel: Base, Modifier, Filler, Additiv.
+Sour zwei, eins, eins. Gerührt zwei bis vier Grad, geschüttelt null bis zwei.
+Shortdrink fünf bis zehn, Longdrink ab zwölf Zentiliter.
+Hundertdreißig bis zweihundert Gramm Eis pro Drink.
+Achtzehnhundertsechs, zweiundsechzig, dreizehn, Prohibition neunzehn bis dreiunddreißig.
+
+[Chorus]
+Base ist stark, Modifier verändert,
+Filler verlängert, Additiv dekoriert.
+Vier Bestandteile hat jeder Drink,
+und jeder hat sein Glas, das ist der Sinn.
+
+[Chorus]
+Base ist stark, Modifier verändert,
+Filler verlängert, Additiv dekoriert.
+Vier Bestandteile hat jeder Drink,
+und jeder hat sein Glas, das ist der Sinn.
+
+===== STIL (Style-Feld im Musik-Tool) =====
+German pop rap with a melodic sung chorus, 90 BPM, relaxed live-band feel with real drums, warm bass and simple piano, 12 second instrumental intro and a 12 second instrumental outro, verses spoken-sung clearly and slowly like a talented street rapper so every word is understandable, bridge slower and almost spoken like a checklist, big singalong chorus with group vocals repeated three times, natural human voice with slight imperfections, clean mix, dry vocals without autotune, no heavy effects, total length about 5 minutes
+
+===== VIDEO-PROMPT (Videogenerator) =====
+VIDEO: Bar und Mixgetränke. Erklärvideo, 5 Minuten, 16:9, warm illustrierter 3D-Stil, weiches Licht, kein Text im Bild. Hauptfigur Lina, junge Restaurantfachfrau, brauner Zopf, schwarze Bluse, weiße Schürze, immer gleich, erklärt im Hotelrestaurant Jagdhof in Südtirol. Die Bilder folgen der Reihenfolge des Liedes und zeigen genau, was gerade gesungen wird. Bei jedem Refrain dieselbe Szene mit anderer Kamera.
+
+0:00 Intro: Lina betritt die Bar, Licht geht an.
+0:12 Refrain: vier Bausteine als Flaschen, Base, Modifier, Filler, Additiv.
+0:30 Sour-Regel: zwei Zentiliter Base, ein Zentiliter Zitrone, ein Zentiliter Sirup.
+1:00 Sechs Zubereitungsarten: Shake, Rühren im Rührglas, Blenden, Build, Muddeln, Layern.
+1:40 Refrain.
+1:55 Begriffe: Strain, Double Strain, Twist, Free Pouring.
+2:25 Geschichte: 1806 Cocktail erstmals beschrieben, Prohibition 1919 bis 1933.
+2:50 Theke mit 40 cm Überhang, Eisarten, Gläser bis 1 cm unter dem Rand.
+3:25 Glasparade: Old Fashioned, Collins, Schale, Hurricane, Libbey, Shot, Bowl.
+4:00 Merkzettel, Refrain zweimal, Outro.
