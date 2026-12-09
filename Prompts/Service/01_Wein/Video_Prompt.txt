@@ -1,0 +1,101 @@
+VIDEO-PROMPT: Wein (Service)
+
+Gemeinsamer Look für ALLE Szenen (diesen Block vor jede Szene kopieren, damit alles gleich aussieht):
+Warm illustrierter 3D-Animationsstil, weiches Licht, 16:9. Hauptfigur Lina, junge Restaurantfachfrau, dunkelbraune Haare zum Zopf, schwarze Servicebluse, weiße Schürze, freundlich, immer gleiches Aussehen. Ort: edles Hotelrestaurant Jagdhof in Südtirol mit Holztäfelung, Weinkeller und Bar. Kein Text im Bild, keine Schrift, keine Logos. Ruhige Kamera, jede Szene zeigt genau das, was in den Zeilen genannt wird.
+
+Ablauf: Intro 0:00-0:12: Lina betritt das Restaurant, Kamera fährt langsam heran. Danach die Szenen unten der Reihe nach. Jede Szene ist ein Clip von ca. 5-15 Sekunden, längere Szenen in zwei Clips teilen. Zeiten sind Schätzwerte, nach dem fertigen Lied im Schnitt anpassen.
+
+SZENE 1  (0:12-0:28)  Chorus
+Gesungen: Die Farbe kommt aus der Schale, das ist der ganze Trick. / Je länger sie im Saft bleibt, desto dunkler ist der Wein. / Weiß wird erst gepresst, dann gärt der Saft,
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Die, Farbe, Schale, Trick., Je, Saft
+
+SZENE 2  (0:28-0:34)  Chorus
+Gesungen: Rot gärt auf der Schale, dann wird gepresst, das gibt Kraft.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Rot, Schale, Kraft.
+
+SZENE 3  (0:34-0:50)  Verse
+Gesungen: Beim Weißwein kommt zuerst die Lese, die Trauben sind reif. / Dann wird gekeltert, das heißt gepresst, nur der Saft kommt weiter. / Der Saft gärt, die Hefe macht aus Zucker Alkohol,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Beim, Weißwein, Lese, Trauben, Dann, Saft
+
+SZENE 4  (0:50-1:09)  Verse
+Gesungen: dabei entsteht auch Kohlensäure, und kühl bei zwölf bis achtzehn Grad ist gut. / Dann klärt die Schönung den Wein, Hefe und Trübstoffe gehen raus. / Er reift im Tank oder im Holzfass, und am Schluss wird abgefüllt.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Kohlensäure, Grad, Dann, Schönung, Wein, Hefe
+
+SZENE 5  (1:09-1:16)  Verse
+Gesungen: Lese, Keltern, Gärung, Schönung, Reifung, Abfüllen: / das sind die sechs Schritte beim Weißwein.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Lese, Keltern, Gärung, Schönung, Reifung, Abfüllen
+
+SZENE 6  (1:16-1:32)  Chorus
+Gesungen: Die Farbe kommt aus der Schale, das ist der ganze Trick. / Je länger sie im Saft bleibt, desto dunkler ist der Wein. / Weiß wird erst gepresst, dann gärt der Saft,
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Die, Farbe, Schale, Trick., Je, Saft
+
+SZENE 7  (1:32-1:38)  Chorus
+Gesungen: Rot gärt auf der Schale, dann wird gepresst, das gibt Kraft.
+Bild: Dieselben Bilder wie in Szene 2 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Rot, Schale, Kraft.
+
+SZENE 8  (1:38-1:55)  Verse
+Gesungen: Beim Rotwein kommt nach der Lese das Rebeln, / die Beeren werden von den Stielen gelöst, sonst wird er bitter. / Dann kommt das Maischen: Beeren zerdrücken, / Saft, Schalen und Kerne zusammen heißen Maische.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Beim, Rotwein, Lese, Rebeln, Beeren, Stielen
+
+SZENE 9  (1:55-2:13)  Verse
+Gesungen: Sie gibt Farbe, Aroma und Gerbstoffe. / Der Wein gärt auf der Maische, die Schalen bleiben drin. / Erst nach der Gärung wird gekeltert, also gepresst. / Dann wird geschwefelt, Schwefeldioxid schützt vor Oxidation und Mikroben,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Sie, Farbe, Aroma, Gerbstoffe., Der, Wein
+
+SZENE 10  (2:13-2:30)  Verse
+Gesungen: es hält Farbe, Aroma und Haltbarkeit. / Dann Schönung, Reifung, Abfüllen. / Lese, Rebeln, Maischen, Gärung, Keltern, Schwefeln, Schönung, Reifung, Abfüllen. / Rosé kommt aus roten Trauben mit kurzem Schalenkontakt. / Es gibt vier Wege dahin:
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Farbe, Aroma, Haltbarkeit., Dann, Schönung, Reifung
+
+SZENE 11  (2:30-2:46)  Verse
+Gesungen: Eins, Direktpressung, rote Trauben sofort pressen, pressen wie Weißwein. / Zwei, Maischestandzeit, zwei bis vierundzwanzig Stunden auf der Schale, kurz baden. / Drei, Saignée, früh Saft aus dem Rotwein-Tank abziehen, Blut lassen.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Eins, Direktpressung, Trauben, Weißwein., Zwei, Maischestandzeit
+
+SZENE 12  (2:46-3:03)  Verse
+Gesungen: Vier, Verschnitt, Weiß und Rot mischen, das ist nur bei Schaumwein erlaubt. / Weißherbst ist Rosé aus einer Sorte, ein Qualitätswein. / Rotling entsteht aus roten und weißen Trauben, die zusammen gekeltert werden.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Vier, Verschnitt, Weiß, Rot, Schaumwein, Weißherbst
+
+SZENE 13  (3:03-3:21)  Verse
+Gesungen: Rosé gärt kühl bei zwölf bis achtzehn Grad, meist im Edelstahl, und wird jung getrunken. / So kalt oder warm kommt der Wein ins Glas: / Schwerer Rotwein sechzehn bis achtzehn Grad, leichter vierzehn bis sechzehn.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Rosé, Grad, Edelstahl, So, Wein, Glas
+
+SZENE 14  (3:21-3:29)  Verse
+Gesungen: Schwerer Weißwein zehn bis zwölf Grad, leichter acht bis zehn. / Schaumwein sechs bis acht Grad.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Schwerer, Weißwein, Grad, Schaumwein, Grad.
+
+SZENE 15  (3:29-3:46)  Bridge
+Gesungen: Merkzettel für den Weißwein: Lese, Keltern, Gärung, Schönung, Reifung, Abfüllen. / Merkzettel für den Rotwein: Lese, Rebeln, Maischen, Gärung, Keltern, Schwefeln, Schönung, Reifung, Abfüllen. / Vier Wege zum Rosé: Direktpressung, Maischestandzeit, Saignée, Verschnitt.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Merkzettel, Weißwein, Lese, Keltern, Gärung, Schönung
+
+SZENE 16  (3:46-4:03)  Bridge
+Gesungen: Weißherbst ist eine Sorte, Rotling ist rot und weiß zusammen. / Schwerer Rotwein sechzehn bis achtzehn Grad, leichter vierzehn bis sechzehn. / Schwerer Weißwein zehn bis zwölf, leichter acht bis zehn, Schaumwein sechs bis acht.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Weißherbst, Sorte, Rotling, Schwerer, Rotwein, Grad
+
+SZENE 17  (4:03-4:20)  Chorus
+Gesungen: Die Farbe kommt aus der Schale, das ist der ganze Trick. / Je länger sie im Saft bleibt, desto dunkler ist der Wein. / Weiß wird erst gepresst, dann gärt der Saft,
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Die, Farbe, Schale, Trick., Je, Saft
+
+SZENE 18  (4:20-4:37)  Chorus
+Gesungen: Rot gärt auf der Schale, dann wird gepresst, das gibt Kraft. / Die Farbe kommt aus der Schale, das ist der ganze Trick. / Je länger sie im Saft bleibt, desto dunkler ist der Wein.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Rot, Schale, Kraft., Die, Farbe, Schale
+
+SZENE 19  (4:37-4:47)  Chorus
+Gesungen: Weiß wird erst gepresst, dann gärt der Saft, / Rot gärt auf der Schale, dann wird gepresst, das gibt Kraft.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Weiß, Saft, Rot, Schale, Kraft.

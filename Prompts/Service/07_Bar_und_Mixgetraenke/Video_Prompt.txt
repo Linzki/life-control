@@ -1,0 +1,96 @@
+VIDEO-PROMPT: Bar und Mixgetraenke (Service)
+
+Gemeinsamer Look für ALLE Szenen (diesen Block vor jede Szene kopieren, damit alles gleich aussieht):
+Warm illustrierter 3D-Animationsstil, weiches Licht, 16:9. Hauptfigur Lina, junge Restaurantfachfrau, dunkelbraune Haare zum Zopf, schwarze Servicebluse, weiße Schürze, freundlich, immer gleiches Aussehen. Ort: edles Hotelrestaurant Jagdhof in Südtirol mit Holztäfelung, Weinkeller und Bar. Kein Text im Bild, keine Schrift, keine Logos. Ruhige Kamera, jede Szene zeigt genau das, was in den Zeilen genannt wird.
+
+Ablauf: Intro 0:00-0:12: Lina betritt das Restaurant, Kamera fährt langsam heran. Danach die Szenen unten der Reihe nach. Jede Szene ist ein Clip von ca. 5-15 Sekunden, längere Szenen in zwei Clips teilen. Zeiten sind Schätzwerte, nach dem fertigen Lied im Schnitt anpassen.
+
+SZENE 1  (0:12-0:24)  Chorus
+Gesungen: Base ist stark, Modifier verändert, / Filler verlängert, Additiv dekoriert. / Vier Bestandteile hat jeder Drink, / und jeder hat sein Glas, das ist der Sinn.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Base, Modifier, Filler, Additiv, Vier, Bestandteile
+
+SZENE 2  (0:24-0:41)  Verse
+Gesungen: Die Base ist der Hauptalkohol: Wodka, Gin, Rum oder Tequila. / Der Modifier verändert Aroma und Süße. / Der Filler füllt auf: Soda, Tonic, Saft oder Sekt. / Additive sind Deko und Salzrand.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Die, Base, Hauptalkohol, Wodka, Gin, Rum
+
+SZENE 3  (0:41-1:00)  Verse
+Gesungen: Der Sour hat die Formel zwei zu eins zu eins: / zwei Zentiliter Base, ein Zentiliter Zitrone, ein Zentiliter Sirup. / Ist er zu sauer, nimmst du mehr Sirup, ist er zu süß, mehr Zitrone.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Der, Sour, Formel, Zentiliter, Base, Zentiliter
+
+SZENE 4  (1:00-1:17)  Verse
+Gesungen: Ein Shortdrink hat fünf bis zehn Zentiliter, ein Longdrink ab zwölf, mit Filler. / Es gibt sechs Arten der Zubereitung: / Build in glass, direkt im Gästeglas. / Stir and strain, das ist rühren.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Ein, Shortdrink, Zentiliter, Longdrink, Filler., Es
+
+SZENE 5  (1:17-1:35)  Verse
+Gesungen: Shake and strain, das ist schütteln. / Dazu Elektromixer, Stabmixer und Muddle mit dem Stößel. / Der Shaker ist für schwer mischbare Zutaten wie Sirup, Saft und Sahne. / Das Rührglas ist für klare Drinks.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Shake, Dazu, Elektromixer, Stabmixer, Muddle, Stößel.
+
+SZENE 6  (1:35-1:44)  Verse
+Gesungen: Gerührt hat der Drink zwei bis vier Grad, geschüttelt null bis zwei, Frozen minus sechs bis null.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Gerührt, Drink, Grad, Frozen
+
+SZENE 7  (1:44-1:57)  Chorus
+Gesungen: Base ist stark, Modifier verändert, / Filler verlängert, Additiv dekoriert. / Vier Bestandteile hat jeder Drink, / und jeder hat sein Glas, das ist der Sinn.
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Base, Modifier, Filler, Additiv, Vier, Bestandteile
+
+SZENE 8  (1:57-2:15)  Verse
+Gesungen: Strain heißt abseihen, Double Strain heißt zusätzlich durch ein feines Sieb. / Dry-Shake heißt ohne Eis schütteln, für mehr Schaum. / Float heißt vorsichtig aufgießen. / Twist ist eine gedrehte Zitrusschale, sie spritzt Öle.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Strain, Double, Strain, Sieb., Dry-Shake, Eis
+
+SZENE 9  (2:15-2:34)  Verse
+Gesungen: Dash ist ein Spritzer Bitters. / On the rocks heißt auf Eis, straight up heißt pur, frozen heißt cremig im Mixer. / Free Pouring heißt ohne Messbecher. / Fünfzehn Prozent bedeuten fünfzehn Milliliter reiner Alkohol in hundert.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Dash, Spritzer, Bitters., On, Eis, Mixer.
+
+SZENE 10  (2:34-2:50)  Verse
+Gesungen: Bar kommt von Barriere, ein Holzbalken schützte die Vorräte. / Achtzehnhundertsechs wird der Cocktail erstmals beschrieben. / Achtzehnhundertzweiundsechzig schreibt Jerry Thomas das erste Cocktailbuch. / Neunzehnhundertdreizehn schreibt Harry Schraemli das erste europäische Barbuch.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Bar, Barriere, Holzbalken, Vorräte., Achtzehnhundertsechs, Cocktail
+
+SZENE 11  (2:50-3:10)  Verse
+Gesungen: Neunzehnhundertneunzehn bis dreiunddreißig ist die Prohibition. / Neunzehnhunderteinunddreißig entsteht in Harry's Bar in Venedig der Bellini. / Bartypen: American Bar, Speakeasy, Lounge, Pub, Espressobar, Schneebar bei minus fünf Grad. / Die Theke hat mindestens vierzig Zentimeter Überhang.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Neunzehnhundertneunzehn, Prohibition., Neunzehnhunderteinunddreißig, Harry, Bar, Venedig
+
+SZENE 12  (3:10-3:30)  Verse
+Gesungen: Vier Shaker gibt es: Tin-Tin, Cobbler, Boston und Speed-Shaker. / Dazu Muddler, Dash-Bottle, Zestenreißer, Kannelmesser und Crustaschale. / Eis gibt es als Hohlwürfel, Vollwürfel, Crushed, Cracked und Shaved Ice. / Nie mit bloßen Händen ans Eis, nie zweimal verwenden.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Vier, Shaker, Tin-Tin, Cobbler, Boston, Speed-Shaker.
+
+SZENE 13  (3:30-3:47)  Verse
+Gesungen: Pro Drink brauchst du hundertdreißig bis zweihundert Gramm Eis. / Gläser füllst du bis etwa einen Zentimeter unter den Rand. / Old Fashioned für Sours, Tumbler und Highball für Longdrinks, Collinsglas für Collinses,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Pro, Drink, Gramm, Eis., Gläser, Zentimeter
+
+SZENE 14  (3:47-3:59)  Verse
+Gesungen: Cocktailglas für Before- und After-Dinner-Drinks, Sourglas für Sours ohne Eis, / Hurricane für Tropical, Libbey für Crushed, Shotglas für Shooters, Bowlglas zum Bowlen.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Cocktailglas, Before-, After-Dinner-Drinks, Sourglas, Sours, Eis
+
+SZENE 15  (3:59-4:18)  Bridge
+Gesungen: Merkzettel: Base, Modifier, Filler, Additiv. / Sour zwei, eins, eins. Gerührt zwei bis vier Grad, geschüttelt null bis zwei. / Shortdrink fünf bis zehn, Longdrink ab zwölf Zentiliter. / Hundertdreißig bis zweihundert Gramm Eis pro Drink.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Merkzettel, Base, Modifier, Filler, Additiv., Sour
+
+SZENE 16  (4:18-4:22)  Bridge
+Gesungen: Achtzehnhundertsechs, zweiundsechzig, dreizehn, Prohibition neunzehn bis dreiunddreißig.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Achtzehnhundertsechs, Prohibition
+
+SZENE 17  (4:22-4:37)  Chorus
+Gesungen: Base ist stark, Modifier verändert, / Filler verlängert, Additiv dekoriert. / Vier Bestandteile hat jeder Drink, / und jeder hat sein Glas, das ist der Sinn. / Base ist stark, Modifier verändert,
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Base, Modifier, Filler, Additiv, Vier, Bestandteile
+
+SZENE 18  (4:37-4:47)  Chorus
+Gesungen: Filler verlängert, Additiv dekoriert. / Vier Bestandteile hat jeder Drink, / und jeder hat sein Glas, das ist der Sinn.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Filler, Additiv, Vier, Bestandteile, Drink, Glas

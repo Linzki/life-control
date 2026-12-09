@@ -1,0 +1,81 @@
+VIDEO-PROMPT: Schaumwein (Service)
+
+Gemeinsamer Look für ALLE Szenen (diesen Block vor jede Szene kopieren, damit alles gleich aussieht):
+Warm illustrierter 3D-Animationsstil, weiches Licht, 16:9. Hauptfigur Lina, junge Restaurantfachfrau, dunkelbraune Haare zum Zopf, schwarze Servicebluse, weiße Schürze, freundlich, immer gleiches Aussehen. Ort: edles Hotelrestaurant Jagdhof in Südtirol mit Holztäfelung, Weinkeller und Bar. Kein Text im Bild, keine Schrift, keine Logos. Ruhige Kamera, jede Szene zeigt genau das, was in den Zeilen genannt wird.
+
+Ablauf: Intro 0:00-0:12: Lina betritt das Restaurant, Kamera fährt langsam heran. Danach die Szenen unten der Reihe nach. Jede Szene ist ein Clip von ca. 5-15 Sekunden, längere Szenen in zwei Clips teilen. Zeiten sind Schätzwerte, nach dem fertigen Lied im Schnitt anpassen.
+
+SZENE 1  (0:12-0:30)  Chorus
+Gesungen: Flasche heißt Rütteln, Tank heißt Filtern, / zwei Gärungen immer, nichts wird gemildert. / Nur Asti und Pet Nat gären einmal, / drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Flasche, Rütteln, Tank, Filtern, Gärungen, Nur
+
+SZENE 2  (0:30-0:50)  Verse
+Gesungen: Bei der Flaschengärung wird zuerst gepresst, dann gärt der Wein im Tank. / Dann kommt die Cuvée, das ist der Verschnitt der Grundweine. / Dann die Tirage: Zucker und Hefe, noch vor der zweiten Gärung.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Bei, Flaschengärung, Wein, Tank., Dann, Cuvée
+
+SZENE 3  (0:50-1:10)  Verse
+Gesungen: Die zweite Gärung findet in der Flasche statt, dabei entsteht die Kohlensäure. / Beim Rütteln wandert die Hefe zum Flaschenhals. / Beim Degorgieren wird sie entfernt. / Dann kommt die Dosage, sie bestimmt die Süße,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Die, Gärung, Flasche, Kohlensäure., Beim, Rütteln
+
+SZENE 4  (1:10-1:27)  Verse
+Gesungen: danach Korken und Agraffe. / Bei der Tankgärung, dem Charmat-Verfahren, ist die zweite Gärung im Drucktank. / Danach wird die Hefe herausgefiltert, dann Dosage und Abfüllen. / So macht man Prosecco.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Korken, Agraffe., Bei, Tankgärung, Charmat-Verfahren, Gärung
+
+SZENE 5  (1:27-1:48)  Verse
+Gesungen: Das dritte Verfahren heißt Transvasier. / Asti ist Moscato aus dem Tank, mit nur einer Gärung, die gestoppt wird, süß und leicht. / Pet Nat gärt einmal, in der Flasche fertig, ohne Zucker danach, er ist trüb.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Das, Verfahren, Transvasier., Asti, Moscato, Tank
+
+SZENE 6  (1:48-2:07)  Chorus
+Gesungen: Flasche heißt Rütteln, Tank heißt Filtern, / zwei Gärungen immer, nichts wird gemildert. / Nur Asti und Pet Nat gären einmal, / drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Flasche, Rütteln, Tank, Filtern, Gärungen, Nur
+
+SZENE 7  (2:07-2:24)  Verse
+Gesungen: Süße in Gramm Restzucker pro Liter: / Brut Nature null bis drei, Extra Brut null bis sechs, Brut bis zwölf, / Extra Dry zwölf bis siebzehn, Dry siebzehn bis zweiunddreißig,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Süße, Gramm, Restzucker, Liter, Brut, Nature
+
+SZENE 8  (2:24-2:42)  Verse
+Gesungen: Demi-sec zweiunddreißig bis fünfzig, Doux über fünfzig. / Je mehr Restzucker, desto süßer. / Blanc de Blancs sind weiße Trauben, Blanc de Noirs sind blaue Trauben, weiß gekeltert. / Millésime heißt: ein Jahrgang.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Demi-sec, Doux, Je, Restzucker, Blanc, Blancs
+
+SZENE 9  (2:42-3:04)  Verse
+Gesungen: Champagner kommt nur aus der Champagne, aus Chardonnay, Pinot Noir und Pinot Meunier. / Er lagert fünfzehn Monate, zwölf davon auf der Hefe, ein Millésime sechsunddreißig Monate. / Die fünf Zonen: Montagne de Reims, Vallée de la Marne,
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Champagner, Champagne, Chardonnay, Pinot, Noir, Pinot
+
+SZENE 10  (3:04-3:25)  Verse
+Gesungen: Côte des Blancs, Côte de Sézanne, Côte des Bar. / Prosecco kommt aus dem Veneto, zwischen Conegliano und Valdobbiadene. / Er besteht aus mindestens fünfundachtzig Prozent Glera, mit Charmat. / Seit zweitausendneun gibt es die DOCG.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Côte, Blancs, Côte, Sézanne, Côte, Bar.
+
+SZENE 11  (3:25-3:39)  Verse
+Gesungen: Spumante ist Schaumwein, Frizzante ist Perlwein, Tranquillo ist ruhig. / Serviert wird bei sechs bis acht Grad. / Crémant, Cava, Franciacorta und Trento sind alle Flaschengärung.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Spumante, Schaumwein, Frizzante, Perlwein, Tranquillo, Serviert
+
+SZENE 12  (3:39-3:57)  Bridge
+Gesungen: Merkzettel Flasche: Pressen, erste Gärung, Cuvée, Tirage, zweite Gärung in der Flasche, Rütteln, Degorgieren, Dosage, Korken. / Merkzettel Tank: Pressen, erste Gärung, Drucktank, zweite Gärung im Tank, Filtern, Dosage, Abfüllen.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Merkzettel, Flasche, Pressen, Gärung, Cuvée, Tirage
+
+SZENE 13  (3:57-4:11)  Bridge
+Gesungen: Süße: drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig Gramm. / Champagner aus Chardonnay, Pinot Noir und Pinot Meunier, Prosecco aus Glera, mindestens fünfundachtzig Prozent.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Süße, Gramm., Champagner, Chardonnay, Pinot, Noir
+
+SZENE 14  (4:11-4:29)  Chorus
+Gesungen: Flasche heißt Rütteln, Tank heißt Filtern, / zwei Gärungen immer, nichts wird gemildert. / Nur Asti und Pet Nat gären einmal, / drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Flasche, Rütteln, Tank, Filtern, Gärungen, Nur
+
+SZENE 15  (4:29-4:48)  Chorus
+Gesungen: Flasche heißt Rütteln, Tank heißt Filtern, / zwei Gärungen immer, nichts wird gemildert. / Nur Asti und Pet Nat gären einmal, / drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Flasche, Rütteln, Tank, Filtern, Gärungen, Nur

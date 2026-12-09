@@ -1,0 +1,101 @@
+VIDEO-PROMPT: Spirituosen (Service)
+
+Gemeinsamer Look für ALLE Szenen (diesen Block vor jede Szene kopieren, damit alles gleich aussieht):
+Warm illustrierter 3D-Animationsstil, weiches Licht, 16:9. Hauptfigur Lina, junge Restaurantfachfrau, dunkelbraune Haare zum Zopf, schwarze Servicebluse, weiße Schürze, freundlich, immer gleiches Aussehen. Ort: edles Hotelrestaurant Jagdhof in Südtirol mit Holztäfelung, Weinkeller und Bar. Kein Text im Bild, keine Schrift, keine Logos. Ruhige Kamera, jede Szene zeigt genau das, was in den Zeilen genannt wird.
+
+Ablauf: Intro 0:00-0:12: Lina betritt das Restaurant, Kamera fährt langsam heran. Danach die Szenen unten der Reihe nach. Jede Szene ist ein Clip von ca. 5-15 Sekunden, längere Szenen in zwei Clips teilen. Zeiten sind Schätzwerte, nach dem fertigen Lied im Schnitt anpassen.
+
+SZENE 1  (0:12-0:25)  Chorus
+Gesungen: Nur die Mitte zählt, das ist der Mittellauf. / Vorlauf und Nachlauf kommen weg, hör auf! / Die Hefe schafft nur achtzehn Prozent, / für mehr braucht man die Destillation.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Nur, Mitte, Mittellauf., Vorlauf, Nachlauf, Die
+
+SZENE 2  (0:25-0:39)  Verse
+Gesungen: Beim Brennen kommt zuerst bei etwa fünfundsechzig Grad der Vorlauf mit Methanol, das ist giftig. / Bei achtundsiebzig Komma drei Grad kommt der Mittellauf, reines Ethanol, das behält man.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Beim, Brennen, Grad, Vorlauf, Methanol, Bei
+
+SZENE 3  (0:39-0:57)  Verse
+Gesungen: Von achtzig bis hundert Grad kommt der Nachlauf mit Fuselölen und Wasser, auch der kommt weg. / Der Raubbrand, das erste Brennen, hat etwa dreißig Prozent. / Der Feinbrand, das zweite Brennen, hat sechzig bis siebzig Prozent.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Von, Grad, Nachlauf, Fuselölen, Wasser, Der
+
+SZENE 4  (0:57-1:14)  Verse
+Gesungen: Am Ende wird auf vierzig bis fünfundvierzig Prozent verdünnt und abgefüllt. / In der Flasche reift nichts mehr. Unverdünnt heißt Cask Strength. / Beim Pot Still wird einzeln mit Pausen gebrannt, für Obstbrand, Malt Whisky und Cognac.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Am, Ende, Prozent, In, Flasche, Unverdünnt
+
+SZENE 5  (1:14-1:21)  Verse
+Gesungen: Beim Patent Still läuft es durch, schnell und industriell, für Grain Whisky und Armagnac.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Beim, Patent, Still, Grain, Whisky, Armagnac.
+
+SZENE 6  (1:21-1:35)  Chorus
+Gesungen: Nur die Mitte zählt, das ist der Mittellauf. / Vorlauf und Nachlauf kommen weg, hör auf! / Die Hefe schafft nur achtzehn Prozent, / für mehr braucht man die Destillation.
+Bild: Dieselben Bilder wie in Szene 1 (Refrain-Wiederholung), nur andere Kameraperspektive; Lina singt mit dem Team im Restaurant.
+Einblendung (im Schnitt als Text einfügen): Nur, Mitte, Mittellauf., Vorlauf, Nachlauf, Die
+
+SZENE 7  (1:35-1:52)  Verse
+Gesungen: Scotch Whisky hat drei Arten: Malt, Grain und Blend. / Malt besteht aus hundert Prozent gemälzter Gerste, über Torf gedarrt. / Er wird zweimal im Pot Still gebrannt und lagert mindestens drei Jahre in gebrauchten Eichenfässern.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Scotch, Whisky, Arten, Malt, Grain, Blend.
+
+SZENE 8  (1:52-2:07)  Verse
+Gesungen: Grain besteht aus verschiedenen Getreiden und wird im Patent Still gebrannt. / Blend ist der Verschnitt aus Malt und Grain. / Erst wird gemälzt, die Gerste keimt, dann gedarrt mit Torfrauch.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Grain, Getreiden, Patent, Still, Blend, Verschnitt
+
+SZENE 9  (2:07-2:21)  Verse
+Gesungen: Dann geschrotet und gemaischt, es entsteht die Würze. / Im Washback gärt sie zum Wash mit sechs bis acht Prozent. / Dann kommen die Wash Still und die Spirit Still.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Dann, Würze., Im, Washback, Wash, Prozent.
+
+SZENE 10  (2:21-2:38)  Verse
+Gesungen: PPM heißt Phenole pro Million, das zeigt, wie rauchig der Whisky ist. / Scotch serviert man mit vier Zentilitern im Nosingglas. / Bourbon aus den USA hat mindestens einundfünfzig Prozent Mais und lagert in neuen, ausgekohlten Fässern.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): PPM, Phenole, Million, Whisky, Scotch, Zentilitern
+
+SZENE 11  (2:38-2:54)  Verse
+Gesungen: Straight Bourbon lagert mindestens zwei Jahre. / Tennessee Whiskey entsteht nur in Tennessee, mit Ahornholzkohle, Jack Daniel's und Georg Dickel. / Rye hat mindestens einundfünfzig Prozent Roggen, Wheat einundfünfzig Weizen, Corn mindestens achtzig Mais.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Straight, Bourbon, Jahre., Tennessee, Whiskey, Tennessee
+
+SZENE 12  (2:54-3:10)  Verse
+Gesungen: Canadian ist leicht, nur Patent Still, mindestens drei Jahre. / Japan gehört zur Weltspitze, Irish Whiskey kommt aus Irland, zum Beispiel Jameson. / Wodka ist die neutralste Spirituose, aus Roggen, Weizen oder Kartoffel.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Canadian, Patent, Still, Jahre., Japan, Weltspitze
+
+SZENE 13  (3:10-3:24)  Verse
+Gesungen: Er hat vier Arten: Eastern, Western, Flavoured und Premium. / Serviert wird er mit zwei bis vier Zentilitern, eisgekühlt. / Gin hat Wacholder als Hauptaroma, dazu sechs bis zwölf Botanicals.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Er, Arten, Eastern, Western, Flavoured, Premium.
+
+SZENE 14  (3:24-3:43)  Verse
+Gesungen: Cognac kommt aus der Charente, aus Ugni Blanc, zweimal gebrannt, mindestens zwei Jahre im Eichenfass. / Armagnac kommt aus der Gascogne: V.S. zwei Jahre, V.S.O.P. vier, X.O. zehn. / Rum besteht aus Zuckerrohr oder Melasse, mindestens siebenunddreißig Komma fünf Prozent.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Cognac, Charente, Ugni, Blanc, Jahre, Eichenfass.
+
+SZENE 15  (3:43-3:58)  Verse
+Gesungen: Tequila besteht aus blauer Agave, aus Jalisco, hundert Prozent oder Mixto mit mindestens achtzig. / Mezcal ist rauchig, weil die Agaven in Erdgruben gedämpft werden. / Gläser: Nosingglas, Tumbler, Shotglas, Schwenker, Grappaglas.
+Bild: Lina zeigt und erklärt genau diese Zeilen. Zeige für jeden genannten Begriff, jede Zahl oder jeden Vorgang ein passendes Bild (Trauben, Fass, Flasche, Glas, Thermometer, Zutat, Gerät) in der Reihenfolge der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Tequila, Agave, Jalisco, Prozent, Mixto, Mezcal
+
+SZENE 16  (3:58-4:14)  Bridge
+Gesungen: Merkzettel Mindestwerte: Malt drei Jahre, Bourbon einundfünfzig Prozent Mais. / Rye einundfünfzig Prozent Roggen, Corn achtzig Prozent Mais, Canadian drei Jahre. / Cognac zwei Jahre, Armagnac V.S. zwei, V.S.O.P. vier, X.O. zehn Jahre.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Merkzettel, Mindestwerte, Malt, Jahre, Bourbon, Prozent
+
+SZENE 17  (4:14-4:20)  Bridge
+Gesungen: Rum siebenunddreißig Komma fünf Prozent, Tequila hundert Prozent Agave oder Mixto mit achtzig.
+Bild: Lina schreibt mit Kreide eine Merkliste an eine Tafel im Weinkeller; jeder genannte Begriff erscheint nacheinander als passender Gegenstand oder Vorgang (Flasche, Fass, Glas, Thermometer, Zutat), im Takt der Zeilen.
+Einblendung (im Schnitt als Text einfügen): Rum, Komma, Prozent, Tequila, Prozent, Agave
+
+SZENE 18  (4:20-4:38)  Chorus
+Gesungen: Nur die Mitte zählt, das ist der Mittellauf. / Vorlauf und Nachlauf kommen weg, hör auf! / Die Hefe schafft nur achtzehn Prozent, / für mehr braucht man die Destillation. / Nur die Mitte zählt, das ist der Mittellauf.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Nur, Mitte, Mittellauf., Vorlauf, Nachlauf, Die
+
+SZENE 19  (4:38-4:47)  Chorus
+Gesungen: Vorlauf und Nachlauf kommen weg, hör auf! / Die Hefe schafft nur achtzehn Prozent, / für mehr braucht man die Destillation.
+Bild: Lina erklärt strahlend am Tisch, Zeile für Zeile bebildert: jeder genannte Begriff wird als Gegenstand oder Vorgang gezeigt; die Gäste nicken. Dieses Bild-Set bei jedem Refrain wiederverwenden.
+Einblendung (im Schnitt als Text einfügen): Vorlauf, Nachlauf, Die, Hefe, Prozent, Destillation.
