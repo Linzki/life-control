@@ -75,250 +75,327 @@ nappieren, frappieren, chambrieren,
 das sind die Fachwörter, merk dir das Stück.
 
 [Verse]
-Im Piemont macht Nebbiolo fünf Weine,
-Barolo und Barbaresco, Roero, Gattinara,
-Ghemme dazu,
-Dolcetto in Dogliani, Barbera in Asti,
-Cortese im Gavi, Moscato im Asti,
-der Schaumwein ist süß, im Nu.
-Im Veneto der Amarone, Corvina, Rondinella, Molinara,
-Trauben drei bis vier Monate trocknen,
-dreißig Prozent Wasser weg, Appassimento,
-das ist klar.
-Fünfundvierzig Tage Gärung, zwei bis sechs Jahre Lagerung,
-Bardolino Chiaretto ist Rosé, jung und gekühlt, das ist die Prägung.
-In Südtirol Lagrein, Vernatsch und Gewürztraminer,
-in der Toskana ist der Sangiovese der Gewinner.
-Chianti Classico mit dem schwarzen Hahn,
-Brunello di Montalcino, Vino Nobile,
-Morellino, alle aus Sangiovese,
-Supertoskaner aus Cabernet und Merlot,
-Sassicaia, Ornellaia, Masseto aus Bolgheri,
-dann ist die Toskana-Lektion zu Ende.
+Im Piemont macht Nebbiolo fünf Weine:
+Barolo, Barbaresco, Roero, Gattinara, Ghemme.
+Barolo und Barbaresco kommen aus den Langhe,
+Roero auch, rot aus Nebbiolo, weiß aus Arneis.
+Dogliani ist Dolcetto,
+Barbera d'Asti ist Barbera,
+Brachetto d'Acqui ist Brachetto,
+Asti ist Moscato, der süße Schaumwein.
+Gavi ist Cortese, weiß, aus Alessandria.
+Gattinara aus Vercelli, Nebbiolo und Uva Rara,
+Ghemme aus Novara, mit Vespolina dabei,
+beide im Norden, im Alto Piemonte.
+Dazu isst man Vitello tonnato,
+Panna cotta, Brasato al Barolo und Agnolotti.
+
+[Verse]
+Im Veneto steht der Amarone, aus Verona, aus der Valpolicella.
+Corvina, Rondinella, Molinara, das sind die drei Sorten.
+Die Trauben trocknen drei bis vier Monate,
+dreißig Prozent Wasser gehen verloren.
+Appassimento heißt: erst trocknen, dann gären.
+Fünfundvierzig Tage Gärung, zwei bis sechs Jahre Lagerung.
+DOCG sind Amarone della Valpolicella,
+Conegliano-Valdobbiadene Prosecco und Bardolino Superiore.
+Bardolino Chiaretto ist Rosé, jung und gekühlt.
+In Südtirol wachsen Lagrein, Vernatsch und Gewürztraminer.
+In der Toskana regiert der Sangiovese.
+Chianti Classico trägt den schwarzen Hahn, Gallo Nero.
+Brunello di Montalcino, Brunello heißt dort die Sorte,
+Vino Nobile di Montepulciano, dort heißt sie Prugnolo Gentile,
+Morellino di Scansano, alle aus Sangiovese.
+Die Supertoskaner kommen aus Bolgheri,
+aus Cabernet und Merlot, seit den Neunzigern:
+Sassicaia, Ornellaia, Masseto.
+Rot: Sangiovese, Cabernet Sauvignon, Merlot, Canaiolo, Colorino.
+Weiß: Vernaccia, Vermentino, Trebbiano, Malvasia,
+der wichtigste Weißwein ist der Vernaccia di San Gimignano.
 
 [Chorus]
 Flasche heißt Rütteln, Tank heißt Filtern,
 zwei Gärungen immer, nichts wird gemildert.
-Nur Asti und Pet Nat gären einmal, das ist die Ausnahme,
-drei, sechs, zwölf, siebzehn, zweiunddreißig,
-fünfzig, die Süße in der Reihe, ohne Gnade.
+Nur Asti und Pet Nat gären einmal,
+drei, sechs, zwölf, siebzehn, zweiunddreißig, fünfzig, die Süße in der Reihe.
 
 [Verse]
 Flaschengärung: Pressen, erste Gärung,
-Cuvée, Tirage, Zucker plus Hefe vor der zweiten Gärung,
-zweite Gärung in der Flasche, Rütteln,
-Degorgieren, Dosage danach, die Süße ist die Wertung.
-Tankgärung heißt Charmat, Drucktank, Filtern, Dosage, Abfüllen,
-Prosecco macht man so, mit Glera,
-mindestens fünfundachtzig Prozent,
-das darfst du nie vergessen.
-Süßetreppe: Brut Nature null bis drei Gramm,
-Extra Brut null bis sechs,
+Cuvée, dann die Tirage, Zucker plus Hefe,
+zweite Gärung in der Flasche, dann Rütteln,
+Degorgieren, am Schluss die Dosage.
+Die Dosage kommt nach dem Degorgieren und bestimmt die Süße.
+Tankgärung heißt Charmat: Drucktank, Filtern, Dosage, Abfüllen.
+So macht man Prosecco, mit Glera, mindestens fünfundachtzig Prozent.
+Süßetreppe in Gramm Restzucker pro Liter:
+Brut Nature null bis drei, Extra Brut null bis sechs,
 Brut bis zwölf, Extra Dry zwölf bis siebzehn,
 Dry siebzehn bis zweiunddreißig,
-nett.
-Demi-sec zweiunddreißig bis fünfzig, Doux über fünfzig Gramm,
-je mehr Restzucker, desto süßer, das ist der Plan.
-Champagner nur aus der Champagne,
-Chardonnay, Pinot Noir und Pinot Meunier,
-fünfzehn Monate Lagerung, zwölf davon auf der Hefe,
-Millésime sechsunddreißig, sag es mir.
+Demi-sec zweiunddreißig bis fünfzig, Doux über fünfzig.
+Champagner nur aus der Champagne:
+Chardonnay, Pinot Noir und Pinot Meunier.
+Fünfzehn Monate Lagerung, zwölf davon auf der Hefe,
+Millésime sechsunddreißig Monate.
 Fünf Zonen: Montagne de Reims, Vallée de la Marne,
-Côte des Blancs, Côte de Sézanne,
-Côte des Bar,
-Prosecco aus dem Veneto, Conegliano Valdobbiadene,
-seit zweitausendneun DOCG, sonnenklar.
-Spumante, Frizzante, Tranquillo, sechs bis acht Grad im Glas,
-Brut zu Meeresfrüchten, Extra Dry zum Aperitif,
-Dry zu Desserts, das macht Spaß.
-Cartizze ist der kleine berühmte Cru, meist Dry,
-Crémant, Cava, Franciacorta, Trento, alle Flaschengärung, dabei.
-Blanc de Blancs aus weißen Trauben,
-Blanc de Noirs aus blauen, weiß gekeltert,
-Millésime ein Jahrgang, das gilt.
+Côte des Blancs, Côte de Sézanne, Côte des Bar.
 
 [Verse]
-Likör heißt Zucker rein, mindestens hundert Gramm pro Liter und fünfzehn Prozent Alkohol,
-Cassis vierhundert, Enzian achtzig,
-das sind die Ausnahmen, ohne Wohl und Weh.
-Mazeration kalt, Digestion heiß,
-Perkolation läuft durch, wie bei Kaffee,
-Jägermeister Kräuter, Cointreau Orange,
-Baileys Whiskey mit Sahne, Kahlúa Kaffee.
-Vermouth ist Wein mit Kräutern, aufgespritet,
-vierzehneinhalb bis zweiundzwanzig Prozent,
-aus Turin, Dry, Rosso, Bianco, kein Likör, so wird das erkannt.
-Sherry aus Jerez, nach der Gärung aufspriten,
-Florhefe schützt, Solera in Stufen,
-Fino sechs bis acht Grad, Oloroso zwölf bis vierzehn,
-so wird er gerufen.
-Portwein aus dem Douro, früh aufspriten,
-die Gärung stoppt, Restzucker bleibt,
-vierzehn bis achtzehn Grad im Glas,
-Ruby, Tawny, Vintage, dekantiert,
-weil er Depot treibt.
+Drei Verfahren gibt es: Flaschengärung, Tankgärung und Transvasier.
+Asti ist Moscato aus dem Tank, nur eine Gärung, gestoppt, süß.
+Pet Nat gärt einmal, in der Flasche fertig, kein Zucker danach,
+er ist trüb, und der Druck schwankt.
+Prosecco liegt fünfzig Kilometer von Venedig entfernt,
+auf Steillagen zwischen fünfzig und fünfhundert Metern.
+In Conegliano steht die erste Weinschule Italiens.
+Zu den mindestens fünfundachtzig Prozent Glera dürfen bis fünfzehn Prozent
+Verdiso, Perera, Bianchetta, Pinot und Chardonnay kommen.
+Pinot Nero gibt es nur beim Prosecco Rosé.
+Brut hat null bis zwölf Gramm, Extra Dry zwölf bis siebzehn, Dry siebzehn bis zweiunddreißig.
+Ein Millésime lagert sechsunddreißig Monate, ein normaler Champagner fünfzehn.
+Prosecco kommt aus dem Veneto, zwischen Conegliano und Valdobbiadene,
+seit zweitausendneun DOCG, dazu Asolo.
+Spumante, Frizzante, Tranquillo, serviert bei sechs bis acht Grad.
+Brut zu Meeresfrüchten, Extra Dry zum Aperitif, Dry zu Desserts.
+Cartizze ist der kleine berühmte Cru, meist Dry.
+Rive kommt aus einer einzigen Gemeinde.
+Crémant, Cava, Franciacorta, Trento: alle Flaschengärung.
+Blanc de Blancs aus weißen Trauben,
+Blanc de Noirs aus blauen, weiß gekeltert,
+Millésime heißt: ein Jahrgang.
+
+[Verse]
+Likör ist Zucker rein:
+mindestens hundert Gramm pro Liter und fünfzehn Prozent Alkohol.
+Ausnahmen: Crème de Cassis vierhundert, Enzian achtzig.
+Mazeration kalt, über Wochen, Digestion heiß und schneller,
+Perkolation läuft durch, wie bei Kaffee.
+Danach filtern, süßen, abfüllen, lagern.
+Jägermeister: sechsundfünfzig Kräuter, Deutschland.
+Cointreau: Orange, Frankreich.
+Baileys: Whiskey und Sahne, Irland.
+Kahlúa: Rum, Kaffee, Zucker, Mexiko, nicht destilliert.
+Tia Maria kommt aus Jamaika, Malibu ist Kokos.
+Vermouth ist kein Likör, sondern aufgespriteter Wein mit Kräutern,
+vierzehneinhalb bis zweiundzwanzig Prozent, aus Turin.
+Dry weiß aus Frankreich, Rosso rot und süß aus Italien, Bianco weiß und süß.
+
+[Verse]
+Likörwein ist Wein, dem Alkohol zugesetzt wird: aufspriten.
+Meist fünfzehn bis zweiundzwanzig Prozent.
+Sherry, Portwein, Madeira, Marsala.
+Sherry kommt aus Jerez in Andalusien,
+aus Palomino, Pedro Ximénez und Moscatel.
+Erst Gärung, dann aufspriten.
+Typen: Fino, Manzanilla, Oloroso, PX.
+Florhefe schützt vor Oxidation,
+Solera heißt: Fässer in Stufen, der junge Wein füllt den älteren nach.
+Fino und Manzanilla sechs bis acht Grad, Aperitif.
+Oloroso zwölf bis vierzehn Grad, Digestif oder Dessert.
+Portwein kommt aus dem Douro in Portugal.
+Früh aufspriten: die Gärung stoppt, der Restzucker bleibt.
+Neunzehn bis zweiundzwanzig Prozent: Ruby, Tawny, Vintage.
+Serviert bei vierzehn bis achtzehn Grad, zu Dessert und Käse.
+Vintage Port: nur Spitzenjahrgänge, kurz im Fass, reift in der Flasche,
+hat Depot und wird dekantiert.
 
 [Chorus]
 Nur die Mitte zählt, das ist der Mittellauf,
 Vorlauf und Nachlauf weg, hör auf!
 Die Hefe schafft nur achtzehn Prozent,
-für mehr braucht man die Destillation, das ist das Fundament.
+für mehr braucht man die Destillation.
 
 [Verse]
-Fünfundsechzig Grad, da kommt der Vorlauf raus,
-Methanol, giftig, der Teil fliegt aus.
-Achtundsiebzig Komma drei, der Mittellauf,
-reines Ethanol, das fangen wir auf.
-Achtzig bis hundert Grad, der Nachlauf, schlecht,
-Fuselöle und Wasser, das ist nicht recht.
-Raubbrand, das erste Brennen, dreißig Prozent,
-Feinbrand, das zweite, sechzig bis siebzig, so wird's genennt.
+Fünfundsechzig Grad: der Vorlauf, Methanol, giftig, weg.
+Achtundsiebzig Komma drei: der Mittellauf, Ethanol, behalten.
+Achtzig bis hundert Grad: der Nachlauf, Fuselöle und Wasser, weg.
+Raubbrand dreißig Prozent, Feinbrand sechzig bis siebzig.
+Am Ende auf vierzig bis fünfundvierzig Prozent verdünnen,
+in der Flasche reift nichts mehr, unverdünnt heißt Cask Strength.
+Pot Still: einzeln, mit Pausen. Patent Still: kontinuierlich.
+Malt Whisky: hundert Prozent gemälzte Gerste, über Torf gedarrt,
+zweimal Pot Still, mindestens drei Jahre im Eichenfass.
+Grain im Patent Still, Blend ist der Verschnitt.
+PPM zeigt den Torf, Scotch vier Zentiliter im Nosingglas.
+Bourbon: mindestens einundfünfzig Prozent Mais, neue ausgekohlte Fässer.
+Tennessee mit Ahornholzkohle, Canadian leicht, drei Jahre, Patent Still.
 
 [Verse]
-Sieben Schritte: Maischen und Gären, dann Destillieren,
-Verfahren wählen, dann Reifen, nicht verlieren.
-Verschneiden, dann auf vierzig bis fünfundvierzig Prozent verdünnen,
-abfüllen, in der Flasche reift nichts mehr, das ist das Ende vom Gewinnen.
-Unverdünnt heißt Cask Strength, so steht es im Buch,
-Pot Still einzeln mit Pausen, für Obstbrand, Malt Whisky, Cognac, das ist der Spruch.
-Patent Still, die Kolonne, läuft durch, schnell und industriell,
-für Grain Whisky und Armagnac, das merkst du dir schnell.
+Wodka ist neutral, zwei bis vier Zentiliter, sechs bis acht Grad.
+Gin hat Wacholder, sechs bis zwölf Botanicals,
+Neutralalkohol auf sechzig Prozent verdünnt.
+Cognac aus der Charente, Ugni Blanc, zweimal gebrannt,
+mindestens zwei Jahre im Eichenfass.
+Armagnac aus der Gascogne: V.S. zwei, V.S.O.P. vier, X.O. zehn Jahre.
+Rum aus Zuckerrohr oder Melasse, mindestens siebenunddreißig Komma fünf Prozent,
+weiß acht bis zehn Grad, dunkel achtzehn.
+Tequila aus blauer Agave, Jalisco,
+hundert Prozent Agave oder Mixto mit mindestens achtzig.
+Mezcal rauchig, aus Erdgruben.
+Gläser: Nosing für Whisky, Tumbler für Gin, Shot für Wodka,
+Schwenker für Cognac, Grappaglas für Grappa, zwei Zentiliter.
 
 [Verse]
-Scotch Whisky, drei Arten, hör gut zu,
-Malt, Grain und Blend, das merkst du im Nu.
-Malt, hundert Prozent gemälzte Gerste, über Torffeuer gedarrt,
-zweimal im Pot Still destilliert, mindestens drei Jahre in gebrauchten Eichenfässern, das ist die Art.
-Grain, verschiedene Getreidesorten, im Patent Still, zum Verschneiden,
-Blend, der Verschnitt aus Malt und Grain, die beiden bleiben.
-Mälzen, Gerste keimen lassen, Darren mit Torfrauch,
-Schroten, Maischen, Würze, Gärung im Washback auch.
-Der Wash hat sechs bis acht Prozent, dann Wash Still, dann Spirit Still,
-PPM, Phenole pro Million, zeigt, wie rauchig er sein will.
-Glenfiddich, Lagavulin, Talisker, Laphroaig, Aberlour, Bowmore, Johnnie Walker,
-vier Zentiliter im Nosingglas, das ist der Service-Anker.
-
-[Verse]
-Bourbon aus den USA, mindestens einundfünfzig Prozent Mais,
-neue ausgekohlte Fässer, meist Sour-Mash, das ist der Preis.
-Straight Bourbon, mindestens zwei Jahre im Fass,
-Tennessee, nur dort gemacht, mit Ahornholzkohle, ohne Spaß.
-Das ist das Lincoln-County-Verfahren, Jack Daniel's und Georg Dickel,
-Kentucky Straight, nur dort erzeugt, mindestens ein Jahr im Fass, kein Wickel.
+Scotch: erst Mälzen, die Gerste keimen lassen,
+Darren mit Torfrauch, schroten und maischen, es entsteht die Würze.
+Gärung im Washback, der Wash hat sechs bis acht Prozent,
+dann Wash Still und Spirit Still.
+Glenfiddich, Lagavulin, Talisker, Laphroaig, Aberlour, Bowmore, Johnnie Walker.
+Straight Bourbon mindestens zwei Jahre, meist Sour-Mash.
+Tennessee nur in Tennessee, Lincoln-County-Verfahren,
+Jack Daniel's und Georg Dickel.
+Kentucky Straight nur dort erzeugt, mindestens ein Jahr dort gelagert.
 Rye mindestens einundfünfzig Prozent Roggen, Wheat einundfünfzig Weizen,
-Corn mindestens achtzig Prozent Mais, das ist der Reim, wir feilen.
-Canadian aus Roggen, Mais, Weizen und Gerste, nur im Patent Still,
-mindestens drei Jahre, leicht, für Mixgetränke, wie man's will.
-Canadian Club, Crown Royal, Japan ist Weltspitze, meist Blends mit Mizunara-Eiche,
-Irish aus Gerste, Jameson, das ist die Weiche.
+Corn mindestens achtzig Prozent Mais.
+Canadian aus Roggen, Mais, Weizen und Gerste: Canadian Club, Crown Royal.
+Japan gehört zur Weltspitze, meist Blends, Mizunara-Eiche.
+Irish Whiskey aus Gerste, zum Beispiel Jameson.
 
 [Verse]
-Wodka, die neutralste Spirituose an der Bar,
-Roggen, Weizen, Kartoffel, Getreide, das ist klar.
-Zwei bis vier Zentiliter, eisgekühlt oder sechs bis acht Grad,
-Eastern Style aus Polen und Russland mit Roggen, das ist der Pfad.
-Western Style aus Weizen, mehrfach destilliert, rein,
-Flavoured mit Früchten und Gewürzen, Premium, fein.
-Stolichnaya, Beluga aus Russland, Chopin, Belvedere aus Polen,
-Absolut aus Schweden, das sind die Marken, die wir kennen sollen.
-Gin hat den Wacholder als Hauptaromaträger,
-Neutralalkohol mit sechsundneunzig Prozent auf sechzig verdünnt, das macht ihn schärfer.
-Dazu sechs bis zwölf Botanicals, Koriander, Anis,
-Mazeration oder Perkolation, danach destillieren, so ist es bewiesen.
-Siebzehnhundertzwanzig bis fünfzig die Gin Craze, der Patent Still macht ihn rein,
-Chinin plus Gin, Marinesoldaten in Indien, Vorläufer vom Gin Tonic, das ist fein.
-Wodka neutral, Gin Wacholder, im Tumbler mit Eis,
-Bombay Sapphire aus England, das ist der Beweis.
+Wodka hat vier Arten:
+Eastern Style aus Polen und Russland mit Roggen,
+Western Style aus Weizen, mehrfach destilliert,
+Flavoured mit Früchten und Gewürzen, Premium.
+Stolichnaya, Beluga, Chopin, Belvedere, Absolut.
+Gin: Mazeration oder Perkolation, danach destillieren.
+Siebzehnhundertzwanzig bis fünfzig die Gin Craze,
+der Patent Still macht ihn reiner.
+Chinin plus Gin, Marinesoldaten in Indien, der Vorläufer vom Gin Tonic.
+Bombay Sapphire aus England, im Tumbler mit Eis.
 
 [Verse]
-Cognac aus der Charente, Ugni Blanc ist die Sorte,
-Charentaiser Brennblase, zweimal über offenem Feuer, das ist die Sorte, die man lobt.
-Mindestens zwei Jahre in Eichenfässern aus Limousin oder Tronçais,
-Fine Champagne, mindestens fünfzig Prozent Grande Champagne, der Rest Petite, das ist der Weg.
-Armagnac aus der Gascogne, aus Weißwein, mindestens zwei Jahre im Holzfass,
-mindestens vierzig Prozent Volumen, Ugni Blanc, Folle Blanche, Colombard und Baco zweiundzwanzig A, das ist das Maß.
-V.S. mindestens zwei Jahre, V.S.O.P. mindestens vier, X.O. mindestens zehn,
-Brandy de Jerez im Sherryfass, Solera, Brandy de Penedès, Asbach, deutscher Weinbrand, so ist es zu lesen.
-Cognac zwei bis vier Zentiliter, bei Raumtemperatur im Schwenker oder Cognacglas,
-Brandy hat den Rohstoff Wein, und aus Trester wird Grappa, das ist das Maß.
+Cognac: Charentaiser Brennblase, zweimal über offenem Feuer,
+Eiche aus Limousin oder Tronçais.
+Fine Champagne: mindestens fünfzig Prozent Grande Champagne, der Rest Petite.
+Armagnac mindestens vierzig Prozent Volumen,
+Ugni Blanc, Folle Blanche, Colombard, Baco zweiundzwanzig A.
+Brandy de Jerez reift in Sherryfässern im Solera-System,
+Brandy de Penedès, Asbach ist deutscher Weinbrand.
+Cognac zwei bis vier Zentiliter, bei Raumtemperatur.
+Brandy kommt aus Wein, Grappa aus Trester.
 
 [Verse]
-Rum aus Zuckerrohrsaft, Zuckerrohrsirup oder Melasse,
-mindestens siebenunddreißig Komma fünf Prozent, das ist die Klasse.
-Karibik, Kuba, Jamaika, Bacardi, gegründet achtzehnhundertzweiundsechzig,
-weißer Rum acht bis zehn Grad, dunkler achtzehn, das ist wichtig.
-Tequila aus blauer Weber-Agave, Jalisco in Mexiko,
-hundert Prozent Agave oder Mixto mit mindestens achtzig, so.
-Agaven gehören zur Kakteenfamilie, Mezcal aus dreißig Arten, meist Espadin,
-Agavenherzen in Erdgruben gedämpft, rauchig, erdig, mit Raupe drin.
-Zwei bis vier Zentiliter, Tequila und Mezcal sechs bis acht Grad,
-Reposado zehn bis zwölf, Añejo Raumtemperatur, das ist der Grad.
-Sangrita, Orangen- und Tomatensaft, Limette mit Salz, Orange mit Zimt,
-das sind die Trinkvarianten, wie man sie trinkt.
+Rum: eintausendsechshunderteinundsechzig in Jamaika erwähnt,
+Bacardi gegründet achtzehnhundertzweiundsechzig, Kuba, Karibik.
+Tequila aus der blauen Weber-Agave, Agaven gehören zu den Kakteen.
+Mezcal aus rund dreißig Arten, meist Espadin,
+die Agavenherzen werden in Erdgruben gedämpft, manchmal liegt eine Raupe in der Flasche.
+Tequila und Mezcal sechs bis acht Grad, Reposado zehn bis zwölf, Añejo Raumtemperatur.
+Dazu Sangrita, Limette mit Salz, oder Orange mit Zimt.
+Steckbrief: Jameson Irland, Jim Beam Bourbon, Suntory Japan,
+Jose Cuervo Tequila, Del Maguey Mezcal, Janneau Armagnac.
+Grappa aus Trester, Italien, Obstbrand aus Österreich, beide im Grappaglas, zwei Zentiliter,
+Obstgeist aus Alkohol und Obstmazerat im Obstbrandglas.
 
 [Verse]
-Der Steckbrief: Scotch Gerste Schottland, Irish Gerste Irland, Jameson,
-Bourbon Mais USA, Jim Beam, Canadian Crown Royal, Japanese Suntory, so geht's schon.
-Rum Zuckerrohr Karibik Bacardi, Tequila blaue Agave Jalisco Jose Cuervo,
-Mezcal verschiedene Agaven, Del Maguey, so sagt man es zuvor.
-Wodka Russland, Polen, Absolut, Gin Getreide und Wacholder, England, Bombay Sapphire,
-Cognac Wein Frankreich, Armagnac Gascogne, Janneau, so steht es in den Listen.
-Grappa aus Trester, Italien, Grappaglas, zwei Zentiliter,
-Obstbrand aus vergorener Obstmaische, Österreich, Grappaglas, zwei Zentiliter.
-Obstgeist aus Alkohol und Obstmazerat, Obstbrandglas, zwei Zentiliter,
-Nosingglas für Whisky und Tequila, Tumbler für Gin mit Eis, on the rocks, das ist der Dreh.
-Shotglas für Wodka und Tequila, Cognacglas oder Schwenker, Grappaglas,
-das war der Spirituosenteil, jetzt hast du alles, das ist das Maß.
+Vier Bestandteile: Base ist stark, Modifier verändert,
+Filler verlängert, Additiv dekoriert.
+Sour: zwei zu eins zu eins, zwei Base, ein Zitrone, ein Sirup.
+Gerührt zwei bis vier Grad, geschüttelt null bis zwei, Frozen minus sechs bis null.
+Shortdrink fünf bis zehn Zentiliter, Longdrink ab zwölf, mit Filler.
+Shaker für schwer Mischbares, Rührglas für klare Drinks.
+Strain, Double Strain, Dry-Shake ohne Eis für mehr Schaum.
+Twist, Dash, Float, on the rocks, straight up, Free Pouring.
+Fünfzehn Prozent heißt: fünfzehn Milliliter in hundert.
 
 [Verse]
-Vier Bestandteile: Base stark, Modifier verändert,
-Filler verlängert, Additiv dekoriert,
-Sour zwei zu eins zu eins, zwei Zentiliter Base,
-ein Zentiliter Zitrone, ein Zentiliter Sirup,
-das ist garantiert.
-Shaker für schwer Mischbares, Rührglas für klare Drinks,
-Build direkt im Glas,
-Strain abseihen, Double Strain mit Sieb,
-Dry-Shake ohne Eis für mehr Schaum,
-das macht Spaß.
-Shortdrink fünf bis zehn Zentiliter, Longdrink ab zwölf mit Filler,
-Prohibition neunzehnhundertneunzehn bis dreiunddreißig,
-das ist der Killer.
-Hundertdreißig bis zweihundert Gramm Eis pro Drink,
-nie mit bloßen Händen,
-Gläser bis einen Zentimeter unter den Rand füllen,
-dann kann nichts verschwenden.
+Bar kommt von Barriere, ein Holzbalken schützte die Vorräte.
+Achtzehnhundertsechs wird der Cocktail beschrieben,
+zweiundsechzig Jerry Thomas, dreizehn Harry Schraemli.
+Prohibition neunzehnhundertneunzehn bis dreiunddreißig.
+Harry's Bar in Venedig, einunddreißig, der Bellini.
+American Bar, Speakeasy, Lounge, Pub, Espressobar, Schneebar bei minus fünf Grad.
+Die Theke hat vierzig Zentimeter Überhang.
+Vier Shaker: Tin-Tin, Cobbler, Boston, Speed.
+Muddler, Dash-Bottle, Zestenreißer, Crustaschale.
+Crushed, Cracked, Shaved Ice, nie mit bloßen Händen,
+hundertdreißig bis zweihundert Gramm Eis pro Drink.
+Gläser bis ein Zentimeter unter den Rand,
+Old Fashioned, Tumbler, Collins, Cocktailglas, Sourglas ohne Eis.
 
 [Verse]
-Arabica im Hochland, fein, Robusta im Tiefland, kräftig, mehr Koffein,
-Röstrommel zweihundert Grad, sofort kühlen, dann ist er fein.
-Tee aus Camellia sinensis, Schwarztee: Welken,
-Rollen, Fermentieren, Trocknen,
-Grün ohne Fermentierung, Oolong dazwischen,
-Weiß aus Knospen und zwei Blättern,
-das lass nicht wanken.
-Kakao: Bohne, rösten, brechen, mahlen, Butter und Pulver,
-Forastero neunzig Prozent, Criollo edel,
-Trinitario eine Kreuzung, das ist nicht schwer.
+Sechs Arten der Zubereitung:
+Build in glass, Stir and strain, Shake and strain,
+Elektromixer, Stabmixer, Muddle.
+Gruppen: Sour, Fizz, Collins, Highball, Crushed, Tropical, Flip, Hot Drinks, Beer-Mix.
+Bewertet wird nach Aussehen, Aroma, Geschmack und Gesamteindruck,
+und nach der Balance von Alkohol, Süße, Säure und Filler.
+Peel oder Zeste ist die Schale, Topped heißt: zum Schluss auffüllen.
+Old Fashioned für Sours, Collinsglas für Collinses und Coolers,
+kleine Schale für Medium und Sweet, große Schale für Schaumweincocktails,
+Hurricane für Tropical, Libbey für Crushed,
+Shotglas für Shooters, Bowlglas zum Bowlen.
 
 [Verse]
-Alkoholfrei bis null Komma fünf,
-alkaloidhaltig sind Kaffee, Kakao,
-Tee,
-Vollmilch pasteurisiert dreieinhalb Prozent Fett,
-vier bis sechs Tage, H-Milch drei bis sechs Monate,
-juchhe.
-Milchschaum nie über sechzig Grad,
-Laktose ist Zucker, Allergie ist Eiweiß,
-sieben Gruppen Erfrischungsgetränke,
-von Frucade bis Molke, das ist der Beweis.
-Juli zweitausendfünfundzwanzig minus sechs Prozent Übernachtungen in Südtirol,
-deutsche Gäste minus zehn,
-Aufenthalt früher zwei bis drei Wochen,
-heute unter fünf Tage, das ist zu sehen.
-IDM vermarktet Südtirol, der HGV ist der Verband der Hoteliers und Gastwirte,
-Hasso Spode, Traum Zeit Reise, nach dem Krieg stand die Reise ganz oben,
-das ist die Geschichte.
+Arabica wächst im Hochland, sechshundert bis zweitausend Meter,
+fein, bis eins Komma zwei Prozent Koffein.
+Robusta im Tiefland bis sechshundert Meter, bitter und kräftig, bis drei Prozent.
+Nasse Aufbereitung: pflücken, sortieren, waschen, Pulper, Silberhäutchen ab.
+Rösten in der Trommel bei zweihundert Grad, sofort kühlen,
+Jutesäcke zu sechzig Kilo.
+Reif ist die Kirsche, wenn sie rot ist, geerntet wird ganzjährig.
+Siebzig Anbauländer, über achthundert Aromastoffe.
+Im vierzehnten Jahrhundert wurde erstmals auf heißem Stein geröstet,
+im fünfzehnten verbreitete sich der Kaffee über Mekka, Kairo, Damaskus und Istanbul.
+Im achtzehnten Jahrhundert gab es nur königliche Röstereien und Kaffeeschnüffler,
+Wien, Paris und London wurden zu Kaffeestädten.
+Kaffee kommt aus Kaffa in Äthiopien,
+Venedig hatte das erste Kaffeehaus,
+siebzehnhundertelf kam die erste Ladung nach Amsterdam,
+in Paris entstand die erste Espressomaschine.
+Tee kommt von Camellia sinensis:
+Welken, Rollen, Fermentieren, Trocknen.
+High Grown bis zweitausendfünfhundert Meter, Darjeeling,
+Low Grown bis sechshundert für Mischungen.
+First Flush im Frühling, blumig, Second Flush im Sommer, kräftiger.
+Blatt, Broken, Fannings, Dust.
+Schwarz voll oxidiert, Oolong unterbrochen, Grün ohne Fermentierung,
+Weiß aus Knospen und zwei Blättern, Gelb kurz fermentiert.
+Kakao: ernten mit der Machete, fermentieren, waschen, trocknen,
+rösten bei hundertsiebzig bis hundertneunzig Grad,
+brechen zu Nibs, mahlen zur Masse, pressen zu Butter und Pulver.
+Forastero neunzig Prozent, Criollo edel, Trinitario eine Kreuzung.
+Vollkakao mindestens zwanzig Prozent Fett, Magerkakao mindestens acht.
+Konchieren bei siebzig bis achtzig Grad,
+größter Anbauer ist die Elfenbeinküste mit vierzig Prozent.
+
+[Verse]
+Alkoholfrei bis null Komma fünf Prozent,
+alkaloidhaltig sind Kaffee, Kakao und Tee,
+alkoholisch über null Komma fünf, durch Gärung oder Destillation.
+Vollmilch ist pasteurisiert, dreieinhalb Prozent Fett, vier bis sechs Tage.
+H-Milch ist ultrahoch erhitzt, drei bis sechs Monate.
+Teilentrahmt eins Komma fünf bis eins Komma sieben Prozent Fett.
+Pasteurisieren heißt kurz erhitzen, Homogenisieren heißt Fett zerkleinern,
+Milchschaum nie über sechzig Grad.
+Laktoseintoleranz betrifft den Zucker, Milchallergie das Eiweiß.
+Saft: ernten, waschen, pressen, filtern, konzentrieren.
+Naturtrüb heißt nicht filtriert.
+Fruchtsaft hat hundert Prozent, Fruchtgetränke sechs bis dreißig Prozent Frucht.
+Sieben Gruppen Erfrischungsgetränke:
+Fruchtsaftlimonaden wie Frucade und Orangina,
+Limonaden unter sechs Prozent Fruchtsaft, Kracherl,
+isotonisch wie Isostar, Energy wie Red Bull,
+Wellness wie Römerquelle Emotion, Teegetränke wie Eistee und Kombucha.
+Cola hat Phosphorsäure und Koffein, Ingwerlimonade Ingwerwurzel,
+Tonic und Bitter Lemon haben Chinin,
+Malzlimonade ist alkoholfreies Bier, Molkelimonade mindestens vierzig Prozent Molke.
+Kühl und dunkel lagern, am besten in Glas.
+
+[Verse]
+Juli zweitausendfünfundzwanzig in Südtirol:
+Übernachtungen minus sechs Prozent, deutsche Gäste minus zehn.
+Drei-Sterne-Unterkünfte minus elf, Februar minus neunzehn, Juli minus dreiundzwanzig.
+Aufenthalt früher zwei bis drei Wochen, heute unter fünf Tage.
+Drei Gründe nach dem IDM-Chef Tschlecker:
+weniger Geld für Urlaub, die Zugbrücke, und die Reisezeit verschiebt sich auf Oktober.
+IDM vermarktet Südtirol, innovators, developers, marketers.
+Der HGV ist der Verband der Hoteliers und Gastwirte,
+der Präsident heißt Klaus Berger.
+Hasso Spode schrieb Traum Zeit Reise:
+nach dem Krieg wollten die Deutschen den Schrecken vergessen,
+darum stand die Urlaubsreise ganz oben.
+Feuernacht neunzehnhunderteinundsechzig: Bombenanschläge im Juni,
+sie führten zum patriotischen Tourismus.
 
 [Chorus]
 Weiß wird erst gepresst, dann gärt der Saft,
